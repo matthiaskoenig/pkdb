@@ -7,6 +7,8 @@
   "synonyms": [
     "Arg-Pro-Pro-Gly-Phe-Ser-Pro-Phe-Arg",
     "BK",
+    "BRS-640",
+    "Kallidin-9",
     "L-Arg-L-Pro-L-Pro-Gly-L-Phe-L-Ser-L-Pro-L-Phe-L-Arg",
     "L-arginyl-L-prolyl-L-prolylglycyl-L-phenylalanyl-L-seryl-L-prolyl-L-phenylalanyl-L-arginine",
     "L-arginyl-L-prolyl-L-prolylglycyl-L-phenylalanyl-L-seryl-L-prolyl-L-phenylalanyl-L-arginine",
@@ -19,6 +21,9 @@
     ],
     "database_cross_reference": [
       "cas:58-82-2",
+      "pubmed:10514288",
+      "pubmed:10514289",
+      "pubmed:10882364",
       "pubmed:11799074",
       "pubmed:11975815",
       "pubmed:13446366",
@@ -27,11 +32,21 @@
       "pubmed:15105283",
       "pubmed:16680069",
       "pubmed:18127230",
+      "pubmed:19473027",
+      "pubmed:23403082",
+      "pubmed:26077496",
       "pubmed:27318425",
       "pubmed:27328010",
       "pubmed:27432758",
       "pubmed:27445816",
+      "pubmed:32337993",
+      "pubmed:6106062",
+      "pubmed:6118437",
+      "pubmed:6699878",
+      "pubmed:7401103",
       "pubmed:7859389",
+      "pubmed:8632416",
+      "pubmed:8691478",
       "pubmed:8723398",
       "pubmed:9403361",
       "reaxys:24162492",
@@ -87,6 +102,24 @@
     },
     {
       "database": "pubmed",
+      "id": "10514288",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10514288/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10514289",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10514289/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10882364",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10882364/"
+    },
+    {
+      "database": "pubmed",
       "id": "11799074",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11799074/"
@@ -135,6 +168,24 @@
     },
     {
       "database": "pubmed",
+      "id": "19473027",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19473027/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23403082",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23403082/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26077496",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26077496/"
+    },
+    {
+      "database": "pubmed",
       "id": "27318425",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/27318425/"
@@ -159,9 +210,51 @@
     },
     {
       "database": "pubmed",
+      "id": "32337993",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32337993/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6106062",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6106062/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6118437",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6118437/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6699878",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6699878/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7401103",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7401103/"
+    },
+    {
+      "database": "pubmed",
       "id": "7859389",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7859389/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8632416",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8632416/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8691478",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8691478/"
     },
     {
       "database": "pubmed",
@@ -229,6 +322,32 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BRS-640",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kallidin-9",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

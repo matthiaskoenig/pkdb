@@ -6,7 +6,9 @@
   ],
   "synonyms": [
     "(R)-alpha-methyl-N-[3-[3-(trifluoromethyl)phenyl]propyl]-1-naphthalenemethane amine",
+    "AMG073",
     "CNC",
+    "KRN-1493",
     "Mimpara",
     "N-((1R)-1-(Naphthalen-1-yl)ethyl)-3-(3-(trifluoromethyl)phenyl)propan-1-amine",
     "N-[(1R)-1-(1-naphthyl)ethyl]-3-[3-(trifluoromethyl)phenyl]propan-1-amine",
@@ -28,6 +30,14 @@
       "patent:US6211244",
       "pubmed:16680561",
       "pubmed:17652181",
+      "pubmed:22194678",
+      "pubmed:23465611",
+      "pubmed:25790278",
+      "pubmed:26948801",
+      "pubmed:34812616",
+      "pubmed:37442941",
+      "pubmed:37468498",
+      "pubmed:37659195",
       "reaxys:10191346",
       "wikipedia.en:Cinacalcet"
     ],
@@ -133,6 +143,54 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/17652181/"
     },
     {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23465611",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23465611/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25790278",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25790278/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34812616",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34812616/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37442941",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37442941/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37659195",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37659195/"
+    },
+    {
       "database": "reaxys",
       "id": "10191346",
       "description": "reaxys",
@@ -173,6 +231,19 @@
       ]
     },
     {
+      "name": "AMG073",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "CNC",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -180,6 +251,19 @@
         {
           "database": null,
           "id": "patent",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "KRN-1493",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

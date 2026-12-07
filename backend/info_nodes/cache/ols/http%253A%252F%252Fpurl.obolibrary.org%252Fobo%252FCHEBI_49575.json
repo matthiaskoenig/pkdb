@@ -8,8 +8,48 @@
     "7-chloro-1,3-dihydro-1-methyl-5-phenyl-2H-1,4-benzodiazepin-2-one",
     "7-chloro-1-methyl-5-phenyl-1,3-dihydro-2H-1,4-benzodiazepin-2-one",
     "7-chloro-1-methyl-5-phenyl-1,3-dihydro-2H-1,4-benzodiazepin-2-one",
+    "Alupram 10",
+    "Alupram 2",
+    "Alupram 5",
+    "Ansiolisina",
+    "Apozepam",
+    "Atensine",
+    "Centrazepam",
+    "Diacepin",
+    "Dialar fte",
+    "Dialar",
+    "Diastat acudial",
+    "Diastat",
+    "Diazepam civ",
+    "Diazepam intensol",
     "Diazepam",
+    "Dizac",
+    "E-pam",
+    "LA III",
+    "LA-III",
+    "Libervant",
+    "NRL-1",
+    "NSC-169897",
+    "NSC-77518",
+    "Paxel",
+    "Q-pam",
+    "RO 5-2807",
+    "RO-52807",
+    "Relanium",
+    "Scriptopam",
+    "Serenack",
+    "Servizepam",
+    "Solis",
+    "Stesolid",
+    "Tensium",
+    "Tranimul",
+    "Tranquase",
+    "Valclair",
     "Valium",
+    "Valrelease",
+    "Valtoco",
+    "Vivol",
+    "WY-3467",
     "methyl diazepinone"
   ],
   "annotation": {
@@ -28,8 +68,58 @@
       "lincs.smallmolecule:LSM-2359",
       "pdb-ccd:DZP",
       "pubmed:11925051",
+      "pubmed:15111",
       "pubmed:16365514",
       "pubmed:16780966",
+      "pubmed:17746",
+      "pubmed:22748",
+      "pubmed:2579237",
+      "pubmed:26804",
+      "pubmed:27634",
+      "pubmed:2984422",
+      "pubmed:2985787",
+      "pubmed:2993620",
+      "pubmed:3001304",
+      "pubmed:3029372",
+      "pubmed:31473",
+      "pubmed:31475",
+      "pubmed:31478",
+      "pubmed:31483",
+      "pubmed:34039",
+      "pubmed:42799",
+      "pubmed:490555",
+      "pubmed:561846",
+      "pubmed:592339",
+      "pubmed:6094812",
+      "pubmed:6103958",
+      "pubmed:6103959",
+      "pubmed:6103962",
+      "pubmed:6105215",
+      "pubmed:6105221",
+      "pubmed:6110780",
+      "pubmed:6113284",
+      "pubmed:6121916",
+      "pubmed:6127410",
+      "pubmed:6127411",
+      "pubmed:6131127",
+      "pubmed:6131132",
+      "pubmed:6138436",
+      "pubmed:6138437",
+      "pubmed:628001",
+      "pubmed:6325688",
+      "pubmed:6330305",
+      "pubmed:6330354",
+      "pubmed:6681844",
+      "pubmed:6716399",
+      "pubmed:6876077",
+      "pubmed:7190614",
+      "pubmed:7265121",
+      "pubmed:7359533",
+      "pubmed:7381845",
+      "pubmed:817021",
+      "pubmed:874970",
+      "pubmed:926122",
+      "pubmed:9511",
       "reaxys:754371",
       "vsdb:2972",
       "wikipedia.en:Diazepam"
@@ -147,6 +237,12 @@
     },
     {
       "database": "pubmed",
+      "id": "15111",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15111/"
+    },
+    {
+      "database": "pubmed",
       "id": "16365514",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16365514/"
@@ -156,6 +252,300 @@
       "id": "16780966",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16780966/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17746",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17746/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22748",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22748/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2579237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2579237/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26804",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26804/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27634",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27634/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2984422",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2984422/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2985787",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2985787/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2993620",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2993620/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3001304",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3001304/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3029372",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3029372/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31473",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31473/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31475",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31475/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31478",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31478/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31483",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31483/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34039",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34039/"
+    },
+    {
+      "database": "pubmed",
+      "id": "42799",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42799/"
+    },
+    {
+      "database": "pubmed",
+      "id": "490555",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/490555/"
+    },
+    {
+      "database": "pubmed",
+      "id": "561846",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/561846/"
+    },
+    {
+      "database": "pubmed",
+      "id": "592339",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/592339/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6103958",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6103958/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6103959",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6103959/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6103962",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6103962/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6105215",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6105215/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6105221",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6105221/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6110780",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6110780/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6113284",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6113284/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6121916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6121916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6127410",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6127410/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6127411",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6127411/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6131127",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6131127/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6131132",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6131132/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6138436",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6138436/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6138437",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6138437/"
+    },
+    {
+      "database": "pubmed",
+      "id": "628001",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/628001/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6325688",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6325688/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6330305",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6330305/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6330354",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6330354/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6681844",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6681844/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6716399",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6716399/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6876077",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6876077/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7190614",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7190614/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7265121",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7265121/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7359533",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7359533/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7381845",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7381845/"
+    },
+    {
+      "database": "pubmed",
+      "id": "817021",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/817021/"
+    },
+    {
+      "database": "pubmed",
+      "id": "874970",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/874970/"
+    },
+    {
+      "database": "pubmed",
+      "id": "926122",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/926122/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9511",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9511/"
     },
     {
       "database": "reaxys",
@@ -217,6 +607,188 @@
       ]
     },
     {
+      "name": "Alupram 10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Alupram 2",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Alupram 5",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ansiolisina",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Apozepam",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Atensine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Centrazepam",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Diacepin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dialar fte",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dialar",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Diastat acudial",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Diastat",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Diazepam civ",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Diazepam intensol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Diazepam",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -230,6 +802,292 @@
       ]
     },
     {
+      "name": "Dizac",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "E-pam",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "LA III",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "LA-III",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Libervant",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NRL-1",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-169897",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-77518",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Paxel",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Q-pam",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "RO 5-2807",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "RO-52807",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Relanium",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Scriptopam",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Serenack",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Servizepam",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Solis",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Stesolid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tensium",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tranimul",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tranquase",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Valclair",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Valium",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -237,6 +1095,58 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Valrelease",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Valtoco",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vivol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "WY-3467",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

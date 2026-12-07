@@ -3,7 +3,7 @@
   "lang": "en",
   "description": [],
   "synonyms": [
-    "(2S,3S,4S,5R,6R)-3,4,5-trihydroxy-6-{[(1S,5R,13R,14S,17R)-10-methoxy-4-methyl-12-oxa-4-azapentacyclo[9.6.1.0¹,¹³.0⁵,¹⁷.0⁷,¹⁸]octadeca-7,9,11(18),15-tetraen-14-yl]oxy}oxane-2-carboxylic acid",
+    "(2S,3S,4S,5R,6R)-3,4,5-trihydroxy-6-{[(1S,5R,13R,14S,17R)-10-methoxy-4-methyl-12-oxa-4-azapentacyclo[9.6.1.0\u00b9,\u00b9\u00b3.0\u2075,\u00b9\u2077.0\u2077,\u00b9\u2078]octadeca-7,9,11(18),15-tetraen-14-yl]oxy}oxane-2-carboxylic acid",
     "C16577",
     "Codeine glucuronide",
     "Glucopyranosiduronic acid, codeine, b-D- (6CI)",
@@ -130,7 +130,7 @@
   ],
   "obo_synonym": [
     {
-      "name": "(2S,3S,4S,5R,6R)-3,4,5-trihydroxy-6-{[(1S,5R,13R,14S,17R)-10-methoxy-4-methyl-12-oxa-4-azapentacyclo[9.6.1.0¹,¹³.0⁵,¹⁷.0⁷,¹⁸]octadeca-7,9,11(18),15-tetraen-14-yl]oxy}oxane-2-carboxylic acid",
+      "name": "(2S,3S,4S,5R,6R)-3,4,5-trihydroxy-6-{[(1S,5R,13R,14S,17R)-10-methoxy-4-methyl-12-oxa-4-azapentacyclo[9.6.1.0\u00b9,\u00b9\u00b3.0\u2075,\u00b9\u2077.0\u2077,\u00b9\u2078]octadeca-7,9,11(18),15-tetraen-14-yl]oxy}oxane-2-carboxylic acid",
       "scope": "hasRelatedSynonym",
       "type": null,
       "xrefs": [

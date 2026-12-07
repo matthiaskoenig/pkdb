@@ -2,12 +2,13 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_139271",
   "lang": "en",
   "description": [
-    "A C<small><sub>21</sub></small>-steroid that is cortisol bearing an additional hydroxy substituent at the 6β-position. In humans, it is produced as a metabolite of cortisol by cytochrome p450-3A4 (CYP3A4, an important enzyme involved in the metabolism of a variety of exogenous and endogenous compounds) and can be used to detect moderate and potent CYP3A4 inhibition in vivo."
+    "A C<small><sub>21</sub></small>-steroid that is cortisol bearing an additional hydroxy substituent at the 6\u03b2-position. In humans, it is produced as a metabolite of cortisol by cytochrome p450-3A4 (CYP3A4, an important enzyme involved in the metabolism of a variety of exogenous and endogenous compounds) and can be used to detect moderate and potent CYP3A4 inhibition in vivo."
   ],
   "synonyms": [
     "(6beta,11beta)-6,11,17,21-tetrahydroxypregn-4-ene-3,20-dione",
     "6beta,11beta,17,21-tetrahydroxypregn-4-ene-3,20-dione",
     "6beta,11beta,17,21-tetrahydroxypregn-4-ene-3,20-dione",
+    "6beta,11beta,17alpha,21-tetrahydroxypregn-4-ene-3,20-dione",
     "6beta-HO-cortisol",
     "6beta-OH-cortisol",
     "6beta-hydroxycortisol",
@@ -159,6 +160,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "6beta,11beta,17alpha,21-tetrahydroxypregn-4-ene-3,20-dione",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "submitter",
           "description": null,
           "url": null
         }

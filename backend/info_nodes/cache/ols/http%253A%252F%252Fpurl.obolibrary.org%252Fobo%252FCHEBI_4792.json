@@ -8,11 +8,17 @@
     "2-chloro-1,1,2-trifluoroethyl difluoromethyl ether",
     "2-chloro-1-(difluoromethoxy)-1,1,2-trifluoroethane",
     "2-chloro-1-(difluoromethoxy)-1,1,2-trifluoroethane",
+    "ANESTHETIC COMPOUND NO. 347",
     "Alyrane",
+    "Compound 347",
     "Efrane",
     "Enflurane",
     "Ethrane",
-    "Methylflurether"
+    "Methylflurether",
+    "NSC-115944",
+    "Ohio 347",
+    "R-E-235CA2",
+    "enflurano"
   ],
   "annotation": {
     "charge": [
@@ -27,9 +33,17 @@
       "kegg.drug:D00543",
       "patent:AU2014277860",
       "patent:US5783199",
+      "pubmed:15646539",
+      "pubmed:16472241",
+      "pubmed:17544548",
+      "pubmed:1955879",
+      "pubmed:20014752",
+      "pubmed:22194678",
       "pubmed:23934553",
       "pubmed:25386744",
+      "pubmed:7108906",
       "pubmed:7457058",
+      "pubmed:8941388",
       "reaxys:1903921",
       "wikipedia.en:Enflurane"
     ],
@@ -124,6 +138,42 @@
     },
     {
       "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17544548",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17544548/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1955879",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1955879/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
       "id": "23934553",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23934553/"
@@ -136,9 +186,21 @@
     },
     {
       "database": "pubmed",
+      "id": "7108906",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7108906/"
+    },
+    {
+      "database": "pubmed",
       "id": "7457058",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7457058/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8941388",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8941388/"
     },
     {
       "database": "reaxys",
@@ -194,6 +256,19 @@
       ]
     },
     {
+      "name": "ANESTHETIC COMPOUND NO. 347",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Alyrane",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -201,6 +276,19 @@
         {
           "database": null,
           "id": "nist",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Compound 347",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -253,6 +341,58 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-115944",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ohio 347",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "R-E-235CA2",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "enflurano",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

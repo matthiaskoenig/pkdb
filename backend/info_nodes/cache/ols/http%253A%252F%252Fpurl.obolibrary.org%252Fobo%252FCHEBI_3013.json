@@ -9,7 +9,20 @@
     "3-benzyl-6-(trifluoromethyl)-3,4-dihydro-2H-1,2,4-benzothiadiazine-7-sulfonamide 1,1-dioxide",
     "3-benzyl-6-(trifluoromethyl)-3,4-dihydro-2H-1,2,4-benzothiadiazine-7-sulfonamide 1,1-dioxide",
     "6-trifluoromethyl-3-benzyl-7-sulfamyl-3,4-dihydro-1,2,4-benzothiadiazine 1,1-dioxide",
+    "Aprinox",
+    "Bendroflumethiazide component of corzide",
     "Bendroflumethiazide",
+    "Berkozide",
+    "Centyl",
+    "NSC-758229",
+    "Naturetin",
+    "Naturetin-10",
+    "Naturetin-2.5",
+    "Naturetin-5",
+    "Neo-bendromax 2.5",
+    "Neo-bendromax 5",
+    "Neo-naclex",
+    "Urizide",
     "bendrofluazide",
     "bendroflumethiazide",
     "bendroflumethiazidum",
@@ -29,7 +42,15 @@
       "lincs.smallmolecule:LSM-1816",
       "patent:GB863474",
       "patent:US3392168",
+      "pubmed:15646539",
       "pubmed:19056282",
+      "pubmed:20020916",
+      "pubmed:22194678",
+      "pubmed:22961681",
+      "pubmed:26948801",
+      "pubmed:37468498",
+      "pubmed:38318365",
+      "pubmed:39161321",
       "reaxys:373316",
       "wikipedia.en:Bendroflumethiazide"
     ],
@@ -127,9 +148,57 @@
     },
     {
       "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
       "id": "19056282",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19056282/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "39161321",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39161321/"
     },
     {
       "database": "reaxys",
@@ -198,6 +267,32 @@
       ]
     },
     {
+      "name": "Aprinox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Bendroflumethiazide component of corzide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Bendroflumethiazide",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -205,6 +300,149 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Berkozide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Centyl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-758229",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Naturetin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Naturetin-10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Naturetin-2.5",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Naturetin-5",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Neo-bendromax 2.5",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Neo-bendromax 5",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Neo-naclex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Urizide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

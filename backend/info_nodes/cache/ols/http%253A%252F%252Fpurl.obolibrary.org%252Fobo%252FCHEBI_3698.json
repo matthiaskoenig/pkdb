@@ -7,9 +7,14 @@
   "synonyms": [
     "(1S,9S)-9-{[(2S)-1-ethoxy-1-oxo-4-phenylbutan-2-yl]amino}-10-oxooctahydro-6H-pyridazino[1,2-a][1,2]diazepine-1-carboxylic acid",
     "(1S,9S)-9-{[(2S)-1-ethoxy-1-oxo-4-phenylbutan-2-yl]amino}-10-oxooctahydro-6H-pyridazino[1,2-a][1,2]diazepine-1-carboxylic acid",
+    "Anhydrous cilazapril",
     "Cilazapril anhydrous",
+    "Cilazapril monohydrate",
     "Dynorm",
     "Inhibace",
+    "Initiss",
+    "RO 31-2848/006",
+    "RO-312848006",
     "Ro 34-2848",
     "Vascace",
     "Vascase",
@@ -26,15 +31,21 @@
       "drugcentral:641",
       "hmdb:HMDB0015433",
       "kegg.drug:D07699",
+      "pubmed:11895100",
+      "pubmed:15646539",
       "pubmed:18297254",
       "pubmed:1836986",
+      "pubmed:18834112",
+      "pubmed:19932971",
       "pubmed:21760854",
+      "pubmed:22194678",
       "pubmed:24383331",
       "pubmed:24754013",
       "pubmed:25272892",
       "pubmed:28334985",
       "pubmed:28445944",
       "pubmed:31531043",
+      "pubmed:37468498",
       "wikipedia.en:Cilazapril"
     ],
     "generalized_empirical_formula": [
@@ -110,6 +121,18 @@
     },
     {
       "database": "pubmed",
+      "id": "11895100",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11895100/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
       "id": "18297254",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18297254/"
@@ -122,9 +145,27 @@
     },
     {
       "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19932971",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19932971/"
+    },
+    {
+      "database": "pubmed",
       "id": "21760854",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21760854/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
     },
     {
       "database": "pubmed",
@@ -163,6 +204,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/31531043/"
     },
     {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
       "database": "wikipedia.en",
       "id": "Cilazapril",
       "description": "wikipedia.en",
@@ -197,6 +244,19 @@
       ]
     },
     {
+      "name": "Anhydrous cilazapril",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Cilazapril anhydrous",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -204,6 +264,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cilazapril monohydrate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -230,6 +303,45 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Initiss",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "RO 31-2848/006",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "RO-312848006",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -326,6 +438,9 @@
     },
     "has_role": {
       "href": "http://www.ebi.ac.uk/ols4/api/ontologies/chebi/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FCHEBI_3698/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0000087"
+    },
+    "is_protonated_form_of": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/chebi/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FCHEBI_3698/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0018034"
     },
     "has_functional_parent": {
       "href": "http://www.ebi.ac.uk/ols4/api/ontologies/chebi/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FCHEBI_3698/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0018038"

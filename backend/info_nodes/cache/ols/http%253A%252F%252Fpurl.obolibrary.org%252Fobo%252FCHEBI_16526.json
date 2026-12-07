@@ -11,9 +11,13 @@
     "CO2",
     "Carbon dioxide",
     "Carbon dioxide",
+    "Dry ice (solid form)",
     "E 290",
     "E-290",
     "E290",
+    "INS NO.290",
+    "INS-290",
+    "NSC-81688",
     "R-744",
     "[CO2]",
     "carbon dioxide",
@@ -55,6 +59,7 @@
       "pubmed:19043767",
       "pubmed:19259576",
       "pubmed:19854893",
+      "pubmed:21251841",
       "pubmed:23384758",
       "pubmed:23828359",
       "pubmed:24258718",
@@ -275,6 +280,12 @@
     },
     {
       "database": "pubmed",
+      "id": "21251841",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21251841/"
+    },
+    {
+      "database": "pubmed",
       "id": "23384758",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23384758/"
@@ -459,6 +470,19 @@
       ]
     },
     {
+      "name": "Dry ice (solid form)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "E 290",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -492,6 +516,45 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "INS NO.290",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "INS-290",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-81688",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

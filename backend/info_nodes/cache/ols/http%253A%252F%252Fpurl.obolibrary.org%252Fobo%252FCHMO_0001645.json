@@ -2,7 +2,7 @@
   "iri": "http://purl.obolibrary.org/obo/CHMO_0001645",
   "lang": "en",
   "description": [
-    "A filtration in which \"a separation process whereby a solution containing a solute of molecular size significantly greater than that of the solvent molecule is removed from the solvent by the application of hydraulic pressure which forces only the solvent to flow through a suitable membrane, usually having a pore size in the range 0.001–0.1 μm.\""
+    "A filtration in which \"a separation process whereby a solution containing a solute of molecular size significantly greater than that of the solvent molecule is removed from the solvent by the application of hydraulic pressure which forces only the solvent to flow through a suitable membrane, usually having a pore size in the range 0.001\u20130.1 \u03bcm.\""
   ],
   "synonyms": [
     "UF",

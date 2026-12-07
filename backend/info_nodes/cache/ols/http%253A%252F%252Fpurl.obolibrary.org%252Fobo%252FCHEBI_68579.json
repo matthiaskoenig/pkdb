@@ -8,7 +8,12 @@
     "5-chloro-N-({(5S)-2-oxo-3-[4-(3-oxomorpholin-4-yl)phenyl]-1,3-oxazolidin-5-yl}methyl)thiophene-2-carboxamide",
     "5-chloro-N-({(5S)-2-oxo-3-[4-(3-oxomorpholin-4-yl)phenyl]-1,3-oxazolidin-5-yl}methyl)thiophene-2-carboxamide",
     "BAY 59-7939",
+    "BAY-59-7939",
     "BAY59-7939",
+    "JNJ-39039039",
+    "JNJ39039039",
+    "Rivaroxaban accord",
+    "Rivaroxaban viatris (previously rivaroxaban mylan)",
     "Xarelto",
     "rivaroxaban"
   ],
@@ -40,6 +45,10 @@
       "patent:WO2012051692",
       "pdb-ccd:RIV",
       "pmc:PMC7292653",
+      "pubmed:16161994",
+      "pubmed:19297154",
+      "pubmed:20503967",
+      "pubmed:21732671",
       "pubmed:22042412",
       "pubmed:22173426",
       "pubmed:22187012",
@@ -65,7 +74,21 @@
       "pubmed:22958812",
       "pubmed:23006523",
       "pubmed:23014816",
+      "pubmed:23124211",
+      "pubmed:23644213",
+      "pubmed:23956101",
+      "pubmed:24175584",
+      "pubmed:25179681",
+      "pubmed:25559742",
+      "pubmed:25882520",
+      "pubmed:25911624",
+      "pubmed:26114810",
+      "pubmed:28408226",
+      "pubmed:29072911",
+      "pubmed:30446438",
+      "pubmed:30590258",
       "pubmed:30653475",
+      "pubmed:31563807",
       "pubmed:31784708",
       "pubmed:32002769",
       "pubmed:32023227",
@@ -79,6 +102,13 @@
       "pubmed:32519800",
       "pubmed:32548552",
       "pubmed:32548556",
+      "pubmed:33089691",
+      "pubmed:36462436",
+      "pubmed:36634753",
+      "pubmed:37468498",
+      "pubmed:37478556",
+      "pubmed:38889609",
+      "pubmed:38913497",
       "reaxys:10206739",
       "wikipedia.en:Rivaroxaban"
     ],
@@ -263,6 +293,30 @@
     },
     {
       "database": "pubmed",
+      "id": "16161994",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16161994/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19297154",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19297154/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20503967",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20503967/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21732671",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21732671/"
+    },
+    {
+      "database": "pubmed",
       "id": "22042412",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22042412/"
@@ -413,9 +467,93 @@
     },
     {
       "database": "pubmed",
+      "id": "23124211",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23124211/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23644213",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23644213/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24175584",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24175584/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25179681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25179681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25559742",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25559742/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25882520",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25882520/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25911624",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25911624/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26114810",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26114810/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28408226",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28408226/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29072911",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29072911/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30446438",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30446438/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30590258",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30590258/"
+    },
+    {
+      "database": "pubmed",
       "id": "30653475",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/30653475/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31563807",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31563807/"
     },
     {
       "database": "pubmed",
@@ -496,6 +634,48 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/32548556/"
     },
     {
+      "database": "pubmed",
+      "id": "33089691",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33089691/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36462436",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36462436/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36634753",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36634753/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37478556",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37478556/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38889609",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38889609/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38913497",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38913497/"
+    },
+    {
       "database": "reaxys",
       "id": "10206739",
       "description": "reaxys",
@@ -549,6 +729,19 @@
       ]
     },
     {
+      "name": "BAY-59-7939",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "BAY59-7939",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -556,6 +749,58 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "JNJ-39039039",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "JNJ39039039",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rivaroxaban accord",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rivaroxaban viatris (previously rivaroxaban mylan)",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

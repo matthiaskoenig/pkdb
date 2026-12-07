@@ -2,7 +2,7 @@
   "iri": "http://purl.obolibrary.org/obo/CHMO_0000751",
   "lang": "en",
   "description": [
-    "Mass spectrometry where a sample mixture is first separated by liquid chromatography before being ionised by forcing the solution (usually in an organic solvent) through a small heated capillary (at a flow rate of 1–10 L min-1) into an electric field to produce a very fine mist of charged droplets."
+    "Mass spectrometry where a sample mixture is first separated by liquid chromatography before being ionised by forcing the solution (usually in an organic solvent) through a small heated capillary (at a flow rate of 1\u201310 L min-1) into an electric field to produce a very fine mist of charged droplets."
   ],
   "synonyms": [
     "LC-ESI-MS",
@@ -30,7 +30,7 @@
   "in_subset": null,
   "obo_definition_citation": [
     {
-      "definition": "Mass spectrometry where a sample mixture is first separated by liquid chromatography before being ionised by forcing the solution (usually in an organic solvent) through a small heated capillary (at a flow rate of 1–10 L min-1) into an electric field to produce a very fine mist of charged droplets.",
+      "definition": "Mass spectrometry where a sample mixture is first separated by liquid chromatography before being ionised by forcing the solution (usually in an organic solvent) through a small heated capillary (at a flow rate of 1\u201310 L min-1) into an electric field to produce a very fine mist of charged droplets.",
       "oboXrefs": [
         {
           "database": null,

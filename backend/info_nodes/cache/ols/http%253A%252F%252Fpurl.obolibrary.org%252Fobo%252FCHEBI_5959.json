@@ -10,7 +10,23 @@
     "2-butyl-3-{[2'-(1H-tetrazol-5-yl)biphenyl-4-yl]methyl}-1,3-diazaspiro[4.4]non-1-en-4-one",
     "Avapro",
     "BMS 186295",
+    "BMS-186295",
+    "Irbesartan bms",
+    "Irbesartan component of avalide",
+    "Irbesartan component of coaprovel",
+    "Irbesartan component of ibersartan/hydrochlorothiazide  ibersartan",
+    "Irbesartan component of ibersartan/hydrochlorothiazide teva  ibersartan",
+    "Irbesartan component of ibersartan/hydrochlorothiazide zentiva  ibersartan",
+    "Irbesartan component of ifirmacombi",
+    "Irbesartan teva",
+    "Irbesartan zentiva (previously irbesartan winthrop)",
+    "Irbesartan zentiva",
     "Irbesartan",
+    "NSC-758696",
+    "SR 47436",
+    "SR-47436",
+    "Sabervel",
+    "Sarbevel",
     "irbesartan"
   ],
   "annotation": {
@@ -26,9 +42,53 @@
       "lincs.smallmolecule:LSM-3338",
       "patent:US5270317",
       "patent:WO9114679",
+      "pubmed:10669559",
+      "pubmed:10893306",
+      "pubmed:12190306",
+      "pubmed:12361407",
+      "pubmed:12643919",
+      "pubmed:12773029",
       "pubmed:15101793",
       "pubmed:15210574",
       "pubmed:15526904",
+      "pubmed:15634011",
+      "pubmed:15646539",
+      "pubmed:15974591",
+      "pubmed:16220969",
+      "pubmed:17870541",
+      "pubmed:18426954",
+      "pubmed:18768239",
+      "pubmed:20014752",
+      "pubmed:20553011",
+      "pubmed:20843939",
+      "pubmed:21071232",
+      "pubmed:21185626",
+      "pubmed:21321060",
+      "pubmed:21601448",
+      "pubmed:22194678",
+      "pubmed:22410249",
+      "pubmed:22931505",
+      "pubmed:23122933",
+      "pubmed:23241029",
+      "pubmed:23571415",
+      "pubmed:23956101",
+      "pubmed:24799086",
+      "pubmed:26948801",
+      "pubmed:27474928",
+      "pubmed:28383274",
+      "pubmed:28666735",
+      "pubmed:31158845",
+      "pubmed:31439379",
+      "pubmed:32031812",
+      "pubmed:32272420",
+      "pubmed:32463237",
+      "pubmed:32511920",
+      "pubmed:32985885",
+      "pubmed:34413955",
+      "pubmed:36111355",
+      "pubmed:37468498",
+      "pubmed:8230127",
+      "pubmed:8576904",
       "reaxys:6620400",
       "wikipedia.en:Irbesartan"
     ],
@@ -123,6 +183,42 @@
     },
     {
       "database": "pubmed",
+      "id": "10669559",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10669559/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10893306",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10893306/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12190306",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12190306/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12361407",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12361407/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12643919",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12643919/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12773029",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12773029/"
+    },
+    {
+      "database": "pubmed",
       "id": "15101793",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15101793/"
@@ -138,6 +234,234 @@
       "id": "15526904",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15526904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15634011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15634011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15974591",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15974591/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16220969",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16220969/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18768239",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18768239/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21071232",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21071232/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21185626",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21185626/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21321060",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21321060/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21601448",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21601448/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22410249",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22410249/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22931505",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22931505/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23122933",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23122933/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23241029",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23241029/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24799086",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24799086/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27474928",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27474928/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28383274",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28383274/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28666735",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28666735/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31158845",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31158845/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31439379",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31439379/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32031812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32031812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32272420",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32272420/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32463237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32463237/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32511920",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32511920/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32985885",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32985885/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34413955",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34413955/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36111355",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36111355/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8230127",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8230127/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8576904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8576904/"
     },
     {
       "database": "reaxys",
@@ -219,6 +543,149 @@
       ]
     },
     {
+      "name": "BMS-186295",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Irbesartan bms",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Irbesartan component of avalide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Irbesartan component of coaprovel",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Irbesartan component of ibersartan/hydrochlorothiazide  ibersartan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Irbesartan component of ibersartan/hydrochlorothiazide teva  ibersartan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Irbesartan component of ibersartan/hydrochlorothiazide zentiva  ibersartan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Irbesartan component of ifirmacombi",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Irbesartan teva",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Irbesartan zentiva (previously irbesartan winthrop)",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Irbesartan zentiva",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Irbesartan",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -226,6 +693,71 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-758696",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SR 47436",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SR-47436",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sabervel",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sarbevel",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

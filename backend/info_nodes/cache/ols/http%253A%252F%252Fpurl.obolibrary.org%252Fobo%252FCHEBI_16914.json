@@ -10,7 +10,38 @@
     "2-carboxyphenol",
     "2-hydroxybenzoic acid",
     "2-hydroxybenzoic acid",
+    "Acnisal",
+    "Bazuka",
+    "Compound v",
+    "Cuplex verruca",
+    "Duofilm",
+    "Edinburgh",
+    "Erytex",
+    "FEMA NO. 3985",
+    "Gppe paint",
+    "Jadit",
+    "K-557",
+    "Keralyt",
+    "Lamivudine impurity, salicylic acid-",
+    "Lamivudine related compound salicylic acid",
+    "Metanium",
+    "NSC-180",
+    "Necol",
+    "Noxacorn",
+    "Occlusal",
+    "Phiso-clear",
+    "Phytex",
+    "Phytocil",
+    "Posalfilin",
+    "Pyralvex",
+    "Salactol",
+    "Salatac",
+    "Salicylic acid rs",
     "Salicylic acid",
+    "Thwart",
+    "Toepedo",
+    "Verrugon",
+    "Wartex",
     "o-Hydroxybenzoic acid",
     "o-carboxyphenol",
     "o-hydroxybenzoic acid"
@@ -31,15 +62,65 @@
       "lincs.smallmolecule:LSM-4763",
       "metacyc.compound:CPD-110",
       "pdb-ccd:SAL",
+      "pubmed:10049739",
+      "pubmed:10220563",
+      "pubmed:10579682",
+      "pubmed:10649970",
+      "pubmed:10660625",
+      "pubmed:10821711",
+      "pubmed:10836148",
+      "pubmed:10866370",
+      "pubmed:10891117",
+      "pubmed:10929807",
       "pubmed:11016405",
+      "pubmed:11099697",
+      "pubmed:11300874",
+      "pubmed:11306713",
+      "pubmed:11325231",
+      "pubmed:11428920",
+      "pubmed:11520193",
+      "pubmed:11728183",
+      "pubmed:12065749",
+      "pubmed:12130730",
+      "pubmed:12477346",
+      "pubmed:12801233",
       "pubmed:12865403",
+      "pubmed:12954186",
+      "pubmed:13215",
+      "pubmed:14762099",
+      "pubmed:15068970",
+      "pubmed:15640378",
+      "pubmed:15801837",
+      "pubmed:15857133",
       "pubmed:1650428",
+      "pubmed:16789751",
+      "pubmed:17258462",
+      "pubmed:17418579",
+      "pubmed:17428669",
+      "pubmed:17553798",
+      "pubmed:17606680",
+      "pubmed:17768049",
+      "pubmed:17827020",
+      "pubmed:17927202",
+      "pubmed:17931865",
+      "pubmed:18396854",
       "pubmed:19400653",
       "pubmed:19816125",
       "pubmed:22770225",
       "pubmed:29079364",
+      "pubmed:3097317",
+      "pubmed:309947",
+      "pubmed:309948",
       "pubmed:32807953",
       "pubmed:3425858",
+      "pubmed:3599019",
+      "pubmed:3820215",
+      "pubmed:6802973",
+      "pubmed:8021657",
+      "pubmed:8158169",
+      "pubmed:9544199",
+      "pubmed:9650585",
+      "pubmed:9677265",
       "reaxys:774890",
       "wikipedia.en:Salicylic_Acid"
     ],
@@ -157,9 +238,135 @@
     },
     {
       "database": "pubmed",
+      "id": "10049739",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10049739/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10220563",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10220563/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10579682",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10579682/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10649970",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10649970/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10660625",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10660625/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10821711",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10821711/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10836148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836148/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10866370",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10866370/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10929807",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10929807/"
+    },
+    {
+      "database": "pubmed",
       "id": "11016405",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11016405/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11099697",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11099697/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11300874",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11300874/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11306713",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11306713/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11325231",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11325231/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11428920",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11428920/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11520193",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11520193/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12065749",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12065749/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12130730",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12130730/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12477346",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12477346/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12801233",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12801233/"
     },
     {
       "database": "pubmed",
@@ -169,9 +376,117 @@
     },
     {
       "database": "pubmed",
+      "id": "12954186",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12954186/"
+    },
+    {
+      "database": "pubmed",
+      "id": "13215",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/13215/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14762099",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14762099/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15068970",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15068970/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15640378",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15640378/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15801837",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15801837/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15857133",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15857133/"
+    },
+    {
+      "database": "pubmed",
       "id": "1650428",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/1650428/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16789751",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16789751/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17258462",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17258462/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17418579",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17418579/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17428669",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17428669/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17553798",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17553798/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17606680",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17606680/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17768049",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17768049/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17827020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17827020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17927202",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17927202/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17931865",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17931865/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18396854",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18396854/"
     },
     {
       "database": "pubmed",
@@ -199,6 +514,24 @@
     },
     {
       "database": "pubmed",
+      "id": "3097317",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3097317/"
+    },
+    {
+      "database": "pubmed",
+      "id": "309947",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/309947/"
+    },
+    {
+      "database": "pubmed",
+      "id": "309948",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/309948/"
+    },
+    {
+      "database": "pubmed",
       "id": "32807953",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/32807953/"
@@ -208,6 +541,54 @@
       "id": "3425858",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/3425858/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3599019",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3599019/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3820215",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3820215/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6802973",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6802973/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8021657",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8021657/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8158169",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8158169/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9544199",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9544199/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9650585",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9650585/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9677265",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9677265/"
     },
     {
       "database": "reaxys",
@@ -289,6 +670,357 @@
       ]
     },
     {
+      "name": "Acnisal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Bazuka",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Compound v",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cuplex verruca",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Duofilm",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Edinburgh",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Erytex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "FEMA NO. 3985",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Gppe paint",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Jadit",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "K-557",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Keralyt",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine impurity, salicylic acid-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine related compound salicylic acid",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Metanium",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-180",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Necol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Noxacorn",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Occlusal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Phiso-clear",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Phytex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Phytocil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Posalfilin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pyralvex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Salactol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Salatac",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Salicylic acid rs",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Salicylic acid",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -296,6 +1028,58 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Thwart",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Toepedo",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Verrugon",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Wartex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

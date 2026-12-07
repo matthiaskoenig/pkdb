@@ -1,0 +1,183 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/NCIT_C20450",
+  "lang": "en",
+  "description": [
+    "Vascular endothelial growth factor A (232 aa, ~27 kDa) is encoded by the human VEGFA gene. This protein plays a role in both cell proliferation and angiogenesis."
+  ],
+  "synonyms": [
+    "VEGF",
+    "VEGF-A",
+    "VEGF121",
+    "VEGF145",
+    "VEGF148",
+    "VEGF165",
+    "VEGF183",
+    "VEGF189",
+    "VEGF206",
+    "VPF",
+    "Vascular Endothelial Growth Factor A",
+    "Vascular Endothelial Growth Factor",
+    "Vascular Permeability Factor"
+  ],
+  "annotation": {
+    "ALT_DEFINITION": [
+      "A substance made by cells that stimulates new blood vessel formation."
+    ],
+    "Contributing_Source": [
+      "CTRP"
+    ],
+    "DesignNote": [
+      "Encoded by human VEGF Gene (PDGF/VEGF Family), widely expressed 232-amino acid 27 kD (precursor) VEGF exhibits seven isoforms: VEGF206, -189, -183, -165/VEGF, -148, -145, and -121. VEGF121 is acidic; VEGF165 is more basic and binds heparin/ECM; VEGF189 is very basic. VEGF is a disulfide-linked, 41-45 kD secreted homodimeric glycoprotein angiogenic growth factor; it may heterodimerize with PLGF. VEGF inhibits apoptosis and promotes endothelial proliferation, cell migration, and vascular permeabilization. VEGF interacts with VEGFR1/FLT-1 and VEGFR2/KDR/FLK1 receptors. VEGF145 may inhibit -165 binding to FLK1. Collapsin/semaphorin receptor Neuropilin-1 (VEGF165R) mediates neuronal cell guidance and binds VEGF165 and -145, but not -121; it enhances VEGF165/KDR binding and chemotaxis.  (OMIM, Swiss-Prot, LocusLink, and NCI)",
+      "The VEGF189, VEGF-165 and VEGF-121 isoforms are widely expressed, whereas the VEGF206 and VEGF-145 are uncommon. (UniProt)",
+      "Vascular endothelial growth factor A has multiple protein isoforms that range from ~15 kDa to ~27 kDa and are the result of alternative splicing. The isoforms are denoted by the term VEGF followed by the number of amino acids contained therein. This entry uses VEGF206 to represent the canonical vascular endothelial growth factor A."
+    ],
+    "Display_Name": [
+      "Vascular Endothelial Growth Factor A"
+    ],
+    "Legacy Concept Name": [
+      "Vascular_Endothelial_Growth_Factor"
+    ],
+    "OMIM_Number": [
+      "192240"
+    ],
+    "Preferred_Name": [
+      "Vascular Endothelial Growth Factor A"
+    ],
+    "Semantic_Type": [
+      "Amino Acid, Peptide, or Protein"
+    ],
+    "Swiss_Prot": [
+      "P15692"
+    ],
+    "UMLS_CUI": [
+      "C1171892"
+    ],
+    "code": [
+      "C20450"
+    ]
+  },
+  "label": "Vascular Endothelial Growth Factor A",
+  "ontology_name": "ncit",
+  "ontology_prefix": "NCIT",
+  "ontology_iri": "http://purl.obolibrary.org/obo/ncit.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": false,
+  "is_root": false,
+  "short_form": "NCIT_C20450",
+  "obo_id": "NCIT:C20450",
+  "in_subset": [
+    "NCIT_C116977",
+    "NCIT_C142799",
+    "NCIT_C142800"
+  ],
+  "obo_definition_citation": null,
+  "obo_xref": null,
+  "obo_synonym": [
+    {
+      "name": "VEGF",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "VEGF-A",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "VEGF121",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "VEGF145",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "VEGF148",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "VEGF165",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "VEGF183",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "VEGF189",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "VEGF206",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "VPF",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Vascular Endothelial Growth Factor A",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Vascular Endothelial Growth Factor",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Vascular Permeability Factor",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    }
+  ],
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C20450?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C20450/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C20450/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C20450/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C20450/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C20450/jstree"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C20450/graph"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

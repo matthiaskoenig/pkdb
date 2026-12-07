@@ -5,14 +5,18 @@
     "A member of the class of  biladienes that is a linear tetrapyrrole with the dipyrrole units being of both exovinyl and endovinyl type. A product of heme degradation, it is produced in the reticuloendothelial system by the reduction of biliverdin and transported to the liver as a complex with serum albumin."
   ],
   "synonyms": [
+    "(4z,15z)-bilirubin ix.alpha.",
     "1,10,19,22,23,24-hexahydro-2,7,13,17-tetramethyl-1,19-dioxo-3,18-divinylbiline-8,12-dipropionic acid",
     "2,17-diethenyl-1,10,19,22,23,24-hexahydro-3,7,13,18-tetramethyl-1,19-dioxo-21H-biline-8,12-dipropanoic acid",
     "2,7,13,17-tetramethyl-1,19-dioxo-3,18-divinyl-1,10,19,22,23,24-hexahydro-21H-biline-8,12-dipropanoic acid",
     "3,18-diethenyl-2,7,13,17-tetramethyl-1,19-dioxo-1,10,19,22,23,24-hexahydro-21H-biline-8,12-dipropanoic acid",
     "3,18-diethenyl-2,7,13,17-tetramethyl-1,19-dioxo-1,10,19,22,23,24-hexahydro-21H-biline-8,12-dipropanoic acid",
     "8,12-bis(2-carboxyethyl)-2,7,13,17-tetramethyl-3,18-divinylbiladiene-ac-1,19(21H,24H)-dione",
+    "Bilirubin ix.alpha.",
+    "Bilirubin test",
     "Bilirubin",
     "Bilirubin",
+    "NSC-26685",
     "bilirubin",
     "bilirubin",
     "bilirubin(Z,Z)",
@@ -30,11 +34,21 @@
       "knapsack:C00029828",
       "metacyc.compound:BILIRUBIN",
       "pdb-ccd:BLR",
+      "pubmed:10836148",
+      "pubmed:11134001",
+      "pubmed:12568656",
       "pubmed:12799017",
+      "pubmed:18304823",
       "pubmed:18442622",
+      "pubmed:20020916",
+      "pubmed:20190787",
+      "pubmed:20799726",
+      "pubmed:23571415",
       "pubmed:23763371",
       "pubmed:23768684",
+      "pubmed:24156291",
       "pubmed:30224965",
+      "pubmed:8045503",
       "pubmed:8605219",
       "pubmed:9587403",
       "reaxys:74376",
@@ -130,15 +144,63 @@
     },
     {
       "database": "pubmed",
+      "id": "10836148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836148/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11134001",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11134001/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12568656",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12568656/"
+    },
+    {
+      "database": "pubmed",
       "id": "12799017",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12799017/"
     },
     {
       "database": "pubmed",
+      "id": "18304823",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18304823/"
+    },
+    {
+      "database": "pubmed",
       "id": "18442622",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18442622/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20190787",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20190787/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20799726",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20799726/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
     },
     {
       "database": "pubmed",
@@ -154,9 +216,21 @@
     },
     {
       "database": "pubmed",
+      "id": "24156291",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24156291/"
+    },
+    {
+      "database": "pubmed",
       "id": "30224965",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/30224965/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8045503",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8045503/"
     },
     {
       "database": "pubmed",
@@ -218,6 +292,19 @@
         {
           "database": null,
           "id": "IUPAC",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "(4z,15z)-bilirubin ix.alpha.",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -289,6 +376,32 @@
       ]
     },
     {
+      "name": "Bilirubin ix.alpha.",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Bilirubin test",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Bilirubin",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -296,6 +409,32 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-26685",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "bilirubin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

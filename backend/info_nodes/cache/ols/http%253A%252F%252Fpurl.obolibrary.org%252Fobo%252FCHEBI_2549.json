@@ -2,14 +2,49 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_2549",
   "lang": "en",
   "description": [
-    "A member of the class of phenylethanolamines that is 4-(2-amino-1-hydroxyethyl)-2-(hydroxymethyl)phenol having a <em>tert</em>-butyl group attached to the nirogen atom. It acts as a β-adrenergic agonist used in the treatment of asthma and chronic obstructive pulmonary disease (COPD)."
+    "A member of the class of phenylethanolamines that is 4-(2-amino-1-hydroxyethyl)-2-(hydroxymethyl)phenol having a <em>tert</em>-butyl group attached to the nirogen atom. It acts as a \u03b2-adrenergic agonist used in the treatment of asthma and chronic obstructive pulmonary disease (COPD)."
   ],
   "synonyms": [
     "4-[2-(tert-butylamino)-1-hydroxyethyl]-2-(hydroxymethyl)phenol",
     "4-[2-(tert-butylamino)-1-hydroxyethyl]-2-(hydroxymethyl)phenol",
+    "Aerolin 400",
+    "Aerolin auto",
+    "Aerolin",
+    "Airomir",
+    "Airsalb",
     "Albuterol",
+    "Asmasal clickhaler",
+    "Asmasal spacehaler",
+    "Asmaven",
+    "Asmavent",
+    "Cobutolin",
+    "Combivent udvs",
+    "Combivent",
+    "Duoneb",
+    "Etinoline",
+    "Ipramol steri-neb",
+    "Kentamol",
+    "Libetist",
+    "Maxivent",
+    "NSC-757417",
+    "Proventil hfa",
     "Proventil",
-    "Salbutamol"
+    "Rimasal",
+    "SCH 13949W",
+    "SCH-13949W",
+    "Salamol e-breathe",
+    "Salapin",
+    "Salbulin novolizer",
+    "Salbutamol",
+    "Salbutamolum",
+    "Salbuvent",
+    "Salipraneb",
+    "Steri-neb salamol",
+    "Ventmax sr",
+    "Ventodisks",
+    "Ventolin cr",
+    "Ventolin e-breathe",
+    "Ventoline"
   ],
   "annotation": {
     "charge": [
@@ -22,6 +57,55 @@
       "hmdb:HMDB0001937",
       "kegg.drug:D02147",
       "lincs.smallmolecule:LSM-5178",
+      "pubmed:10821711",
+      "pubmed:10891117",
+      "pubmed:15646539",
+      "pubmed:16472241",
+      "pubmed:16680159",
+      "pubmed:16799554",
+      "pubmed:17417631",
+      "pubmed:18426954",
+      "pubmed:18834112",
+      "pubmed:19168263",
+      "pubmed:19245211",
+      "pubmed:19445515",
+      "pubmed:19586686",
+      "pubmed:19629",
+      "pubmed:20014752",
+      "pubmed:20070106",
+      "pubmed:20185316",
+      "pubmed:20402514",
+      "pubmed:20503",
+      "pubmed:20504",
+      "pubmed:21624500",
+      "pubmed:21652207",
+      "pubmed:22048522",
+      "pubmed:22178551",
+      "pubmed:22194678",
+      "pubmed:2231602",
+      "pubmed:22961681",
+      "pubmed:23956101",
+      "pubmed:23984907",
+      "pubmed:24799086",
+      "pubmed:24900851",
+      "pubmed:25592716",
+      "pubmed:26948801",
+      "pubmed:27239696",
+      "pubmed:27397500",
+      "pubmed:2836587",
+      "pubmed:2870189",
+      "pubmed:2903243",
+      "pubmed:2993621",
+      "pubmed:30852084",
+      "pubmed:33213146",
+      "pubmed:34547896",
+      "pubmed:35360904",
+      "pubmed:35671625",
+      "pubmed:37468498",
+      "pubmed:3820227",
+      "pubmed:38318365",
+      "pubmed:423210",
+      "pubmed:7154001",
       "pubmed:8267204",
       "pubmed:9847435",
       "reaxys:2213614",
@@ -106,6 +190,300 @@
     },
     {
       "database": "pubmed",
+      "id": "10821711",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10821711/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16680159",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16680159/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16799554",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16799554/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17417631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17417631/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19168263",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19168263/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19245211",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19245211/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19445515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19445515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19586686",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19586686/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19629",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19629/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20402514",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20402514/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20503",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20503/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20504",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20504/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21624500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21624500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21652207",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21652207/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22048522",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22048522/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22178551",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22178551/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2231602",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2231602/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23984907",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23984907/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24799086",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24799086/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24900851",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24900851/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25592716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25592716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27239696",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27239696/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27397500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27397500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2836587",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2836587/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2870189",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2870189/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2903243",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2903243/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2993621",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2993621/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30852084",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30852084/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33213146",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33213146/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34547896",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34547896/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35360904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35360904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35671625",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35671625/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3820227",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3820227/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "423210",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/423210/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7154001",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7154001/"
+    },
+    {
+      "database": "pubmed",
       "id": "8267204",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/8267204/"
@@ -157,6 +535,71 @@
       ]
     },
     {
+      "name": "Aerolin 400",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aerolin auto",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aerolin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Airomir",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Airsalb",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Albuterol",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -164,6 +607,201 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Asmasal clickhaler",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Asmasal spacehaler",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Asmaven",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Asmavent",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cobutolin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Combivent udvs",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Combivent",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Duoneb",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Etinoline",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ipramol steri-neb",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kentamol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Libetist",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Maxivent",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-757417",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Proventil hfa",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -183,6 +821,84 @@
       ]
     },
     {
+      "name": "Rimasal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SCH 13949W",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SCH-13949W",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Salamol e-breathe",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Salapin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Salbulin novolizer",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Salbutamol",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -190,6 +906,123 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Salbutamolum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Salbuvent",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Salipraneb",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Steri-neb salamol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ventmax sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ventodisks",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ventolin cr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ventolin e-breathe",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ventoline",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

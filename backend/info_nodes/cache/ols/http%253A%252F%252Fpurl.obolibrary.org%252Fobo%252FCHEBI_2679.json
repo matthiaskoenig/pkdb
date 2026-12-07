@@ -7,10 +7,19 @@
   "synonyms": [
     "1-Phenylpropan-2-amin",
     "1-phenyl-2-aminopropane",
+    "Adzenys er",
+    "Adzenys xr-odt",
+    "Amfetamin",
     "Amfetamine",
     "Amphetamin",
     "Amphetamine",
+    "Amphetamine, dl-",
     "Benzedrine",
+    "Dyanavel xr",
+    "Dyanavel",
+    "Mydayis (mixed salts of a single entity)",
+    "NSC-27159",
+    "Norephedrane",
     "alpha-methylbenzeneethaneamine",
     "alpha-methylphenylethylamine",
     "amfetamina",
@@ -38,8 +47,48 @@
       "hmdb:HMDB0014328",
       "kegg.compound:C07514",
       "kegg.drug:D07445",
+      "pubmed:10454528",
+      "pubmed:10956215",
+      "pubmed:1271416",
+      "pubmed:1542100",
+      "pubmed:15658857",
+      "pubmed:15857133",
+      "pubmed:17827020",
+      "pubmed:18426954",
+      "pubmed:1848295",
+      "pubmed:20014752",
+      "pubmed:20020916",
+      "pubmed:21055935",
+      "pubmed:22194678",
+      "pubmed:22407892",
+      "pubmed:22757",
+      "pubmed:23432203",
+      "pubmed:23477943",
       "pubmed:23889359",
       "pubmed:24408209",
+      "pubmed:25793650",
+      "pubmed:26948801",
+      "pubmed:28244748",
+      "pubmed:321782",
+      "pubmed:32492595",
+      "pubmed:3543362",
+      "pubmed:36244185",
+      "pubmed:37468498",
+      "pubmed:3950904",
+      "pubmed:6094812",
+      "pubmed:6681842",
+      "pubmed:7069716",
+      "pubmed:7086822",
+      "pubmed:7143352",
+      "pubmed:7143356",
+      "pubmed:7143357",
+      "pubmed:7143366",
+      "pubmed:722753",
+      "pubmed:7265121",
+      "pubmed:7310818",
+      "pubmed:7365744",
+      "pubmed:9618255",
+      "pubmed:9830022",
       "reaxys:507867",
       "wikipedia.en:Amphetamine"
     ],
@@ -116,6 +165,108 @@
     },
     {
       "database": "pubmed",
+      "id": "10454528",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10454528/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10956215",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10956215/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1271416",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1271416/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1542100",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1542100/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15658857",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15658857/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15857133",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15857133/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17827020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17827020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1848295",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1848295/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21055935",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21055935/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22407892",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22407892/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22757",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22757/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23432203",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23432203/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23477943",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23477943/"
+    },
+    {
+      "database": "pubmed",
       "id": "23889359",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23889359/"
@@ -125,6 +276,144 @@
       "id": "24408209",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24408209/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25793650",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25793650/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28244748",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28244748/"
+    },
+    {
+      "database": "pubmed",
+      "id": "321782",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/321782/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32492595",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32492595/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3543362",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3543362/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36244185",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36244185/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3950904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3950904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6681842",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6681842/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7069716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7069716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7086822",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7086822/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7143352",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7143352/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7143356",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7143356/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7143357",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7143357/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7143366",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7143366/"
+    },
+    {
+      "database": "pubmed",
+      "id": "722753",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/722753/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7265121",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7265121/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7310818",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7310818/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7365744",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7365744/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9618255",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9618255/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9830022",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9830022/"
     },
     {
       "database": "reaxys",
@@ -180,6 +469,45 @@
       ]
     },
     {
+      "name": "Adzenys er",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Adzenys xr-odt",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amfetamin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Amfetamine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -219,6 +547,19 @@
       ]
     },
     {
+      "name": "Amphetamine, dl-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Benzedrine",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -226,6 +567,71 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dyanavel xr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dyanavel",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mydayis (mixed salts of a single entity)",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-27159",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Norephedrane",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

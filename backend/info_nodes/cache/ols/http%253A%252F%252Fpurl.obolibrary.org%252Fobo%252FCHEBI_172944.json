@@ -7,7 +7,9 @@
   "synonyms": [
     "(3S,11aR)-N-(2,4-difluorobenzyl)-6-hydroxy-3-methyl-5,7-dioxo-2,3,5,7,11,11a-hexahydro[1,3]oxazolo[3,2-a]pyrido[1,2-d]pyrazine-8-carboxamide",
     "(3S,11aR)-N-(2,4-difluorobenzyl)-6-hydroxy-3-methyl-5,7-dioxo-2,3,5,7,11,11a-hexahydro[1,3]oxazolo[3,2-a]pyrido[1,2-d]pyrazine-8-carboxamide",
+    "Apretude",
     "CAB",
+    "Cabotegravir component of cabenuva",
     "GSK 1265744",
     "GSK 744",
     "GSK-1265744",
@@ -32,6 +34,7 @@
       "drugbank:DB11751",
       "kegg.drug:D10548",
       "pmc:PMC7776404",
+      "pubmed:23845180",
       "pubmed:24144896",
       "pubmed:24594934",
       "pubmed:25469523",
@@ -40,6 +43,7 @@
       "pubmed:29410019",
       "pubmed:29746267",
       "pubmed:31644481",
+      "pubmed:31972393",
       "pubmed:32164474",
       "pubmed:32341511",
       "pubmed:32361755",
@@ -118,7 +122,7 @@
       "database": "chemspider",
       "id": "30829503",
       "description": "chemspider",
-      "url": "http://www.chemspider.com/Chemical-Structure.30829503.html"
+      "url": "https://www.chemspider.com/30829503"
     },
     {
       "database": "drugbank",
@@ -137,6 +141,12 @@
       "id": "PMC7776404",
       "description": "pmc",
       "url": "http://europepmc.org/articles/PMC7776404"
+    },
+    {
+      "database": "pubmed",
+      "id": "23845180",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23845180/"
     },
     {
       "database": "pubmed",
@@ -185,6 +195,12 @@
       "id": "31644481",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/31644481/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31972393",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31972393/"
     },
     {
       "database": "pubmed",
@@ -371,6 +387,19 @@
       ]
     },
     {
+      "name": "Apretude",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "CAB",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -378,6 +407,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cabotegravir component of cabenuva",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

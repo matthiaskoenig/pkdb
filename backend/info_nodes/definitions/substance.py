@@ -3433,6 +3433,132 @@ SUBSTANCE_NODES: list[InfoNode] = [
         ],
         synonyms=[],
     ),
+    # serum biomarkers of angiogenesis and inflammation
+    Substance(
+        sid="vegf",
+        name="VEGF",
+        label="vascular endothelial growth factor A (VEGF-A)",
+        description="Vascular endothelial growth factor A (232 aa, ~27 kDa) is encoded by the human VEGFA gene. "
+        "The secreted dimeric glycoprotein is the main driver of angiogenesis: it binds the receptor tyrosine kinases "
+        "VEGFR1 (FLT1) and VEGFR2 (KDR) and increases endothelial cell proliferation, migration and vascular permeability. "
+        "Serum and plasma VEGF is measured as a pharmacodynamic biomarker of angiogenesis inhibitors such as lenvatinib "
+        "and sorafenib; the common immunoassays report the VEGF-A isoforms together as VEGF.",
+        annotations=[
+            (BQB.IS, "uniprot/P15692"),
+            (BQB.IS, "NCIT:C20450"),
+        ],
+        synonyms=["VEGF-A", "VEGFA"],
+    ),
+    Substance(
+        sid="ang2",
+        name="ANG2",
+        label="angiopoietin-2 (ANG2)",
+        description="Angiopoietin-2 (496 aa, ~57 kDa) is encoded by the human ANGPT2 gene. The secreted glycoprotein "
+        "binds the endothelial receptor tyrosine kinase TIE2 (TEK) and antagonizes angiopoietin-1, which destabilizes "
+        "the vasculature and permits vessel remodelling and sprouting. Serum angiopoietin-2 is measured as a "
+        "pharmacodynamic and prognostic biomarker in tumours treated with angiogenesis inhibitors.",
+        annotations=[
+            (BQB.IS, "uniprot/O15123"),
+            (BQB.IS, "NCIT:C18056"),
+        ],
+        synonyms=["angiopoietin-2", "ANGPT2", "ANG-2"],
+    ),
+    Substance(
+        sid="fgf19",
+        name="FGF19",
+        label="fibroblast growth factor 19 (FGF19)",
+        description="Fibroblast growth factor 19 (216 aa, ~24 kDa) is encoded by the human FGF19 gene. The ileal "
+        "enterokine signals through FGFR4 with the co-receptor beta-klotho and represses hepatic bile acid synthesis; "
+        "its amplification and overexpression drive hepatocellular carcinoma. Serum FGF19 is measured as a "
+        "pharmacodynamic biomarker of FGFR inhibition.",
+        annotations=[
+            (BQB.IS, "uniprot/O95750"),
+            (BQB.IS, "NCIT:C96330"),
+        ],
+        synonyms=["FGF-19"],
+    ),
+    Substance(
+        sid="fgf21",
+        name="FGF21",
+        label="fibroblast growth factor 21 (FGF21)",
+        description="Fibroblast growth factor 21 (209 aa, ~22 kDa) is encoded by the human FGF21 gene. The hepatic "
+        "endocrine factor signals through FGFR1 with the co-receptor beta-klotho and regulates glucose and lipid "
+        "metabolism and the response to fasting and to cell stress. Serum FGF21 is measured as a baseline and "
+        "pharmacodynamic biomarker in trials of FGFR inhibitors.",
+        annotations=[
+            (BQB.IS, "uniprot/Q9NSA1"),
+            (BQB.IS, "NCIT:C26127"),
+        ],
+        synonyms=["FGF-21"],
+    ),
+    Substance(
+        sid="fgf23",
+        name="FGF23",
+        label="fibroblast growth factor 23 (FGF23)",
+        description="Fibroblast growth factor 23 (251 aa, ~28 kDa) is encoded by the human FGF23 gene. The bone-derived "
+        "hormone signals through FGFR1 with the co-receptor alpha-klotho and lowers serum phosphate by reducing renal "
+        "phosphate reabsorption and the synthesis of calcitriol. Serum FGF23 rises under FGFR inhibition and is "
+        "measured as a pharmacodynamic biomarker.",
+        annotations=[
+            (BQB.IS, "uniprot/Q9GZV9"),
+            (BQB.IS, "NCIT:C104384"),
+        ],
+        synonyms=["FGF-23"],
+    ),
+    Substance(
+        sid="interferon-gamma",
+        name="interferon gamma",
+        label="interferon gamma (IFN-gamma)",
+        description="Interferon gamma (166 aa, ~19 kDa) is encoded by the human IFNG gene. The type II interferon is "
+        "secreted by activated T cells and natural killer cells, activates macrophages and increases the expression of "
+        "MHC molecules. Serum interferon gamma is measured as a pharmacodynamic biomarker of immune activation, for "
+        "example under immune checkpoint inhibitors.",
+        annotations=[
+            (BQB.IS, "uniprot/P01579"),
+            (BQB.IS, "NCIT:C20496"),
+        ],
+        synonyms=["IFN-gamma", "IFNGAMMA", "IFNG", "type II interferon"],
+    ),
+    Substance(
+        sid="ip10",
+        name="IP10",
+        label="interferon gamma-induced protein 10 (IP-10, CXCL10)",
+        description="C-X-C motif chemokine 10 (98 aa, ~11 kDa) is encoded by the human CXCL10 gene. The chemokine is "
+        "induced by interferon gamma, binds the receptor CXCR3 and recruits activated T cells and natural killer cells. "
+        "Serum IP-10 is measured as a pharmacodynamic biomarker of interferon gamma signalling and of immune activation.",
+        annotations=[
+            (BQB.IS, "uniprot/P02778"),
+            (BQB.IS, "NCIT:C28756"),
+        ],
+        synonyms=["IP-10", "CXCL10"],
+    ),
+    Substance(
+        sid="itac",
+        name="ITAC",
+        label="interferon-inducible T-cell alpha chemoattractant (I-TAC, CXCL11)",
+        description="C-X-C motif chemokine 11 (94 aa, ~10 kDa) is encoded by the human CXCL11 gene. The chemokine is "
+        "induced by interferon gamma, is the most potent ligand of the receptor CXCR3 and recruits activated T cells. "
+        "Serum I-TAC is measured as a pharmacodynamic biomarker of interferon gamma signalling and of immune activation.",
+        annotations=[
+            (BQB.IS, "uniprot/O14625"),
+            (BQB.IS, "NCIT:C28757"),
+        ],
+        synonyms=["I-TAC", "CXCL11"],
+    ),
+    Substance(
+        sid="mig",
+        name="MIG",
+        label="monokine induced by gamma interferon (MIG, CXCL9)",
+        description="C-X-C motif chemokine 9 (125 aa, ~14 kDa) is encoded by the human CXCL9 gene. The chemokine is "
+        "induced by interferon gamma, binds the receptor CXCR3 and recruits activated T cells into inflamed tissue and "
+        "tumours. Serum MIG is measured as a pharmacodynamic biomarker of interferon gamma signalling and of immune "
+        "activation.",
+        annotations=[
+            (BQB.IS, "uniprot/Q07325"),
+            (BQB.IS, "NCIT:C28468"),
+        ],
+        synonyms=["CXCL9"],
+    ),
     # salbutabol/albuterol
     Substance(
         sid="salbutamol-sulphate",

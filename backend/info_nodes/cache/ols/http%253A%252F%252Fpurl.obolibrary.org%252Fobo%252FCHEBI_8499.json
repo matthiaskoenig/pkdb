@@ -5,13 +5,19 @@
     "A propanolamine that is propan-2-ol substituted by a propan-2-ylamino group at position 1 and a naphthalen-1-yloxy group at position 3."
   ],
   "synonyms": [
+    ".beta.-propranolol",
     "1-((1-Methylethyl)amino)-3-(1-naphthalenyloxy)-2-propanol",
     "1-(isopropylamino)-3-(1-naphthyloxy)propan-2-ol",
     "3-(naphthalen-1-yloxy)-1-(propan-2-ylamino)propan-2-ol",
     "3-(naphthalen-1-yloxy)-1-(propan-2-ylamino)propan-2-ol",
+    "AY-64043-",
+    "Inderide-40/25",
+    "Inderide-80/25",
     "Propanalol",
     "Propanolol",
     "Propranolol",
+    "Proprasylyt",
+    "Reducor",
     "beta-Propranolol",
     "propranolol",
     "propranololo",
@@ -29,9 +35,59 @@
       "kegg.compound:C07407",
       "kegg.drug:D08443",
       "lincs.smallmolecule:LSM-4329",
+      "pubmed:15112",
+      "pubmed:15113",
+      "pubmed:16137",
+      "pubmed:17752",
       "pubmed:18259090",
+      "pubmed:22752",
+      "pubmed:22756",
+      "pubmed:2435902",
       "pubmed:24495884",
       "pubmed:24504055",
+      "pubmed:2861287",
+      "pubmed:2861288",
+      "pubmed:2866246",
+      "pubmed:2872332",
+      "pubmed:2878080",
+      "pubmed:2883317",
+      "pubmed:2884312",
+      "pubmed:3001305",
+      "pubmed:31474",
+      "pubmed:31485",
+      "pubmed:34040",
+      "pubmed:37339",
+      "pubmed:423187",
+      "pubmed:42797",
+      "pubmed:6094812",
+      "pubmed:6102151",
+      "pubmed:6102605",
+      "pubmed:6104730",
+      "pubmed:6106716",
+      "pubmed:6113285",
+      "pubmed:6115057",
+      "pubmed:6118435",
+      "pubmed:6120233",
+      "pubmed:6120237",
+      "pubmed:6124636",
+      "pubmed:6124637",
+      "pubmed:6128420",
+      "pubmed:6130154",
+      "pubmed:6130155",
+      "pubmed:6131134",
+      "pubmed:6134834",
+      "pubmed:6135805",
+      "pubmed:6138434",
+      "pubmed:6145801",
+      "pubmed:6146718",
+      "pubmed:6147415",
+      "pubmed:6148422",
+      "pubmed:6319701",
+      "pubmed:6330358",
+      "pubmed:6687480",
+      "pubmed:6854584",
+      "pubmed:7310823",
+      "pubmed:7359531",
       "reaxys:987417",
       "wikipedia.en:Propranolol"
     ],
@@ -120,9 +176,51 @@
     },
     {
       "database": "pubmed",
+      "id": "15112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15113",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15113/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16137",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16137/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17752/"
+    },
+    {
+      "database": "pubmed",
       "id": "18259090",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18259090/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22756",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22756/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2435902",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2435902/"
     },
     {
       "database": "pubmed",
@@ -135,6 +233,264 @@
       "id": "24504055",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24504055/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2861287",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2861287/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2861288",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2861288/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2866246",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2866246/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2872332",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2872332/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2878080",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2878080/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2883317",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2883317/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2884312",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2884312/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3001305",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3001305/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31474",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31474/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31485",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31485/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34040",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34040/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37339",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37339/"
+    },
+    {
+      "database": "pubmed",
+      "id": "423187",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/423187/"
+    },
+    {
+      "database": "pubmed",
+      "id": "42797",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42797/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6102151",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6102151/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6102605",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6102605/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6104730",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6104730/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6106716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6106716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6113285",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6113285/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6115057",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6115057/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6118435",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6118435/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6120233",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6120233/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6120237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6120237/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6124636",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6124636/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6124637",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6124637/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6128420",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6128420/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6130154",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6130154/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6130155",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6130155/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6131134",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6131134/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6134834",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6134834/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6135805",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6135805/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6138434",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6138434/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6145801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6145801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6146718",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6146718/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6147415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6147415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6148422",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6148422/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6319701",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6319701/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6330358",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6330358/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6687480",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6687480/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6854584",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6854584/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7310823",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7310823/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7359531",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7359531/"
     },
     {
       "database": "reaxys",
@@ -158,6 +514,19 @@
         {
           "database": null,
           "id": "IUPAC",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": ".beta.-propranolol",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -203,6 +572,45 @@
       ]
     },
     {
+      "name": "AY-64043-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Inderide-40/25",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Inderide-80/25",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Propanalol",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -236,6 +644,32 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Proprasylyt",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Reducor",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

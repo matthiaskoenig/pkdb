@@ -2,7 +2,7 @@
   "iri": "http://purl.obolibrary.org/obo/CHMO_0000578",
   "lang": "en",
   "description": [
-    "A method where the sample mixture is first separated by high-performance liquid chromatography before being ionised by forcing a solution (usually in an organic solvent) of it through a small heated capillary (at a flow rate of 1–10 uL min1) into an electric field to produce a very fine mist of charged droplets. The ions are then characterised according to mass-to-charge ratio and relative abundance by two mass spectrometers in series."
+    "A method where the sample mixture is first separated by high-performance liquid chromatography before being ionised by forcing a solution (usually in an organic solvent) of it through a small heated capillary (at a flow rate of 1\u201310 uL min1) into an electric field to produce a very fine mist of charged droplets. The ions are then characterised according to mass-to-charge ratio and relative abundance by two mass spectrometers in series."
   ],
   "synonyms": [
     "HPLC ESI MS-MS",
@@ -34,7 +34,7 @@
   "in_subset": null,
   "obo_definition_citation": [
     {
-      "definition": "A method where the sample mixture is first separated by high-performance liquid chromatography before being ionised by forcing a solution (usually in an organic solvent) of it through a small heated capillary (at a flow rate of 1–10 uL min1) into an electric field to produce a very fine mist of charged droplets. The ions are then characterised according to mass-to-charge ratio and relative abundance by two mass spectrometers in series.",
+      "definition": "A method where the sample mixture is first separated by high-performance liquid chromatography before being ionised by forcing a solution (usually in an organic solvent) of it through a small heated capillary (at a flow rate of 1\u201310 uL min1) into an electric field to produce a very fine mist of charged droplets. The ions are then characterised according to mass-to-charge ratio and relative abundance by two mass spectrometers in series.",
       "oboXrefs": [
         {
           "database": null,

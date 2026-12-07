@@ -10,16 +10,22 @@
     "DL 8280",
     "DL-8280",
     "Exocin",
+    "Floxin otic",
     "Floxin",
     "Gailuoxian",
     "HOE 280",
     "HOE-280",
+    "J01MA01",
+    "NSC-727071",
+    "NSC-758178",
     "OFLX",
     "ORF 18489",
     "Ocuflox",
     "Oxaldin",
     "Prifloxcin",
     "Prifloxin",
+    "Tarivid 400",
+    "Tarivid i.v.",
     "Tarivid",
     "Visiren",
     "ofloxacin",
@@ -45,25 +51,75 @@
       "kegg.drug:D00453",
       "lincs.smallmolecule:LSM-4370",
       "metacyc.compound:CPD-12843",
+      "pubmed:10215651",
+      "pubmed:10397494",
+      "pubmed:10411577",
+      "pubmed:10525100",
+      "pubmed:10817732",
+      "pubmed:10841799",
       "pubmed:11710934",
       "pubmed:11903499",
+      "pubmed:12729630",
       "pubmed:12827054",
+      "pubmed:12873497",
+      "pubmed:12873512",
+      "pubmed:1335082",
+      "pubmed:1469702",
       "pubmed:15008519",
       "pubmed:15557076",
+      "pubmed:15646539",
+      "pubmed:15911273",
+      "pubmed:16019946",
+      "pubmed:16472241",
+      "pubmed:16621936",
       "pubmed:16669862",
+      "pubmed:17064064",
+      "pubmed:17101679",
+      "pubmed:17145798",
+      "pubmed:17210775",
+      "pubmed:17261620",
+      "pubmed:17325221",
+      "pubmed:17371815",
+      "pubmed:17452482",
+      "pubmed:17470657",
+      "pubmed:17502413",
+      "pubmed:17620379",
+      "pubmed:17665895",
+      "pubmed:17908946",
+      "pubmed:17938181",
+      "pubmed:17938184",
       "pubmed:1804789",
       "pubmed:19646516",
+      "pubmed:2163456",
+      "pubmed:2342057",
+      "pubmed:2374153",
       "pubmed:24497308",
       "pubmed:24550337",
+      "pubmed:2824776",
+      "pubmed:2842501",
+      "pubmed:3005575",
+      "pubmed:3007757",
+      "pubmed:3172136",
+      "pubmed:3346869",
       "pubmed:3469159",
       "pubmed:3546152",
       "pubmed:35897550",
       "pubmed:36004580",
       "pubmed:36228398",
       "pubmed:36268299",
+      "pubmed:3820216",
       "pubmed:6960805",
       "pubmed:7884650",
+      "pubmed:8064806",
+      "pubmed:8126698",
+      "pubmed:8230101",
+      "pubmed:8388467",
+      "pubmed:8410974",
+      "pubmed:8410985",
       "pubmed:9228220",
+      "pubmed:9495864",
+      "pubmed:9871636",
+      "pubmed:9873632",
       "reaxys:3657947",
       "vsdb:1898",
       "wikipedia.en:Ofloxacin"
@@ -153,6 +209,42 @@
     },
     {
       "database": "pubmed",
+      "id": "10215651",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10215651/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10397494",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10397494/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10411577",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10411577/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10525100",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10525100/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10817732",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10817732/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841799",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841799/"
+    },
+    {
+      "database": "pubmed",
       "id": "11710934",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11710934/"
@@ -165,9 +257,39 @@
     },
     {
       "database": "pubmed",
+      "id": "12729630",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12729630/"
+    },
+    {
+      "database": "pubmed",
       "id": "12827054",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12827054/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12873497",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12873497/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12873512",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12873512/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1335082",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1335082/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1469702",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1469702/"
     },
     {
       "database": "pubmed",
@@ -183,9 +305,129 @@
     },
     {
       "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15911273",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15911273/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16019946",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16019946/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16621936",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16621936/"
+    },
+    {
+      "database": "pubmed",
       "id": "16669862",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16669862/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17064064",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17064064/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17101679",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17101679/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17145798",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17145798/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17210775",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17210775/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17261620",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17261620/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17325221",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17325221/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17371815",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17371815/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17452482",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17452482/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17470657",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17470657/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17502413",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17502413/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17620379",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17620379/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17665895",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17665895/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17908946",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17908946/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17938181",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17938181/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17938184",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17938184/"
     },
     {
       "database": "pubmed",
@@ -201,6 +443,24 @@
     },
     {
       "database": "pubmed",
+      "id": "2163456",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2163456/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2342057",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2342057/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2374153",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2374153/"
+    },
+    {
+      "database": "pubmed",
       "id": "24497308",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24497308/"
@@ -210,6 +470,42 @@
       "id": "24550337",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24550337/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2824776",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2824776/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2842501",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2842501/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3005575",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3005575/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3007757",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3007757/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3172136",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3172136/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3346869",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3346869/"
     },
     {
       "database": "pubmed",
@@ -249,6 +545,12 @@
     },
     {
       "database": "pubmed",
+      "id": "3820216",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3820216/"
+    },
+    {
+      "database": "pubmed",
       "id": "6960805",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/6960805/"
@@ -261,9 +563,63 @@
     },
     {
       "database": "pubmed",
+      "id": "8064806",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8064806/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8126698",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8126698/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8230101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8230101/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8388467",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8388467/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8410974",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8410974/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8410985",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8410985/"
+    },
+    {
+      "database": "pubmed",
       "id": "9228220",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/9228220/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9495864",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9495864/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9871636",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9871636/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873632",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873632/"
     },
     {
       "database": "reaxys",
@@ -364,6 +720,19 @@
       ]
     },
     {
+      "name": "Floxin otic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Floxin",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -410,6 +779,45 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "J01MA01",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-727071",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-758178",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -488,6 +896,32 @@
         {
           "database": null,
           "id": "drugcentral",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tarivid 400",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tarivid i.v.",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

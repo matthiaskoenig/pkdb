@@ -11,10 +11,13 @@
     "1-(2-{4-[3-(trifluoromethyl)phenyl]piperazin-1-yl}ethyl)-1,3-dihydro-2H-benzimidazol-2-one",
     "Addyi",
     "BIMT 17 BS",
+    "BIMT-17-BS",
     "Bimt 17",
     "Bimt-17",
     "Female Viagra (Street Name)",
-    "flibanserin"
+    "flibanserin",
+    "flibanserina",
+    "flibanserine"
   ],
   "annotation": {
     "charge": [
@@ -24,6 +27,7 @@
       "cas:167933-07-5",
       "drugcentral:5022",
       "kegg.drug:D02577",
+      "pubmed:17803293",
       "pubmed:24281236",
       "pubmed:24531007",
       "pubmed:25187905",
@@ -41,6 +45,8 @@
       "pubmed:26535020",
       "pubmed:26635207",
       "pubmed:26692273",
+      "pubmed:35367707",
+      "pubmed:37468498",
       "reaxys:8942243",
       "wikipedia.en:Flibanserin"
     ],
@@ -102,6 +108,12 @@
       "id": "D02577",
       "description": "kegg.drug",
       "url": null
+    },
+    {
+      "database": "pubmed",
+      "id": "17803293",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17803293/"
     },
     {
       "database": "pubmed",
@@ -206,6 +218,18 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/26692273/"
     },
     {
+      "database": "pubmed",
+      "id": "35367707",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35367707/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
       "database": "reaxys",
       "id": "8942243",
       "description": "reaxys",
@@ -298,6 +322,19 @@
       ]
     },
     {
+      "name": "BIMT-17-BS",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Bimt 17",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -344,6 +381,32 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "flibanserina",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "flibanserine",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

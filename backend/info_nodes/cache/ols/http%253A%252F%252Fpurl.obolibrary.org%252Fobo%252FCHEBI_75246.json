@@ -7,9 +7,15 @@
   "synonyms": [
     "(2S,16Z,18E,20S,21S,22R,23R,24R,25S,26R,27S,28E)-5,6,21,23-tetrahydroxy-27-methoxy-2,4,11,16,20,22,24,26-octamethyl-1,15-dioxo-1,2-dihydro-2,7-(epoxypentadeca[1,11,13]trienoimino)furo[2'',3'':7',8']naphtho[1',2':4,5]imidazo[1,2-a]pyridin-25-yl acetate",
     "(2S,16Z,18E,20S,21S,22R,23R,24R,25S,26R,27S,28E)-5,6,21,23-tetrahydroxy-27-methoxy-2,4,11,16,20,22,24,26-octamethyl-1,15-dioxo-1,2-dihydro-2,7-(epoxypentadeca[1,11,13]trienoimino)furo[2'',3'':7',8']naphtho[1',2':4,5]imidazo[1,2-a]pyridin-25-yl acetate",
+    "L-105",
+    "NSC-758957",
+    "Normix",
+    "Rifacol",
     "Rifamycin L 105",
     "Rifamycin L 105SV",
     "Rifaxidin",
+    "Targaxan",
+    "Xifaxanta",
     "Xifaxsan",
     "rifaximin",
     "rifaximina",
@@ -26,6 +32,22 @@
       "drugcentral:2379",
       "hmdb:HMDB0015351",
       "kegg.drug:D02554",
+      "pubmed:15646539",
+      "pubmed:17517836",
+      "pubmed:17526759",
+      "pubmed:17606690",
+      "pubmed:18086855",
+      "pubmed:18195066",
+      "pubmed:18559647",
+      "pubmed:18955526",
+      "pubmed:19114678",
+      "pubmed:19858255",
+      "pubmed:20547807",
+      "pubmed:20966043",
+      "pubmed:21141967",
+      "pubmed:21599020",
+      "pubmed:22126372",
+      "pubmed:22194678",
       "pubmed:23092785",
       "pubmed:23095030",
       "pubmed:23183443",
@@ -41,6 +63,7 @@
       "pubmed:23526308",
       "pubmed:23556126",
       "pubmed:23565181",
+      "pubmed:23571415",
       "pubmed:23589147",
       "pubmed:23640348",
       "pubmed:23653636",
@@ -49,8 +72,12 @@
       "pubmed:23843564",
       "pubmed:23877348",
       "pubmed:23922656",
+      "pubmed:23956101",
+      "pubmed:24388834",
+      "pubmed:24828006",
       "pubmed:25214516",
       "pubmed:25339518",
+      "pubmed:25455183",
       "pubmed:25565769",
       "pubmed:25586470",
       "pubmed:25641072",
@@ -59,6 +86,13 @@
       "pubmed:25932262",
       "pubmed:26028929",
       "pubmed:26043290",
+      "pubmed:26408814",
+      "pubmed:26948801",
+      "pubmed:30265809",
+      "pubmed:30769243",
+      "pubmed:35175750",
+      "pubmed:37468498",
+      "pubmed:38318365",
       "reaxys:7790802",
       "wikipedia.en:Rifaximin"
     ],
@@ -132,6 +166,102 @@
       "id": "D02554",
       "description": "kegg.drug",
       "url": null
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17517836",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17517836/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17526759",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17526759/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17606690",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17606690/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18086855",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18086855/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18195066",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18195066/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18559647",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18559647/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18955526",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18955526/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19114678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19114678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19858255",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19858255/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20547807",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20547807/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20966043",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20966043/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21141967",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21141967/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21599020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21599020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22126372",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22126372/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
     },
     {
       "database": "pubmed",
@@ -225,6 +355,12 @@
     },
     {
       "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
       "id": "23589147",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23589147/"
@@ -273,6 +409,24 @@
     },
     {
       "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24388834",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24388834/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24828006",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24828006/"
+    },
+    {
+      "database": "pubmed",
       "id": "25214516",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25214516/"
@@ -282,6 +436,12 @@
       "id": "25339518",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25339518/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25455183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25455183/"
     },
     {
       "database": "pubmed",
@@ -332,6 +492,48 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/26043290/"
     },
     {
+      "database": "pubmed",
+      "id": "26408814",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26408814/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30265809",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30265809/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30769243",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30769243/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35175750",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35175750/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
       "database": "reaxys",
       "id": "7790802",
       "description": "reaxys",
@@ -372,6 +574,58 @@
       ]
     },
     {
+      "name": "L-105",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-758957",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Normix",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rifacol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Rifamycin L 105",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -405,6 +659,32 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Targaxan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Xifaxanta",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

@@ -2,15 +2,36 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_64356",
   "lang": "en",
   "description": [
-    "A γ-amino acid that is γ-aminobutyric acid (GABA) carrying an isobutyl substitutent at the β-position (the <i>S</i>-enantiomer). Binds with high affinity to the α<small><sub>2</sub></small>-δ site (an auxiliary subunit of voltage-gated calcium channels) in central nervous system tissues."
+    "A \u03b3-amino acid that is \u03b3-aminobutyric acid (GABA) carrying an isobutyl substitutent at the \u03b2-position (the <i>S</i>-enantiomer). Binds with high affinity to the \u03b1<small><sub>2</sub></small>-\u03b4 site (an auxiliary subunit of voltage-gated calcium channels) in central nervous system tissues."
   ],
   "synonyms": [
     "(3S)-3-(aminomethyl)-5-methylhexanoic acid",
     "(3S)-3-(aminomethyl)-5-methylhexanoic acid",
     "(S)-3-Isobutyl GABA",
     "3-Isobutyl GABA",
+    "Alzain",
+    "Axalid",
+    "Bonqat",
+    "CI-1008",
+    "Lecaent",
+    "Lyrica cr",
     "Lyrica",
-    "pregabalin"
+    "NSC-759256",
+    "PD-144723",
+    "Pregabalin accord",
+    "Pregabalin mylan pharma",
+    "Pregabalin mylan",
+    "Pregabalin pfizer",
+    "Pregabalin sandoz gmbh",
+    "Pregabalin sandoz",
+    "Pregabalin zentiva k.s.",
+    "Pregabalin zentiva",
+    "Rewisca",
+    "Vronogabic",
+    "YNP-1807",
+    "pregabalin",
+    "pregabalina",
+    "pregabaline"
   ],
   "annotation": {
     "charge": [
@@ -25,6 +46,21 @@
       "patent:EP2418194",
       "patent:US2008311635",
       "patent:US6359169",
+      "pubmed:15109646",
+      "pubmed:15801823",
+      "pubmed:15828841",
+      "pubmed:16099652",
+      "pubmed:16621528",
+      "pubmed:19010672",
+      "pubmed:19897364",
+      "pubmed:19910190",
+      "pubmed:20079559",
+      "pubmed:20566291",
+      "pubmed:21381762",
+      "pubmed:21550802",
+      "pubmed:21550803",
+      "pubmed:21601457",
+      "pubmed:22194678",
       "pubmed:22339078",
       "pubmed:22345870",
       "pubmed:22362672",
@@ -44,6 +80,40 @@
       "pubmed:22473872",
       "pubmed:22476240",
       "pubmed:22480279",
+      "pubmed:22784008",
+      "pubmed:23098566",
+      "pubmed:23103098",
+      "pubmed:23540838",
+      "pubmed:23571415",
+      "pubmed:23956101",
+      "pubmed:24055075",
+      "pubmed:24246730",
+      "pubmed:24863744",
+      "pubmed:24914455",
+      "pubmed:24948568",
+      "pubmed:25597334",
+      "pubmed:26101568",
+      "pubmed:26138193",
+      "pubmed:26948801",
+      "pubmed:27309376",
+      "pubmed:27956036",
+      "pubmed:28001399",
+      "pubmed:29752183",
+      "pubmed:30108836",
+      "pubmed:30245393",
+      "pubmed:30981577",
+      "pubmed:31158744",
+      "pubmed:32162512",
+      "pubmed:32870011",
+      "pubmed:33132115",
+      "pubmed:33369426",
+      "pubmed:33591743",
+      "pubmed:33783211",
+      "pubmed:34795870",
+      "pubmed:35512566",
+      "pubmed:37468498",
+      "pubmed:37535861",
+      "pubmed:38217860",
       "reaxys:8404778",
       "wikipedia.en:Pregabalin"
     ],
@@ -135,6 +205,96 @@
       "id": "US6359169",
       "description": "patent",
       "url": "https://www.google.com/patents/US6359169"
+    },
+    {
+      "database": "pubmed",
+      "id": "15109646",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15109646/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15801823",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15801823/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15828841",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15828841/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16099652",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16099652/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16621528",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16621528/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19010672",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19010672/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19897364",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19897364/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19910190",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19910190/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20079559",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20079559/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20566291",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20566291/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21381762",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21381762/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21550802",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21550802/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21550803",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21550803/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21601457",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21601457/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
     },
     {
       "database": "pubmed",
@@ -251,6 +411,210 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/22480279/"
     },
     {
+      "database": "pubmed",
+      "id": "22784008",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22784008/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23098566",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23098566/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23103098",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23103098/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23540838",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23540838/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24055075",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24055075/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24246730",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24246730/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24863744",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24863744/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24914455",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24914455/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24948568",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24948568/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25597334",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25597334/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26101568",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26101568/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26138193",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26138193/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27309376",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27309376/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27956036",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27956036/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28001399",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28001399/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29752183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29752183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30108836",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30108836/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30245393",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30245393/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30981577",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30981577/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31158744",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31158744/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32162512",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32162512/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32870011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32870011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33132115",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33132115/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33369426",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33369426/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33591743",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33591743/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33783211",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33783211/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34795870",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34795870/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35512566",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35512566/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37535861",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37535861/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38217860",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38217860/"
+    },
+    {
       "database": "reaxys",
       "id": "8404778",
       "description": "reaxys",
@@ -317,6 +681,84 @@
       ]
     },
     {
+      "name": "Alzain",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Axalid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Bonqat",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "CI-1008",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lecaent",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lyrica cr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Lyrica",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -330,6 +772,175 @@
       ]
     },
     {
+      "name": "NSC-759256",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "PD-144723",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pregabalin accord",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pregabalin mylan pharma",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pregabalin mylan",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pregabalin pfizer",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pregabalin sandoz gmbh",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pregabalin sandoz",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pregabalin zentiva k.s.",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pregabalin zentiva",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rewisca",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vronogabic",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "YNP-1807",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "pregabalin",
       "scope": "hasRelatedSynonym",
       "type": "INN",
@@ -337,6 +948,32 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "pregabalina",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "pregabaline",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

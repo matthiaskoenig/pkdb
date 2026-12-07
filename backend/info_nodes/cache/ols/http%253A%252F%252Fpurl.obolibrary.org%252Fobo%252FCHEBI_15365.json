@@ -11,18 +11,90 @@
     "2-(acetyloxy)benzoic acid",
     "2-Acetoxybenzenecarboxylic acid",
     "2-acetoxybenzoic acid",
+    "8-hour bayer",
     "ASA",
+    "Acetosalic acid",
+    "Acetyl salicylate",
+    "Acetylsalic acid",
     "Acetylsalicylate",
+    "Acetylsalicylic acid (who-ip)",
     "Acetylsalicylic acid",
+    "Acetylsalicylicum acidum",
     "Acetylsalicylsaeure",
+    "Acidum acetylsalicylicum (who-ip)",
+    "Alka rapid",
+    "Anadin all night",
+    "Angettes 75",
+    "Aspirin component of -pc",
+    "Aspirin component of aggrenox",
+    "Aspirin component of axotal",
+    "Aspirin component of azdone",
+    "Aspirin component of carisoprodol compound",
+    "Aspirin component of clopidogrel/acetylsalicylic acid",
+    "Aspirin component of codoxy",
+    "Aspirin component of darvon compound",
+    "Aspirin component of duocover",
+    "Aspirin component of duoplavin",
+    "Aspirin component of equagesic",
+    "Aspirin component of excedrin",
+    "Aspirin component of fiorinal",
+    "Aspirin component of invagesic forte",
+    "Aspirin component of invagesic",
+    "Aspirin component of lanorinal",
+    "Aspirin component of mepro-",
+    "Aspirin component of micrainin",
+    "Aspirin component of norgesic",
+    "Aspirin component of orphengesic forte",
+    "Aspirin component of orphengesic",
+    "Aspirin component of pa-32540",
+    "Aspirin component of percodan",
+    "Aspirin component of percodan-demi",
+    "Aspirin component of pl2200",
+    "Aspirin component of pravigard pac",
+    "Aspirin component of q-gesic",
+    "Aspirin component of robaxisal",
+    "Aspirin component of roxiprin",
+    "Aspirin component of soma compound",
+    "Aspirin component of synalgos-dc",
+    "Aspirin component of talwin compound",
+    "Aspirin component of vicoprin",
+    "Aspirin component of yosprala",
     "Aspirin",
+    "Aspro clr",
     "Azetylsalizylsaeure",
+    "BAY1019036",
+    "Bayer extra strength aspirin for migraine pain",
+    "Benzoic acid, 2-(acetyloxy)-",
+    "Danamep",
+    "Disprin cv",
+    "Disprin direct",
+    "Durlaza",
     "Easprin",
+    "Enprin",
+    "Equi-prin",
+    "Gencardia",
+    "Levius",
+    "Max strgh aspro clr",
+    "Measurin",
+    "Micropirin ec",
+    "NSC-27223",
+    "NSC-406186",
+    "Nu-seals 300",
+    "Nu-seals 600",
+    "Nu-seals 75",
+    "Nu-seals cardio 75",
     "O-acetylsalicylic acid",
+    "Paynocil",
+    "Platet 300",
+    "Platet",
+    "Postmi 300",
+    "Postmi 75",
+    "Vazalore",
     "acide 2-(acetyloxy)benzoique",
     "acide acetylsalicylique",
     "acido acetilsalicilico",
     "acidum acetylsalicylicum",
+    "aspirin",
     "o-acetoxybenzoic acid",
     "o-carboxyphenyl acetate",
     "salicylic acid acetate"
@@ -42,24 +114,74 @@
       "lincs.smallmolecule:LSM-5288",
       "metacyc.compound:CPD-524",
       "pdb-ccd:AIN",
+      "pubmed:102794",
       "pubmed:11203441",
       "pubmed:11402787",
+      "pubmed:114655",
       "pubmed:11597554",
       "pubmed:11733186",
+      "pubmed:1246039",
+      "pubmed:1249813",
       "pubmed:12852484",
       "pubmed:14753751",
       "pubmed:15542410",
       "pubmed:15590729",
+      "pubmed:1560442",
       "pubmed:1650428",
+      "pubmed:1656043",
       "pubmed:18226435",
       "pubmed:18335236",
       "pubmed:18631321",
       "pubmed:19010312",
       "pubmed:19386367",
       "pubmed:19706045",
+      "pubmed:214552",
       "pubmed:21699808",
       "pubmed:22866967",
+      "pubmed:2342076",
+      "pubmed:2607349",
+      "pubmed:2724294",
+      "pubmed:2795599",
+      "pubmed:3097316",
+      "pubmed:309947",
+      "pubmed:309948",
+      "pubmed:309950",
+      "pubmed:3104589",
+      "pubmed:3127544",
+      "pubmed:3133477",
+      "pubmed:313449",
+      "pubmed:314983",
+      "pubmed:3172124",
+      "pubmed:3373489",
+      "pubmed:3585901",
+      "pubmed:3655791",
+      "pubmed:3875725",
+      "pubmed:3928819",
+      "pubmed:3981535",
+      "pubmed:4067991",
       "pubmed:445303",
+      "pubmed:490552",
+      "pubmed:592341",
+      "pubmed:6481768",
+      "pubmed:6609233",
+      "pubmed:6708056",
+      "pubmed:6854582",
+      "pubmed:6972450",
+      "pubmed:6993680",
+      "pubmed:7057427",
+      "pubmed:7086815",
+      "pubmed:7097725",
+      "pubmed:722733",
+      "pubmed:722734",
+      "pubmed:722756",
+      "pubmed:7241504",
+      "pubmed:7241523",
+      "pubmed:7265132",
+      "pubmed:7310827",
+      "pubmed:7359516",
+      "pubmed:7901416",
+      "pubmed:853509",
+      "pubmed:950649",
       "reaxys:779271",
       "wikipedia.en:Aspirin"
     ],
@@ -173,6 +295,12 @@
     },
     {
       "database": "pubmed",
+      "id": "102794",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/102794/"
+    },
+    {
+      "database": "pubmed",
       "id": "11203441",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11203441/"
@@ -185,6 +313,12 @@
     },
     {
       "database": "pubmed",
+      "id": "114655",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/114655/"
+    },
+    {
+      "database": "pubmed",
       "id": "11597554",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11597554/"
@@ -194,6 +328,18 @@
       "id": "11733186",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11733186/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1246039",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1246039/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1249813",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1249813/"
     },
     {
       "database": "pubmed",
@@ -221,9 +367,21 @@
     },
     {
       "database": "pubmed",
+      "id": "1560442",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1560442/"
+    },
+    {
+      "database": "pubmed",
       "id": "1650428",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/1650428/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1656043",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1656043/"
     },
     {
       "database": "pubmed",
@@ -263,6 +421,12 @@
     },
     {
       "database": "pubmed",
+      "id": "214552",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/214552/"
+    },
+    {
+      "database": "pubmed",
       "id": "21699808",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21699808/"
@@ -275,9 +439,267 @@
     },
     {
       "database": "pubmed",
+      "id": "2342076",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2342076/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2607349",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2607349/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2724294",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2724294/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2795599",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2795599/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3097316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3097316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "309947",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/309947/"
+    },
+    {
+      "database": "pubmed",
+      "id": "309948",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/309948/"
+    },
+    {
+      "database": "pubmed",
+      "id": "309950",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/309950/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3104589",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3104589/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3127544",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3127544/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3133477",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3133477/"
+    },
+    {
+      "database": "pubmed",
+      "id": "313449",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/313449/"
+    },
+    {
+      "database": "pubmed",
+      "id": "314983",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/314983/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3172124",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3172124/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3373489",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3373489/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3585901",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3585901/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3655791",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3655791/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3875725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3875725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3928819",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3928819/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3981535",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3981535/"
+    },
+    {
+      "database": "pubmed",
+      "id": "4067991",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4067991/"
+    },
+    {
+      "database": "pubmed",
       "id": "445303",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/445303/"
+    },
+    {
+      "database": "pubmed",
+      "id": "490552",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/490552/"
+    },
+    {
+      "database": "pubmed",
+      "id": "592341",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/592341/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6481768",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6481768/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6609233",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6609233/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6708056",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6708056/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6854582",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6854582/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6972450",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6972450/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6993680",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6993680/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7057427",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7057427/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7086815",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7086815/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7097725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7097725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "722733",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/722733/"
+    },
+    {
+      "database": "pubmed",
+      "id": "722734",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/722734/"
+    },
+    {
+      "database": "pubmed",
+      "id": "722756",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/722756/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7241504",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7241504/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7241523",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7241523/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7265132",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7265132/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7310827",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7310827/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7359516",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7359516/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7901416",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7901416/"
+    },
+    {
+      "database": "pubmed",
+      "id": "853509",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/853509/"
+    },
+    {
+      "database": "pubmed",
+      "id": "950649",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/950649/"
     },
     {
       "database": "reaxys",
@@ -372,6 +794,19 @@
       ]
     },
     {
+      "name": "8-hour bayer",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "ASA",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -379,6 +814,45 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetosalic acid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetyl salicylate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetylsalic acid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -398,6 +872,19 @@
       ]
     },
     {
+      "name": "Acetylsalicylic acid (who-ip)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Acetylsalicylic acid",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -405,6 +892,19 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetylsalicylicum acidum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -424,6 +924,500 @@
       ]
     },
     {
+      "name": "Acidum acetylsalicylicum (who-ip)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Alka rapid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Anadin all night",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Angettes 75",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of -pc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of aggrenox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of axotal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of azdone",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of carisoprodol compound",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of clopidogrel/acetylsalicylic acid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of codoxy",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of darvon compound",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of duocover",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of duoplavin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of equagesic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of excedrin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of fiorinal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of invagesic forte",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of invagesic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of lanorinal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of mepro-",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of micrainin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of norgesic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of orphengesic forte",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of orphengesic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of pa-32540",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of percodan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of percodan-demi",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of pl2200",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of pravigard pac",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of q-gesic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of robaxisal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of roxiprin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of soma compound",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of synalgos-dc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of talwin compound",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of vicoprin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspirin component of yosprala",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Aspirin",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -431,6 +1425,19 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aspro clr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -450,6 +1457,97 @@
       ]
     },
     {
+      "name": "BAY1019036",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Bayer extra strength aspirin for migraine pain",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Benzoic acid, 2-(acetyloxy)-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Danamep",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Disprin cv",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Disprin direct",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Durlaza",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Easprin",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -463,6 +1561,175 @@
       ]
     },
     {
+      "name": "Enprin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Equi-prin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Gencardia",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levius",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Max strgh aspro clr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Measurin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Micropirin ec",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-27223",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-406186",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nu-seals 300",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nu-seals 600",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nu-seals 75",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nu-seals cardio 75",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "O-acetylsalicylic acid",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -470,6 +1737,84 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Paynocil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Platet 300",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Platet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Postmi 300",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Postmi 75",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vazalore",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -522,6 +1867,19 @@
         {
           "database": null,
           "id": "nist",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "aspirin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

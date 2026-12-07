@@ -8,11 +8,13 @@
     "CCl4",
     "Carbon tetrachloride",
     "Kohlenstofftetrachlorid",
+    "NSC-97063",
     "Tetra",
     "Tetrachlorkohlenstoff",
     "Tetrachlormethan",
     "Tetrachloromethane",
     "Tetrachloromethane",
+    "carbon tetrachloride",
     "tetrachloridocarbon",
     "tetrachloromethane",
     "tetrachloromethane"
@@ -29,8 +31,19 @@
       "kegg.compound:C07561",
       "lincs.smallmolecule:LSM-37019",
       "ppdb:1350",
+      "pubmed:17428028",
+      "pubmed:17629592",
+      "pubmed:19056282",
+      "pubmed:2033592",
+      "pubmed:20553011",
+      "pubmed:20799726",
+      "pubmed:20829430",
+      "pubmed:20843939",
+      "pubmed:21459003",
+      "pubmed:23956101",
       "pubmed:24395137",
       "pubmed:24726765",
+      "pubmed:7861411",
       "reaxys:1098295",
       "umbbd.compound:c0486",
       "wikipedia.en:Carbon_Tetrachloride"
@@ -124,6 +137,66 @@
     },
     {
       "database": "pubmed",
+      "id": "17428028",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17428028/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17629592",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17629592/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19056282",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19056282/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2033592",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2033592/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20799726",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20799726/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20829430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20829430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21459003",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21459003/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
+    },
+    {
+      "database": "pubmed",
       "id": "24395137",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24395137/"
@@ -133,6 +206,12 @@
       "id": "24726765",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24726765/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7861411",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7861411/"
     },
     {
       "database": "reaxys",
@@ -220,6 +299,19 @@
       ]
     },
     {
+      "name": "NSC-97063",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Tetra",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -266,6 +358,19 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "carbon tetrachloride",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

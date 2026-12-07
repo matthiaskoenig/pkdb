@@ -16,10 +16,15 @@
     "DR 3355",
     "DR-3355",
     "L-ofloxacin",
+    "NSC-758709",
     "Ofloxacin S-(-)-form",
     "S-(-)-ofloxacin",
+    "levofloxacin (anhydrous)",
+    "levofloxacin anhydrous",
     "levofloxacin",
+    "levofloxacine (anhydrous)",
     "levofloxacine",
+    "levofloxacino (anhydrous)",
     "levofloxacino",
     "levofloxacinum"
   ],
@@ -57,6 +62,7 @@
       "pubmed:23965305",
       "pubmed:26792525",
       "pubmed:27050128",
+      "pubmed:28288109",
       "pubmed:34323366",
       "pubmed:34824229",
       "pubmed:36076992",
@@ -65,6 +71,29 @@
       "pubmed:36135690",
       "pubmed:36314364",
       "pubmed:36328279",
+      "pubmed:36334453",
+      "pubmed:36455355",
+      "pubmed:36549113",
+      "pubmed:36577217",
+      "pubmed:37116266",
+      "pubmed:37335557",
+      "pubmed:37360391",
+      "pubmed:37399709",
+      "pubmed:37484564",
+      "pubmed:37659197",
+      "pubmed:37672933",
+      "pubmed:37698518",
+      "pubmed:37731699",
+      "pubmed:37862150",
+      "pubmed:38482826",
+      "pubmed:38598362",
+      "pubmed:38640868",
+      "pubmed:38665820",
+      "pubmed:38665829",
+      "pubmed:38784461",
+      "pubmed:38845361",
+      "pubmed:39053193",
+      "pubmed:39232465",
       "pubmed:8656585",
       "pubmed:8957581",
       "pubmed:9068926",
@@ -293,6 +322,12 @@
     },
     {
       "database": "pubmed",
+      "id": "28288109",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28288109/"
+    },
+    {
+      "database": "pubmed",
       "id": "34323366",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/34323366/"
@@ -338,6 +373,144 @@
       "id": "36328279",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36328279/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36334453",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36334453/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36455355",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36455355/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36549113",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36549113/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36577217",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36577217/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37116266",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37116266/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37335557",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37335557/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37360391",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37360391/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37399709",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37399709/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37484564",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37484564/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37659197",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37659197/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37672933",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37672933/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37698518",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37698518/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37731699",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37731699/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37862150",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37862150/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38482826",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38482826/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38598362",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38598362/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38640868",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38640868/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38665820",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38665820/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38665829",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38665829/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38784461",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38784461/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38845361",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38845361/"
+    },
+    {
+      "database": "pubmed",
+      "id": "39053193",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39053193/"
+    },
+    {
+      "database": "pubmed",
+      "id": "39232465",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39232465/"
     },
     {
       "database": "pubmed",
@@ -527,6 +700,19 @@
       ]
     },
     {
+      "name": "NSC-758709",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Ofloxacin S-(-)-form",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -553,6 +739,32 @@
       ]
     },
     {
+      "name": "levofloxacin (anhydrous)",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "levofloxacin anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "levofloxacin",
       "scope": "hasRelatedSynonym",
       "type": "INN",
@@ -566,6 +778,19 @@
       ]
     },
     {
+      "name": "levofloxacine (anhydrous)",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "levofloxacine",
       "scope": "hasRelatedSynonym",
       "type": "INN",
@@ -573,6 +798,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "levofloxacino (anhydrous)",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

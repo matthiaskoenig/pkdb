@@ -10,7 +10,12 @@
     "(1S,3S,5S)-2-[(2S)-2-amino-2-(3-hydroxyadamantan-1-yl)acetyl]-2-azabicyclo[3.1.0]hexane-3-carbonitrile",
     "BMS 477118",
     "BMS-477118",
-    "saxagliptin"
+    "BMS-477118-11",
+    "NSC-760407",
+    "Saxagliptin component of qternmet",
+    "saxagliptin",
+    "saxagliptina",
+    "saxagliptine"
   ],
   "annotation": {
     "charge": [
@@ -52,6 +57,7 @@
       "pubmed:22932707",
       "pubmed:22943617",
       "pubmed:23137182",
+      "pubmed:38704940",
       "reaxys:10201614",
       "wikipedia.en:Saxagliptin"
     ],
@@ -307,6 +313,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/23137182/"
     },
     {
+      "database": "pubmed",
+      "id": "38704940",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38704940/"
+    },
+    {
       "database": "reaxys",
       "id": "10201614",
       "description": "reaxys",
@@ -386,6 +398,45 @@
       ]
     },
     {
+      "name": "BMS-477118-11",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-760407",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Saxagliptin component of qternmet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "saxagliptin",
       "scope": "hasRelatedSynonym",
       "type": "INN",
@@ -393,6 +444,32 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "saxagliptina",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "saxagliptine",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

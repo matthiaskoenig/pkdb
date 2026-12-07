@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "vocabulary": {
-    "version": "6f3a2600195a8c4254f40f183c5f8e6e4eeeb91e7e5f59bb84efe5b58355b5f0",
+    "version": "50e79cd075d58c3138524c65d07cf89b62d84d5fe43d36240a769ff27266470d",
     "measurements": [
       {
         "name": "ABCB1 genotype",
@@ -7375,6 +7375,13 @@
         "charge": null
       },
       {
+        "name": "ANG2",
+        "sid": "ang2",
+        "mass": null,
+        "formula": null,
+        "charge": null
+      },
+      {
         "name": "angiotensin I",
         "sid": "angiotensin-1",
         "mass": 1296.499,
@@ -9279,6 +9286,27 @@
         "charge": null
       },
       {
+        "name": "FGF19",
+        "sid": "fgf19",
+        "mass": null,
+        "formula": null,
+        "charge": null
+      },
+      {
+        "name": "FGF21",
+        "sid": "fgf21",
+        "mass": null,
+        "formula": null,
+        "charge": null
+      },
+      {
+        "name": "FGF23",
+        "sid": "fgf23",
+        "mass": null,
+        "formula": null,
+        "charge": null
+      },
+      {
         "name": "fimasartan",
         "sid": "fimasartan",
         "mass": 501.66,
@@ -9846,6 +9874,13 @@
         "charge": null
       },
       {
+        "name": "interferon gamma",
+        "sid": "interferon-gamma",
+        "mass": null,
+        "formula": null,
+        "charge": null
+      },
+      {
         "name": "intermediate-buoyant-ldl",
         "sid": "intermediate-buoyant-ldl",
         "mass": null,
@@ -9869,6 +9904,13 @@
       {
         "name": "iothalamate",
         "sid": "iothalamate",
+        "mass": null,
+        "formula": null,
+        "charge": null
+      },
+      {
+        "name": "IP10",
+        "sid": "ip10",
         "mass": null,
         "formula": null,
         "charge": null
@@ -9928,6 +9970,13 @@
         "mass": 371.393,
         "formula": "C19H21N3O5",
         "charge": 0
+      },
+      {
+        "name": "ITAC",
+        "sid": "itac",
+        "mass": null,
+        "formula": null,
+        "charge": null
       },
       {
         "name": "itraconazole",
@@ -10618,6 +10667,13 @@
       {
         "name": "midazolam/1-hydroxymidazolam",
         "sid": "midazolam-over-1-hydroxymidazolam",
+        "mass": null,
+        "formula": null,
+        "charge": null
+      },
+      {
+        "name": "MIG",
+        "sid": "mig",
         "mass": null,
         "formula": null,
         "charge": null
@@ -12828,6 +12884,13 @@
         "charge": 0
       },
       {
+        "name": "VEGF",
+        "sid": "vegf",
+        "mass": null,
+        "formula": null,
+        "charge": null
+      },
+      {
         "name": "venlafaxine",
         "sid": "venlafaxine",
         "mass": 277.408,
@@ -13158,5 +13221,5 @@
       "unspecified summary"
     ]
   },
-  "vocabulary_hash": "2d17c79d163020c5ea8eaf7b0447e67650652522d994f6958a5747c439e33cff"
+  "vocabulary_hash": "a76e8a067074029c47ee92b4f2cf64b97efe6991e089b55252294e1b241e6357"
 }

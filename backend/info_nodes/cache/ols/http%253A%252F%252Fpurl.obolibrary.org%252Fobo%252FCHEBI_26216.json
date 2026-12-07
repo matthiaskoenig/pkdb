@@ -182,6 +182,19 @@
     {
       "name": "potassium",
       "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "potassium",
+      "scope": "hasRelatedSynonym",
       "type": "IUPAC NAME",
       "xrefs": [
         {

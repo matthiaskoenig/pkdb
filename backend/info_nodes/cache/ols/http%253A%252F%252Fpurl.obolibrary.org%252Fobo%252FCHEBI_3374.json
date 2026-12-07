@@ -6,10 +6,28 @@
     "(6E)-N-(4-hydroxy-3-methoxybenzyl)-8-methylnon-6-enamide",
     "(6E)-N-(4-hydroxy-3-methoxybenzyl)-8-methylnon-6-enamide",
     "(E)-8-Methyl-N-vanillyl-6-nonenamide",
+    "ALGRX 4975",
+    "ALGRX-4975",
+    "Ausanil",
+    "Axsain",
     "Capsaicin",
+    "Capzasin-hp",
+    "Cntx-4975",
+    "Dolenon",
+    "FEMA NO. 3404",
     "Isodecenoic acid vanillylamide",
+    "Mioton",
+    "NGX-1998",
+    "NSC-56353",
+    "Ovocap",
+    "Ratden pe 40",
+    "Togarashi orenji",
+    "Trans-capsaicin",
+    "Zacin",
+    "Zostrix hp",
     "Zostrix",
     "capsaicin",
+    "capsaicina",
     "trans-8-Methyl-N-vanillyl-6-nonenamide"
   ],
   "annotation": {
@@ -23,6 +41,56 @@
       "drugcentral:3064",
       "kegg.compound:C06866",
       "kegg.drug:D00250",
+      "pubmed:12166946",
+      "pubmed:12825950",
+      "pubmed:14741290",
+      "pubmed:15771431",
+      "pubmed:16038536",
+      "pubmed:16248836",
+      "pubmed:16408004",
+      "pubmed:17046253",
+      "pubmed:18808096",
+      "pubmed:19135377",
+      "pubmed:19285756",
+      "pubmed:19361197",
+      "pubmed:19951840",
+      "pubmed:20014752",
+      "pubmed:20226658",
+      "pubmed:20381363",
+      "pubmed:20553011",
+      "pubmed:20843939",
+      "pubmed:20947352",
+      "pubmed:21370392",
+      "pubmed:22194678",
+      "pubmed:22257892",
+      "pubmed:22961681",
+      "pubmed:23062825",
+      "pubmed:24412067",
+      "pubmed:24484240",
+      "pubmed:25314129",
+      "pubmed:25666822",
+      "pubmed:27159637",
+      "pubmed:27437828",
+      "pubmed:28025003",
+      "pubmed:28225274",
+      "pubmed:28576617",
+      "pubmed:28594170",
+      "pubmed:28654265",
+      "pubmed:28892388",
+      "pubmed:29543451",
+      "pubmed:29685681",
+      "pubmed:29722529",
+      "pubmed:31104785",
+      "pubmed:31336310",
+      "pubmed:7908697",
+      "pubmed:8027976",
+      "pubmed:8360881",
+      "pubmed:8360882",
+      "pubmed:8360883",
+      "pubmed:8573592",
+      "pubmed:8709128",
+      "pubmed:8759633",
+      "pubmed:8960554",
       "wikipedia.en:Capsaicin"
     ],
     "generalized_empirical_formula": [
@@ -103,6 +171,306 @@
       "url": null
     },
     {
+      "database": "pubmed",
+      "id": "12166946",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12166946/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12825950",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12825950/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14741290",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14741290/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15771431",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15771431/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16038536",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16038536/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16248836",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16248836/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16408004",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16408004/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17046253",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17046253/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18808096",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18808096/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19135377",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19135377/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19285756",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19285756/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19361197",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19361197/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19951840",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19951840/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20226658",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20226658/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20381363",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20381363/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20947352",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20947352/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21370392",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21370392/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22257892",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22257892/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23062825",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23062825/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24412067",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24412067/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24484240",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24484240/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25314129",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25314129/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25666822",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25666822/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27159637",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27159637/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27437828",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27437828/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28025003",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28025003/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28225274",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28225274/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28576617",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28576617/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28594170",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28594170/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28654265",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28654265/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28892388",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28892388/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29543451",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29543451/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29685681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29685681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29722529",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29722529/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31104785",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31104785/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31336310",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31336310/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7908697",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7908697/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8027976",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8027976/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8360881",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8360881/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8360882",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8360882/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8360883",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8360883/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8573592",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8573592/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8709128",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8709128/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8759633",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8759633/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8960554",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8960554/"
+    },
+    {
       "database": "wikipedia.en",
       "id": "Capsaicin",
       "description": "wikipedia.en",
@@ -150,6 +518,58 @@
       ]
     },
     {
+      "name": "ALGRX 4975",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ALGRX-4975",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ausanil",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Axsain",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Capsaicin",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -163,6 +583,58 @@
       ]
     },
     {
+      "name": "Capzasin-hp",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cntx-4975",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dolenon",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "FEMA NO. 3404",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Isodecenoic acid vanillylamide",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -170,6 +642,123 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mioton",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NGX-1998",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-56353",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ovocap",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ratden pe 40",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Togarashi orenji",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Trans-capsaicin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zacin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zostrix hp",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -196,6 +785,19 @@
         {
           "database": null,
           "id": "uniprot_ft",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "capsaicina",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

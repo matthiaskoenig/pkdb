@@ -11,12 +11,60 @@
     "6beta-[(2R)-2-amino-2-(4-hydroxyphenyl)acetamido]-2,2-dimethylpenam-3alpha-carboxylic acid",
     "AMPC",
     "AX",
+    "Amix 125",
+    "Amix 250",
+    "Amix 500",
     "Amolin",
+    "Amopen",
     "Amopenixin",
+    "Amoram",
+    "Amoxi-inject",
+    "Amoxi-tabs",
+    "Amoxicillin (anhydrous)",
+    "Amoxicillin (as trihydrate)",
     "Amoxicillin anhydrous",
+    "Amoxicillin component of augmentin",
+    "Amoxicillin component of clavulox   trihydrate",
+    "Amoxicillin component of prevpac",
+    "Amoxicillin component of talicia",
+    "Amoxicillin pediatric",
     "Amoxicillin",
+    "Amoxicillinum trihydricum",
+    "Amoxident 250",
+    "Amoxident 500",
+    "Amoxil fiztab",
+    "Amoxil sf",
+    "Amoxil",
+    "Amoxycillin trihydrate",
+    "Amoxyke",
+    "Amoxymed",
+    "Amrit",
+    "Aquacil",
+    "Atoksilin",
+    "BRL-2333",
+    "Biomox",
     "Clamoxyl",
+    "Damoxy",
+    "Dedoxil",
+    "Demoksil",
+    "Dispermox",
+    "Flemoxin solutab",
+    "Galenamox",
+    "Largopen",
+    "Moksilin",
     "Moxal",
+    "Moxatag",
+    "NSC-277174",
+    "Promoxil",
+    "Remoxil",
+    "Respillin",
+    "Sumox",
+    "Topramoxin",
+    "Utimox",
+    "Vetremox",
+    "Wymox",
+    "Zoxycil 250",
+    "Zoxycil 500",
     "alpha-amino-p-hydroxybenzylpenicillin",
     "amoxicilina",
     "amoxicillin",
@@ -42,13 +90,49 @@
       "patent:GB1241844",
       "patent:GB978178",
       "patent:US3192198",
+      "pubmed:10360733",
+      "pubmed:10411577",
+      "pubmed:10425101",
+      "pubmed:10560737",
+      "pubmed:10841786",
       "pubmed:10930630",
+      "pubmed:10966750",
       "pubmed:11431418",
+      "pubmed:11728183",
+      "pubmed:11728192",
+      "pubmed:11754586",
       "pubmed:11906332",
+      "pubmed:11985462",
+      "pubmed:12213070",
+      "pubmed:12213071",
       "pubmed:12569987",
+      "pubmed:12639554",
       "pubmed:12833570",
       "pubmed:12850488",
+      "pubmed:12873498",
+      "pubmed:12873507",
+      "pubmed:15056010",
+      "pubmed:15109666",
+      "pubmed:15567297",
+      "pubmed:15646539",
+      "pubmed:15679322",
+      "pubmed:15974602",
       "pubmed:16033609",
+      "pubmed:16472241",
+      "pubmed:16640341",
+      "pubmed:16933871",
+      "pubmed:16945527",
+      "pubmed:17325219",
+      "pubmed:17353248",
+      "pubmed:17403999",
+      "pubmed:17438055",
+      "pubmed:17470647",
+      "pubmed:17470648",
+      "pubmed:17532639",
+      "pubmed:17664321",
+      "pubmed:17709463",
+      "pubmed:17923492",
+      "pubmed:17938180",
       "pubmed:2083978",
       "pubmed:24595455",
       "pubmed:24631718",
@@ -57,6 +141,20 @@
       "pubmed:27731424",
       "pubmed:28987997",
       "pubmed:29017833",
+      "pubmed:3872369",
+      "pubmed:6273562",
+      "pubmed:7381838",
+      "pubmed:7473551",
+      "pubmed:8627565",
+      "pubmed:8784459",
+      "pubmed:9374833",
+      "pubmed:9548847",
+      "pubmed:9599229",
+      "pubmed:9836611",
+      "pubmed:9871756",
+      "pubmed:9873455",
+      "pubmed:9873510",
+      "pubmed:9873665",
       "reaxys:4274654",
       "vsdb:1741",
       "wikipedia.en:Amoxicillin"
@@ -173,9 +271,45 @@
     },
     {
       "database": "pubmed",
+      "id": "10360733",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10360733/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10411577",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10411577/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10425101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10425101/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10560737",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10560737/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841786/"
+    },
+    {
+      "database": "pubmed",
       "id": "10930630",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/10930630/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10966750",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10966750/"
     },
     {
       "database": "pubmed",
@@ -185,15 +319,57 @@
     },
     {
       "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728192",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728192/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11754586",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11754586/"
+    },
+    {
+      "database": "pubmed",
       "id": "11906332",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11906332/"
     },
     {
       "database": "pubmed",
+      "id": "11985462",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11985462/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12213070",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12213070/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12213071",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12213071/"
+    },
+    {
+      "database": "pubmed",
       "id": "12569987",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12569987/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12639554",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12639554/"
     },
     {
       "database": "pubmed",
@@ -209,9 +385,147 @@
     },
     {
       "database": "pubmed",
+      "id": "12873498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12873498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12873507",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12873507/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15056010",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15056010/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15109666",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15109666/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15567297",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15567297/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15679322",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15679322/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15974602",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15974602/"
+    },
+    {
+      "database": "pubmed",
       "id": "16033609",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16033609/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16640341",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16640341/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16933871",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16933871/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16945527",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16945527/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17325219",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17325219/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17353248",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17353248/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17403999",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17403999/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17438055",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17438055/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17470647",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17470647/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17470648",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17470648/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17532639",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17532639/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17664321",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17664321/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17709463",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17709463/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17923492",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17923492/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17938180",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17938180/"
     },
     {
       "database": "pubmed",
@@ -260,6 +574,90 @@
       "id": "29017833",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29017833/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3872369",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3872369/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6273562",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6273562/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7381838",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7381838/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7473551",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7473551/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8627565",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8627565/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8784459",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8784459/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9374833",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9374833/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9548847",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9548847/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9599229",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9599229/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9836611",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9836611/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9871756",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9871756/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873455",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873455/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873510",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873510/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873665",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873665/"
     },
     {
       "database": "reaxys",
@@ -360,6 +758,45 @@
       ]
     },
     {
+      "name": "Amix 125",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amix 250",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amix 500",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Amolin",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -367,6 +804,19 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amopen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -386,6 +836,71 @@
       ]
     },
     {
+      "name": "Amoram",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxi-inject",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxi-tabs",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxicillin (anhydrous)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxicillin (as trihydrate)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Amoxicillin anhydrous",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -393,6 +908,71 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxicillin component of augmentin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxicillin component of clavulox   trihydrate",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxicillin component of prevpac",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxicillin component of talicia",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxicillin pediatric",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -412,6 +992,188 @@
       ]
     },
     {
+      "name": "Amoxicillinum trihydricum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxident 250",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxident 500",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxil fiztab",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxil sf",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxycillin trihydrate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxyke",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amoxymed",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amrit",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aquacil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Atoksilin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BRL-2333",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Biomox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Clamoxyl",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -425,6 +1187,110 @@
       ]
     },
     {
+      "name": "Damoxy",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dedoxil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Demoksil",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dispermox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Flemoxin solutab",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Galenamox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Largopen",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Moksilin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Moxal",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -432,6 +1298,162 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Moxatag",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-277174",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Promoxil",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Remoxil",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Respillin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sumox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Topramoxin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Utimox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vetremox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Wymox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zoxycil 250",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zoxycil 500",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

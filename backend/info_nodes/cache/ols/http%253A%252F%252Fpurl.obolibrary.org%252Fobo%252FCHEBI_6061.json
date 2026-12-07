@@ -6,19 +6,55 @@
     "1,4:3,6-Dianhydrosorbitol 2,5-dinitrate",
     "1,4:3,6-dianhydro-2,5-di-O-nitro-D-glucitol",
     "1,4:3,6-dianhydro-2,5-di-O-nitro-D-glucitol",
+    "Angitak",
+    "C01DA08",
     "Carvasin",
     "Cedocard Retard",
+    "Cedocard ret",
+    "Cedocard",
+    "Cedocard-10",
+    "Cedocard-20",
+    "Cedocard-40",
+    "Cedocard-5",
     "D-Isosorbide dinitrate",
     "Dianhydrosorbitol 2,5-dinitrate",
+    "Dilatrate",
+    "Dilatrate-sr",
+    "Diluted isosorbide dinitrate rs",
+    "Diluted isosorbide dinitrate",
+    "Diluted-isosorbide dinitrate",
     "Dinitroisosorbide",
     "Dinitrosorbide",
     "Flindix",
+    "Imtack",
+    "Iso mack",
+    "Isocard",
+    "Isoket 10",
+    "Isoket 20",
+    "Isoket 5",
+    "Isoket ret 20",
+    "Isoket ret 40",
     "Isoket",
+    "Isomannide dinitrate",
+    "Isomannide-dinitrate",
     "Isorbid",
+    "Isordil tembids",
     "Isordil",
     "Isosorbide 2,5-dinitrate",
+    "Isosorbide dinitrate component of bidil",
     "Isosorbide dinitrate",
+    "Isosorbide dinitrate, diluted",
+    "Isosorbide dinitrate, diluted-",
+    "Isosorbidi dinitras dilutes",
+    "Isosorbidi dinitras dilutus",
+    "Jeridin",
+    "NSC-80038",
     "Nitrosorbide",
+    "Soni-slo",
+    "Sorbichew",
+    "Sorbid sa",
+    "Sorbid-20 sa",
+    "Sorbid-40 sa",
     "Sorbide nitrate",
     "Sorbidilat",
     "Sorbidnitrate",
@@ -37,7 +73,33 @@
       "drugbank:DB00883",
       "drugcentral:1505",
       "kegg.compound:C07456",
-      "kegg.drug:D00516"
+      "kegg.drug:D00516",
+      "pubmed:12620076",
+      "pubmed:15027876",
+      "pubmed:15646539",
+      "pubmed:15920768",
+      "pubmed:17335184",
+      "pubmed:17827020",
+      "pubmed:17855086",
+      "pubmed:18232655",
+      "pubmed:18426954",
+      "pubmed:18834112",
+      "pubmed:20014752",
+      "pubmed:20553011",
+      "pubmed:20843939",
+      "pubmed:22194678",
+      "pubmed:22222158",
+      "pubmed:22512543",
+      "pubmed:22889416",
+      "pubmed:23571415",
+      "pubmed:24191659",
+      "pubmed:26948801",
+      "pubmed:27508879",
+      "pubmed:29852459",
+      "pubmed:32932211",
+      "pubmed:37468498",
+      "pubmed:37971897",
+      "pubmed:38318365"
     ],
     "generalized_empirical_formula": [
       "C6H8N2O8"
@@ -115,6 +177,162 @@
       "id": "D00516",
       "description": "kegg.drug",
       "url": null
+    },
+    {
+      "database": "pubmed",
+      "id": "12620076",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12620076/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15027876",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15027876/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15920768",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15920768/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17335184",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17335184/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17827020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17827020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17855086",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17855086/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18232655",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18232655/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22222158",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22222158/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22512543",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22512543/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22889416",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22889416/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24191659",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24191659/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27508879",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27508879/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29852459",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29852459/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32932211",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32932211/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37971897",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37971897/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
     }
   ],
   "obo_synonym": [
@@ -158,6 +376,32 @@
       ]
     },
     {
+      "name": "Angitak",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "C01DA08",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Carvasin",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -184,6 +428,84 @@
       ]
     },
     {
+      "name": "Cedocard ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cedocard",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cedocard-10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cedocard-20",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cedocard-40",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cedocard-5",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "D-Isosorbide dinitrate",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -204,6 +526,71 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dilatrate",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dilatrate-sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Diluted isosorbide dinitrate rs",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Diluted isosorbide dinitrate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Diluted-isosorbide dinitrate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -249,6 +636,110 @@
       ]
     },
     {
+      "name": "Imtack",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Iso mack",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isocard",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isoket 10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isoket 20",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isoket 5",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isoket ret 20",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isoket ret 40",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Isoket",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -262,6 +753,32 @@
       ]
     },
     {
+      "name": "Isomannide dinitrate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isomannide-dinitrate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Isorbid",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -269,6 +786,19 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isordil tembids",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -301,6 +831,19 @@
       ]
     },
     {
+      "name": "Isosorbide dinitrate component of bidil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Isosorbide dinitrate",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -314,6 +857,84 @@
       ]
     },
     {
+      "name": "Isosorbide dinitrate, diluted",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isosorbide dinitrate, diluted-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isosorbidi dinitras dilutes",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isosorbidi dinitras dilutus",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Jeridin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-80038",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Nitrosorbide",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -321,6 +942,71 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Soni-slo",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sorbichew",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sorbid sa",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sorbid-20 sa",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sorbid-40 sa",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

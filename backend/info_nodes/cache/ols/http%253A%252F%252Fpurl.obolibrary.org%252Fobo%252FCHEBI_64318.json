@@ -12,6 +12,7 @@
     "12'-hydroxy-2'-methyl-5'alpha-(phenylmethyl)ergotaman-3',6',18-trione",
     "Ergotamin",
     "Gynergen",
+    "NSC-95090",
     "ergotamina",
     "ergotamine",
     "ergotaminum"
@@ -32,14 +33,29 @@
       "pdb-ccd:ERM",
       "pubmed:10560569",
       "pubmed:10611116",
+      "pubmed:10715164",
       "pubmed:11386387",
+      "pubmed:11961113",
+      "pubmed:12061889",
+      "pubmed:12235267",
       "pubmed:12463275",
       "pubmed:12525272",
       "pubmed:12558771",
+      "pubmed:12825922",
+      "pubmed:14971904",
+      "pubmed:15646539",
+      "pubmed:18426954",
+      "pubmed:18630896",
+      "pubmed:18788725",
+      "pubmed:18834112",
+      "pubmed:20014752",
       "pubmed:21181611",
       "pubmed:21512122",
       "pubmed:21878097",
       "pubmed:21879189",
+      "pubmed:21907583",
+      "pubmed:21982496",
+      "pubmed:22194678",
       "pubmed:22347148",
       "pubmed:22414189",
       "pubmed:22417229",
@@ -50,11 +66,17 @@
       "pubmed:23519210",
       "pubmed:23519215",
       "pubmed:24035295",
+      "pubmed:24249037",
+      "pubmed:24365159",
       "pubmed:28716900",
       "pubmed:29168165",
       "pubmed:29398112",
+      "pubmed:29939744",
       "pubmed:31570294",
       "pubmed:32310413",
+      "pubmed:37468498",
+      "pubmed:37938154",
+      "pubmed:38505858",
       "pubmed:8825693",
       "pubmed:9009470",
       "pubmed:9032799",
@@ -112,7 +134,7 @@
       "database": "chemspider",
       "id": "7930",
       "description": "chemspider",
-      "url": "http://www.chemspider.com/Chemical-Structure.7930.html"
+      "url": "https://www.chemspider.com/7930"
     },
     {
       "database": "drugbank",
@@ -170,9 +192,33 @@
     },
     {
       "database": "pubmed",
+      "id": "10715164",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10715164/"
+    },
+    {
+      "database": "pubmed",
       "id": "11386387",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11386387/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11961113",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11961113/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12061889",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12061889/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12235267",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12235267/"
     },
     {
       "database": "pubmed",
@@ -191,6 +237,54 @@
       "id": "12558771",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12558771/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12825922",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12825922/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18630896",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18630896/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18788725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18788725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
     },
     {
       "database": "pubmed",
@@ -215,6 +309,24 @@
       "id": "21879189",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21879189/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21907583",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21907583/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21982496",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21982496/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
     },
     {
       "database": "pubmed",
@@ -278,6 +390,18 @@
     },
     {
       "database": "pubmed",
+      "id": "24249037",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24249037/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24365159",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24365159/"
+    },
+    {
+      "database": "pubmed",
       "id": "28716900",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/28716900/"
@@ -296,6 +420,12 @@
     },
     {
       "database": "pubmed",
+      "id": "29939744",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29939744/"
+    },
+    {
+      "database": "pubmed",
       "id": "31570294",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/31570294/"
@@ -305,6 +435,24 @@
       "id": "32310413",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/32310413/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37938154",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37938154/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38505858",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38505858/"
     },
     {
       "database": "pubmed",
@@ -424,6 +572,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-95090",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

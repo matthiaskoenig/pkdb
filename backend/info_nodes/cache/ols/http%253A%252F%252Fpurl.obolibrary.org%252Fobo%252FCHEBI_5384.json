@@ -10,6 +10,7 @@
     "CP 28,720",
     "CP 28720",
     "CP-28,720",
+    "CP-28720",
     "Digrin",
     "Dipazide",
     "Glibenese",
@@ -17,8 +18,11 @@
     "Glican",
     "Glidiab",
     "Glipid",
+    "Glipizide component of metaglip",
+    "Glipizide slow release",
     "Gluco-Rite",
     "Glucolip",
+    "Glucotrol xl",
     "Glucotrol",
     "Glucozide",
     "Glupitel",
@@ -30,10 +34,13 @@
     "Mindiab",
     "Minidab",
     "Minidiab",
+    "Minodiab 2.5",
+    "Minodiab 5",
     "Minodiab",
     "N-(2-{4-[(cyclohexylcarbamoyl)sulfamoyl]phenyl}ethyl)-5-methylpyrazine-2-carboxamide",
     "N-(2-{4-[(cyclohexylcarbamoyl)sulfamoyl]phenyl}ethyl)-5-methylpyrazine-2-carboxamide",
     "N-{4-[beta-(5-methylpyrazine-2-carboxamido)ethyl]benzenesulphonyl}-N'-cyclohexylurea",
+    "NSC-759120",
     "Napizide",
     "Ozidia",
     "Sucrazide",
@@ -54,13 +61,44 @@
       "lincs.smallmolecule:LSM-2251",
       "patent:DE2012138",
       "patent:US3669966",
+      "pubmed:10891117",
       "pubmed:11147395",
+      "pubmed:15646539",
+      "pubmed:16472241",
+      "pubmed:17417631",
+      "pubmed:17870541",
+      "pubmed:18396854",
+      "pubmed:18426954",
+      "pubmed:18457386",
+      "pubmed:18768239",
+      "pubmed:18788725",
+      "pubmed:19128860",
+      "pubmed:19445515",
+      "pubmed:19586686",
+      "pubmed:19625113",
+      "pubmed:19850474",
+      "pubmed:20070106",
+      "pubmed:20373811",
       "pubmed:20797618",
+      "pubmed:20810286",
+      "pubmed:20829430",
+      "pubmed:2124268",
+      "pubmed:21601448",
+      "pubmed:22194678",
+      "pubmed:22541068",
       "pubmed:23230096",
+      "pubmed:23956101",
       "pubmed:24418334",
       "pubmed:24444583",
+      "pubmed:24900499",
       "pubmed:2665487",
+      "pubmed:26948801",
+      "pubmed:30429949",
+      "pubmed:31158845",
       "pubmed:3143256",
+      "pubmed:32985885",
+      "pubmed:37468498",
+      "pubmed:38318365",
       "pubmed:389600",
       "pubmed:3923454",
       "pubmed:7660535",
@@ -158,9 +196,111 @@
     },
     {
       "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
       "id": "11147395",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11147395/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17417631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17417631/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18396854",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18396854/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18457386",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18457386/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18768239",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18768239/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18788725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18788725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19128860",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19128860/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19445515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19445515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19586686",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19586686/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19625113",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19625113/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19850474",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19850474/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20373811",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20373811/"
     },
     {
       "database": "pubmed",
@@ -170,9 +310,51 @@
     },
     {
       "database": "pubmed",
+      "id": "20810286",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20810286/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20829430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20829430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2124268",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2124268/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21601448",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21601448/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22541068",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22541068/"
+    },
+    {
+      "database": "pubmed",
       "id": "23230096",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23230096/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
     },
     {
       "database": "pubmed",
@@ -188,15 +370,57 @@
     },
     {
       "database": "pubmed",
+      "id": "24900499",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24900499/"
+    },
+    {
+      "database": "pubmed",
       "id": "2665487",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/2665487/"
     },
     {
       "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30429949",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30429949/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31158845",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31158845/"
+    },
+    {
+      "database": "pubmed",
       "id": "3143256",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/3143256/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32985885",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32985885/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
     },
     {
       "database": "pubmed",
@@ -309,6 +533,19 @@
       ]
     },
     {
+      "name": "CP-28720",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Digrin",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -400,6 +637,32 @@
       ]
     },
     {
+      "name": "Glipizide component of metaglip",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glipizide slow release",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Gluco-Rite",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -420,6 +683,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glucotrol xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -569,6 +845,32 @@
       ]
     },
     {
+      "name": "Minodiab 2.5",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Minodiab 5",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Minodiab",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -602,6 +904,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-759120",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

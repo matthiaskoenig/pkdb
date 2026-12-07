@@ -8,9 +8,24 @@
     "2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-4H-1-benzopyran-4-one",
     "2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-4H-chromen-4-one",
     "2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-4H-chromen-4-one",
+    "3'-hydroxykaempferol",
     "3,3',4',5,7-pentahydroxyflavone",
     "3,5,7,3',4'-PENTAHYDROXYFLAVONE",
     "3,5,7,3',4'-Pentahydroxyflavone",
+    "C.i. 75670",
+    "C.i. natural red 1",
+    "Ci-75670",
+    "Corvitin",
+    "Cyanidenolon 1522",
+    "Korvitin",
+    "LDN 0052529",
+    "LDN-0052529",
+    "Lipoflavon",
+    "NSC 57655",
+    "NSC 9219",
+    "NSC-57655",
+    "NSC-9219",
+    "Quercetin (constituent of ginkgo)",
     "Quercetin",
     "sophoretin",
     "xanthaurine"
@@ -34,11 +49,24 @@
       "patent:KR20120121684",
       "patent:US2013012577",
       "pdb-ccd:QUE",
+      "pubmed:10096854",
+      "pubmed:10096863",
+      "pubmed:10354396",
+      "pubmed:10579855",
+      "pubmed:10583025",
+      "pubmed:1338212",
+      "pubmed:1378087",
+      "pubmed:1479375",
       "pubmed:16226777",
+      "pubmed:1666120",
       "pubmed:17015250",
+      "pubmed:1710653",
       "pubmed:17135030",
       "pubmed:17426744",
+      "pubmed:1800636",
       "pubmed:18096136",
+      "pubmed:1847431",
+      "pubmed:1848292",
       "pubmed:18484521",
       "pubmed:18549926",
       "pubmed:18564899",
@@ -46,13 +74,50 @@
       "pubmed:18785622",
       "pubmed:19043800",
       "pubmed:19461927",
+      "pubmed:1956041",
+      "pubmed:1995903",
+      "pubmed:2066989",
+      "pubmed:2213827",
       "pubmed:22920589",
       "pubmed:23342112",
       "pubmed:23359794",
+      "pubmed:2607357",
       "pubmed:27565033",
       "pubmed:27589790",
       "pubmed:27591927",
       "pubmed:27704720",
+      "pubmed:2959755",
+      "pubmed:3069957",
+      "pubmed:3110376",
+      "pubmed:3290487",
+      "pubmed:3404159",
+      "pubmed:3820229",
+      "pubmed:469554",
+      "pubmed:6292419",
+      "pubmed:6736972",
+      "pubmed:6779009",
+      "pubmed:7473540",
+      "pubmed:7623048",
+      "pubmed:7673925",
+      "pubmed:7699704",
+      "pubmed:7769390",
+      "pubmed:7775983",
+      "pubmed:8158164",
+      "pubmed:8201603",
+      "pubmed:8254620",
+      "pubmed:8350094",
+      "pubmed:8350096",
+      "pubmed:8576921",
+      "pubmed:8699190",
+      "pubmed:8759170",
+      "pubmed:8882428",
+      "pubmed:8893834",
+      "pubmed:9105411",
+      "pubmed:9287415",
+      "pubmed:9406602",
+      "pubmed:9438021",
+      "pubmed:9461655",
+      "pubmed:9632366",
       "reaxys:317313",
       "wikipedia.en:Quercetin"
     ],
@@ -190,15 +255,75 @@
     },
     {
       "database": "pubmed",
+      "id": "10096854",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10096854/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10096863",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10096863/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10354396",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10354396/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10579855",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10579855/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10583025",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10583025/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1338212",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1338212/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1378087",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1378087/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1479375",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1479375/"
+    },
+    {
+      "database": "pubmed",
       "id": "16226777",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16226777/"
     },
     {
       "database": "pubmed",
+      "id": "1666120",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1666120/"
+    },
+    {
+      "database": "pubmed",
       "id": "17015250",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17015250/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1710653",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1710653/"
     },
     {
       "database": "pubmed",
@@ -214,9 +339,27 @@
     },
     {
       "database": "pubmed",
+      "id": "1800636",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1800636/"
+    },
+    {
+      "database": "pubmed",
       "id": "18096136",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18096136/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1847431",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1847431/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1848292",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1848292/"
     },
     {
       "database": "pubmed",
@@ -262,6 +405,30 @@
     },
     {
       "database": "pubmed",
+      "id": "1956041",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1956041/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1995903",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1995903/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2066989",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2066989/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2213827",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2213827/"
+    },
+    {
+      "database": "pubmed",
       "id": "22920589",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22920589/"
@@ -277,6 +444,12 @@
       "id": "23359794",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23359794/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2607357",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2607357/"
     },
     {
       "database": "pubmed",
@@ -301,6 +474,198 @@
       "id": "27704720",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/27704720/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2959755",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2959755/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3069957",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3069957/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3110376",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3110376/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3290487",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3290487/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3404159",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3404159/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3820229",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3820229/"
+    },
+    {
+      "database": "pubmed",
+      "id": "469554",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/469554/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6292419",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6292419/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6736972",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6736972/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6779009",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6779009/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7473540",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7473540/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7623048",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7623048/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7673925",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7673925/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7699704",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7699704/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7769390",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7769390/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7775983",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7775983/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8158164",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8158164/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8201603",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8201603/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8254620",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8254620/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8350094",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8350094/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8350096",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8350096/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8576921",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8576921/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8699190",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8699190/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8759170",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8759170/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8882428",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8882428/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8893834",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8893834/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9105411",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9105411/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9287415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9287415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9406602",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9406602/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9438021",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9438021/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9461655",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9461655/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9632366",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9632366/"
     },
     {
       "database": "reaxys",
@@ -356,6 +721,19 @@
       ]
     },
     {
+      "name": "3'-hydroxykaempferol",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "3,3',4',5,7-pentahydroxyflavone",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -389,6 +767,188 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "C.i. 75670",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "C.i. natural red 1",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ci-75670",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Corvitin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cyanidenolon 1522",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Korvitin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "LDN 0052529",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "LDN-0052529",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lipoflavon",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC 57655",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC 9219",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-57655",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-9219",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Quercetin (constituent of ginkgo)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

@@ -13,7 +13,17 @@
     "5-((p-(2-Pyridylsulfamoyl)phenyl)azo)salicylic acid",
     "5-(4-(2-Pyridylsulfamoyl)phenylazo)-2-hydroxybenzoic acid",
     "5-(p-(2-Pyridylsulfamyl)phenylazo)salicylic acid",
+    "Azulfidine en-tabs",
     "Azulfidine",
+    "Benzosulfa",
+    "Colizine",
+    "NSC-203730",
+    "NSC-667219",
+    "S.a.s.-500",
+    "SAS-500",
+    "Salazopyrin e.c.",
+    "Salazopyrin",
+    "Salazopyrin-en",
     "Salazosulfapiridina",
     "Salazosulfapyridine",
     "Salazosulfapyridinum",
@@ -21,6 +31,8 @@
     "Sulfasalazina",
     "Sulfasalazine",
     "Sulfasalazinum",
+    "Sulfasalazopyridine",
+    "Ucine",
     "sulfasalazine"
   ],
   "annotation": {
@@ -36,15 +48,64 @@
       "kegg.drug:D00448",
       "patent:US2396145",
       "pdb-ccd:SAS",
+      "pubmed:10346926",
+      "pubmed:10841786",
+      "pubmed:11020286",
+      "pubmed:11229767",
+      "pubmed:11300874",
       "pubmed:11362329",
+      "pubmed:11384238",
       "pubmed:11485124",
+      "pubmed:11520209",
       "pubmed:11587223",
+      "pubmed:11728183",
       "pubmed:14981898",
+      "pubmed:15027859",
       "pubmed:15248210",
+      "pubmed:15646539",
+      "pubmed:15658873",
+      "pubmed:15857133",
       "pubmed:16322111",
+      "pubmed:16472241",
+      "pubmed:17258353",
+      "pubmed:17280832",
       "pubmed:17386570",
+      "pubmed:17448575",
+      "pubmed:17499512",
+      "pubmed:18070971",
+      "pubmed:18288794",
+      "pubmed:18457386",
+      "pubmed:18472188",
+      "pubmed:18788725",
+      "pubmed:18819808",
+      "pubmed:18834112",
+      "pubmed:19272677",
+      "pubmed:19442419",
+      "pubmed:19734051",
+      "pubmed:19764786",
+      "pubmed:19939518",
+      "pubmed:19963379",
+      "pubmed:20014752",
+      "pubmed:20022146",
+      "pubmed:20070106",
+      "pubmed:20553011",
+      "pubmed:20573425",
+      "pubmed:20810286",
+      "pubmed:20829430",
+      "pubmed:20843939",
+      "pubmed:21051535",
+      "pubmed:21149540",
+      "pubmed:21458999",
+      "pubmed:21632156",
+      "pubmed:21870831",
+      "pubmed:21889336",
+      "pubmed:21889337",
       "pubmed:2434548",
+      "pubmed:6136612",
       "pubmed:7720170",
+      "pubmed:7932529",
+      "pubmed:8277502",
+      "pubmed:9544199",
       "reaxys:8132868"
     ],
     "generalized_empirical_formula": [
@@ -141,9 +202,45 @@
     },
     {
       "database": "pubmed",
+      "id": "10346926",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10346926/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11020286",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11020286/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11229767",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11229767/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11300874",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11300874/"
+    },
+    {
+      "database": "pubmed",
       "id": "11362329",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11362329/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11384238",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11384238/"
     },
     {
       "database": "pubmed",
@@ -153,9 +250,21 @@
     },
     {
       "database": "pubmed",
+      "id": "11520209",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11520209/"
+    },
+    {
+      "database": "pubmed",
       "id": "11587223",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11587223/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
     },
     {
       "database": "pubmed",
@@ -165,9 +274,33 @@
     },
     {
       "database": "pubmed",
+      "id": "15027859",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15027859/"
+    },
+    {
+      "database": "pubmed",
       "id": "15248210",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15248210/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15658873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15658873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15857133",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15857133/"
     },
     {
       "database": "pubmed",
@@ -177,9 +310,207 @@
     },
     {
       "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17258353",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17258353/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17280832",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17280832/"
+    },
+    {
+      "database": "pubmed",
       "id": "17386570",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17386570/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17448575",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17448575/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17499512",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17499512/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18070971",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18070971/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18288794",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18288794/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18457386",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18457386/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18472188",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18472188/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18788725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18788725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18819808",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18819808/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19272677",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19272677/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19442419",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19442419/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19734051",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19734051/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19764786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19764786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19939518",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19939518/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19963379",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19963379/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20022146",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20022146/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20573425",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20573425/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20810286",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20810286/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20829430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20829430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21051535",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21051535/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21149540",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21149540/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21458999",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21458999/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21632156",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21632156/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21870831",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21870831/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21889336",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21889336/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21889337",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21889337/"
     },
     {
       "database": "pubmed",
@@ -189,9 +520,33 @@
     },
     {
       "database": "pubmed",
+      "id": "6136612",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6136612/"
+    },
+    {
+      "database": "pubmed",
       "id": "7720170",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7720170/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7932529",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7932529/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8277502",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8277502/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9544199",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9544199/"
     },
     {
       "database": "reaxys",
@@ -306,6 +661,19 @@
       ]
     },
     {
+      "name": "Azulfidine en-tabs",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Azulfidine",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -313,6 +681,123 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Benzosulfa",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Colizine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-203730",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-667219",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "S.a.s.-500",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SAS-500",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Salazopyrin e.c.",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Salazopyrin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Salazopyrin-en",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -404,6 +889,32 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sulfasalazopyridine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ucine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

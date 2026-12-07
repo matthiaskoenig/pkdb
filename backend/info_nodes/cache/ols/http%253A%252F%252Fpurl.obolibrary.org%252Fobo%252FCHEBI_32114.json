@@ -10,6 +10,7 @@
     "2-Hydroxybenzamide",
     "2-hydroxybenzamide",
     "2-hydroxybenzamide",
+    "NSC-3115",
     "OHB",
     "Salicylic Acid amide",
     "o-Hydroxybenzamide",
@@ -28,9 +29,28 @@
       "gmelin:142521",
       "kegg.drug:D01811",
       "pdb-ccd:OHB",
+      "pubmed:10836148",
+      "pubmed:12477346",
+      "pubmed:14613328",
       "pubmed:14729655",
+      "pubmed:15509168",
       "pubmed:1650428",
+      "pubmed:17827020",
+      "pubmed:17889969",
+      "pubmed:19223628",
+      "pubmed:20014752",
+      "pubmed:21145740",
+      "pubmed:21189019",
+      "pubmed:22154834",
       "pubmed:22530891",
+      "pubmed:22961681",
+      "pubmed:23571415",
+      "pubmed:24035094",
+      "pubmed:28029795",
+      "pubmed:2993621",
+      "pubmed:30568753",
+      "pubmed:33479657",
+      "pubmed:9083482",
       "reaxys:742439",
       "wikipedia.en:Salicylamide"
     ],
@@ -113,9 +133,33 @@
     },
     {
       "database": "pubmed",
+      "id": "10836148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836148/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12477346",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12477346/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14613328",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14613328/"
+    },
+    {
+      "database": "pubmed",
       "id": "14729655",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14729655/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15509168",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15509168/"
     },
     {
       "database": "pubmed",
@@ -125,9 +169,99 @@
     },
     {
       "database": "pubmed",
+      "id": "17827020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17827020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17889969",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17889969/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19223628",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19223628/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21145740",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21145740/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21189019",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21189019/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22154834",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22154834/"
+    },
+    {
+      "database": "pubmed",
       "id": "22530891",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22530891/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24035094",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24035094/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28029795",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28029795/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2993621",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2993621/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30568753",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30568753/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33479657",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33479657/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9083482",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9083482/"
     },
     {
       "database": "reaxys",
@@ -203,6 +337,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-3115",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

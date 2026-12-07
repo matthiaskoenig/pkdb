@@ -7,7 +7,12 @@
     "17alpha-ethynyl-17beta-hydroxy-11-methylidene-18a-homo-estr-4-en-3-one",
     "3-Ketodesogestrel",
     "3-Oxodesogestrel",
+    "Desogestrel related compound c",
+    "Etonogestrel component of nuvaring",
     "Implanon",
+    "Nexplanon",
+    "ORG 3236",
+    "ORG-3236",
     "etonogestrel",
     "etonogestrelum"
   ],
@@ -22,7 +27,10 @@
       "drugcentral:1110",
       "kegg.drug:D04104",
       "patent:EP51762",
-      "patent:US4371529"
+      "patent:US4371529",
+      "pubmed:18330978",
+      "pubmed:26948801",
+      "pubmed:37468498"
     ],
     "generalized_empirical_formula": [
       "C22H28O2"
@@ -106,6 +114,24 @@
       "id": "US4371529",
       "description": "patent",
       "url": "https://www.google.com/patents/US4371529"
+    },
+    {
+      "database": "pubmed",
+      "id": "18330978",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18330978/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
     }
   ],
   "obo_synonym": [
@@ -162,6 +188,32 @@
       ]
     },
     {
+      "name": "Desogestrel related compound c",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Etonogestrel component of nuvaring",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Implanon",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -169,6 +221,45 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nexplanon",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ORG 3236",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ORG-3236",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

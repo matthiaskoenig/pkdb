@@ -10,7 +10,19 @@
     "4-(N,N-Dipropylsulfamoyl)benzoesaeure",
     "4-(dipropylsulfamoyl)benzoic acid",
     "4-(dipropylsulfamoyl)benzoic acid",
+    "Benemid",
+    "Benuryl",
+    "HC 5006",
+    "NSC-18786",
+    "Probalan",
+    "Probampicin",
+    "Probenate",
     "Probenecid Acid",
+    "Probenecid component of col-",
+    "Probenecid component of colbenemid",
+    "Probenecid component of orlynvah",
+    "Probenecid component of probampacin",
+    "Probenecid component of proben-c",
     "p-(Dipropylsulfamoyl)benzoic acid",
     "probenecid",
     "probenecida",
@@ -29,6 +41,51 @@
       "kegg.drug:D00475",
       "lincs.smallmolecule:LSM-4140",
       "patent:US2608507",
+      "pubmed:10049739",
+      "pubmed:10101033",
+      "pubmed:10224140",
+      "pubmed:10329417",
+      "pubmed:10336520",
+      "pubmed:10417314",
+      "pubmed:10525100",
+      "pubmed:10594788",
+      "pubmed:10727523",
+      "pubmed:10836148",
+      "pubmed:10891117",
+      "pubmed:10893247",
+      "pubmed:10929807",
+      "pubmed:10991954",
+      "pubmed:11099697",
+      "pubmed:11306713",
+      "pubmed:11405287",
+      "pubmed:11408557",
+      "pubmed:11426832",
+      "pubmed:11502595",
+      "pubmed:11581266",
+      "pubmed:11585759",
+      "pubmed:11669456",
+      "pubmed:11856762",
+      "pubmed:11880368",
+      "pubmed:11961115",
+      "pubmed:12023506",
+      "pubmed:12036927",
+      "pubmed:12063169",
+      "pubmed:12130730",
+      "pubmed:12472777",
+      "pubmed:12538836",
+      "pubmed:12608533",
+      "pubmed:12679720",
+      "pubmed:12883481",
+      "pubmed:14511674",
+      "pubmed:14762099",
+      "pubmed:14978359",
+      "pubmed:15027870",
+      "pubmed:15166123",
+      "pubmed:15537867",
+      "pubmed:15618649",
+      "pubmed:15646539",
+      "pubmed:16472241",
+      "pubmed:1961729",
       "pubmed:21861129",
       "pubmed:21938493",
       "pubmed:22321288",
@@ -38,6 +95,11 @@
       "pubmed:22854641",
       "pubmed:23129053",
       "pubmed:509935",
+      "pubmed:660587",
+      "pubmed:7277396",
+      "pubmed:8045503",
+      "pubmed:9880528",
+      "pubmed:9950961",
       "reaxys:2815775",
       "wikipedia.en:Probenecid"
     ],
@@ -126,6 +188,276 @@
     },
     {
       "database": "pubmed",
+      "id": "10049739",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10049739/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10101033",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10101033/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10224140",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10224140/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10329417",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10329417/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10336520",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10336520/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10417314",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10417314/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10525100",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10525100/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10594788",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10594788/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10727523",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10727523/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10836148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836148/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10893247",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10893247/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10929807",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10929807/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10991954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10991954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11099697",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11099697/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11306713",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11306713/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11405287",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11405287/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11408557",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11408557/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11426832",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11426832/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11502595",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11502595/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11581266",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11581266/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11585759",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11585759/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11669456",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11669456/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11856762",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11856762/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11880368",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11880368/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11961115",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11961115/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12023506",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12023506/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12036927",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12036927/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12063169",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12063169/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12130730",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12130730/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12472777",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12472777/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12538836",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12538836/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12608533",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12608533/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12679720",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12679720/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12883481",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12883481/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14511674",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14511674/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14762099",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14762099/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14978359",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14978359/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15027870",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15027870/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15166123",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15166123/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15537867",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15537867/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15618649",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15618649/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1961729",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1961729/"
+    },
+    {
+      "database": "pubmed",
       "id": "21861129",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21861129/"
@@ -177,6 +509,36 @@
       "id": "509935",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/509935/"
+    },
+    {
+      "database": "pubmed",
+      "id": "660587",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/660587/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7277396",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7277396/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8045503",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8045503/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9880528",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9880528/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9950961",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9950961/"
     },
     {
       "database": "reaxys",
@@ -258,6 +620,97 @@
       ]
     },
     {
+      "name": "Benemid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Benuryl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "HC 5006",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-18786",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Probalan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Probampicin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Probenate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Probenecid Acid",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -265,6 +718,71 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Probenecid component of col-",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Probenecid component of colbenemid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Probenecid component of orlynvah",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Probenecid component of probampacin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Probenecid component of proben-c",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

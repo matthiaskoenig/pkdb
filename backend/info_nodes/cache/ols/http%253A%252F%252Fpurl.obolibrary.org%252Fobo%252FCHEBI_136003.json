@@ -13,7 +13,14 @@
     "(R)-(-)-methadone",
     "(R)-6-(dimethylamino)-4,4-diphenyl-3-heptanone",
     "(R)-methadone",
+    "D-(-)-methadone",
     "L-6-(dimethylamino)-4,4-diphenyl-3-heptanone",
+    "L-polamivet",
+    "Levadone",
+    "Levothyl",
+    "Methadone, l-",
+    "Polamivet",
+    "R-(-)-methadone",
     "R-methadone",
     "l-methadone",
     "levometadona",
@@ -30,6 +37,8 @@
       "drugbank:DB13515",
       "drugcentral:4586",
       "kegg.drug:D08121",
+      "pubmed:17074798",
+      "pubmed:17870541",
       "pubmed:20308640",
       "pubmed:21371149",
       "pubmed:25669614",
@@ -42,6 +51,8 @@
       "pubmed:32903474",
       "pubmed:33345336",
       "pubmed:33423953",
+      "pubmed:6268789",
+      "pubmed:7097722",
       "reaxys:3213668",
       "wikipedia.en:Levomethadone"
     ],
@@ -96,7 +107,7 @@
       "database": "chemspider",
       "id": "20904",
       "description": "chemspider",
-      "url": "http://www.chemspider.com/Chemical-Structure.20904.html"
+      "url": "https://www.chemspider.com/20904"
     },
     {
       "database": "drugbank",
@@ -115,6 +126,18 @@
       "id": "D08121",
       "description": "kegg.drug",
       "url": null
+    },
+    {
+      "database": "pubmed",
+      "id": "17074798",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17074798/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
     },
     {
       "database": "pubmed",
@@ -187,6 +210,18 @@
       "id": "33423953",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33423953/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6268789",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6268789/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7097722",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7097722/"
     },
     {
       "database": "reaxys",
@@ -307,6 +342,19 @@
       ]
     },
     {
+      "name": "D-(-)-methadone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "L-6-(dimethylamino)-4,4-diphenyl-3-heptanone",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -314,6 +362,84 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "L-polamivet",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levadone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levothyl",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Methadone, l-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Polamivet",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "R-(-)-methadone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

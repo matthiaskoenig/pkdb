@@ -6,13 +6,32 @@
   ],
   "synonyms": [
     "1728",
+    "Aquadrate",
+    "Azodicarboxylic acid-diamide",
+    "Balneum plus",
     "Carbamide",
+    "E-927A",
     "E927b",
+    "Eucerin",
+    "Flexifoot",
+    "Flexitol",
     "H2NC(O)NH2",
     "Harnstoff",
+    "Hydromol intensive",
+    "INS NO.927A",
+    "INS-927A",
     "Karbamid",
+    "NSC-34375",
+    "Nutraplus",
+    "Sential e",
+    "St.james balm",
+    "Sterile urea",
     "UREA",
     "UREA",
+    "Urea component of alphaderm",
+    "Urea component of calmurid hc",
+    "Urea component of carmol hc",
+    "Urea component of u-cort",
     "Urea",
     "Urea",
     "carbamide",
@@ -39,8 +58,23 @@
       "metacyc.compound:UREA",
       "pdb-ccd:URE",
       "ppdb:1728",
+      "pubmed:10841786",
+      "pubmed:15715475",
+      "pubmed:17827020",
       "pubmed:18037357",
+      "pubmed:19734051",
+      "pubmed:20014752",
+      "pubmed:20373811",
+      "pubmed:22739091",
       "pubmed:22770225",
+      "pubmed:23571415",
+      "pubmed:27492194",
+      "pubmed:31447248",
+      "pubmed:32352778",
+      "pubmed:3882967",
+      "pubmed:7392035",
+      "pubmed:8691461",
+      "pubmed:9836611",
       "reaxys:635724",
       "umbbd.compound:c0165",
       "wikipedia.en:Urea",
@@ -167,15 +201,105 @@
     },
     {
       "database": "pubmed",
+      "id": "10841786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15715475",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15715475/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17827020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17827020/"
+    },
+    {
+      "database": "pubmed",
       "id": "18037357",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18037357/"
     },
     {
       "database": "pubmed",
+      "id": "19734051",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19734051/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20373811",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20373811/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22739091",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22739091/"
+    },
+    {
+      "database": "pubmed",
       "id": "22770225",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22770225/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27492194",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27492194/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31447248",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31447248/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32352778",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32352778/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3882967",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3882967/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7392035",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7392035/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8691461",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8691461/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9836611",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9836611/"
     },
     {
       "database": "reaxys",
@@ -256,6 +380,45 @@
       ]
     },
     {
+      "name": "Aquadrate",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Azodicarboxylic acid-diamide",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Balneum plus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Carbamide",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -269,6 +432,19 @@
       ]
     },
     {
+      "name": "E-927A",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "E927b",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -276,6 +452,45 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Eucerin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Flexifoot",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Flexitol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -308,6 +523,45 @@
       ]
     },
     {
+      "name": "Hydromol intensive",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "INS NO.927A",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "INS-927A",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Karbamid",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -321,6 +575,71 @@
       ]
     },
     {
+      "name": "NSC-34375",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nutraplus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sential e",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "St.james balm",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sterile urea",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "UREA",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -328,6 +647,58 @@
         {
           "database": null,
           "id": "pdb-ccd",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Urea component of alphaderm",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Urea component of calmurid hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Urea component of carmol hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Urea component of u-cort",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

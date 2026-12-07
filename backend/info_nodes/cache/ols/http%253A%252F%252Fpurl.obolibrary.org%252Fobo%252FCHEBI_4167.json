@@ -5,16 +5,41 @@
     "A glucopyranose having <small>D</small>-configuration."
   ],
   "synonyms": [
+    "Capd",
+    "Clintec",
     "D-Glc",
     "D-Glcp",
     "D-Glucose",
     "D-glucopyranose",
     "D-glucopyranose",
     "D-glucose",
+    "D-glucose, anhydrous",
+    "D5W",
+    "Dextro energy",
+    "Dextrogel",
+    "Dextrose anhydrous",
+    "Dextrose component of navstel",
+    "Dextrose solution",
     "Dextrose",
+    "Dextrose, anhydrous",
+    "Dextrose, unspecified form",
+    "Dextrose, unspecified",
+    "Gambrosol",
     "Glc-OH",
+    "Glucose anhydrous",
+    "Glucose injection",
     "Glucose",
+    "Glucose, alpha-d-",
+    "Glucose, anhydrous",
+    "Glucose, unspecified form",
+    "Glucosum, anhydrous",
     "Grape sugar",
+    "Gsf-syrup",
+    "Liquid glucose",
+    "NSC-406891",
+    "Rapilose",
+    "Yourgluco",
+    "dextrose",
     "glucose"
   ],
   "annotation": {
@@ -31,19 +56,53 @@
       "kegg.drug:D00009",
       "knapsack:C00001122",
       "metacyc.compound:D-Glucose",
+      "pubmed:10377222",
+      "pubmed:10397501",
+      "pubmed:10841786",
+      "pubmed:10966742",
+      "pubmed:11495595",
+      "pubmed:12061879",
+      "pubmed:12213058",
+      "pubmed:12502357",
+      "pubmed:15163189",
+      "pubmed:15844957",
       "pubmed:15987845",
       "pubmed:16901854",
+      "pubmed:17057723",
       "pubmed:17336832",
       "pubmed:17439666",
+      "pubmed:17905738",
       "pubmed:17928662",
+      "pubmed:19049348",
+      "pubmed:19402664",
       "pubmed:19913595",
+      "pubmed:20014752",
+      "pubmed:20373811",
+      "pubmed:22096083",
+      "pubmed:24913411",
+      "pubmed:25092521",
+      "pubmed:25238173",
       "pubmed:26812026",
+      "pubmed:26948801",
+      "pubmed:27491708",
+      "pubmed:29032033",
+      "pubmed:29398539",
+      "pubmed:30420329",
       "pubmed:32619908",
+      "pubmed:35367706",
+      "pubmed:6094812",
+      "pubmed:7031247",
+      "pubmed:7205876",
       "pubmed:7524207",
+      "pubmed:8057302",
       "pubmed:9140037",
+      "pubmed:9154968",
+      "pubmed:9406599",
+      "pubmed:9435905",
       "pubmed:9501190",
       "pubmed:9506998",
       "pubmed:9545565",
+      "pubmed:9836611",
       "reaxys:1281604",
       "wikipedia.en:Glucose"
     ],
@@ -147,6 +206,66 @@
     },
     {
       "database": "pubmed",
+      "id": "10377222",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10377222/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10397501",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10397501/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10966742",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10966742/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11495595",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11495595/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12061879",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12061879/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12213058",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12213058/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12502357",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12502357/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15163189",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15163189/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15844957",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15844957/"
+    },
+    {
+      "database": "pubmed",
       "id": "15987845",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15987845/"
@@ -156,6 +275,12 @@
       "id": "16901854",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16901854/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17057723",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17057723/"
     },
     {
       "database": "pubmed",
@@ -171,9 +296,27 @@
     },
     {
       "database": "pubmed",
+      "id": "17905738",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17905738/"
+    },
+    {
+      "database": "pubmed",
       "id": "17928662",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17928662/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19049348",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19049348/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19402664",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19402664/"
     },
     {
       "database": "pubmed",
@@ -183,9 +326,75 @@
     },
     {
       "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20373811",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20373811/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22096083",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22096083/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24913411",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24913411/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25092521",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25092521/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25238173",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25238173/"
+    },
+    {
+      "database": "pubmed",
       "id": "26812026",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/26812026/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27491708",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27491708/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29032033",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29032033/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29398539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29398539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30420329",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30420329/"
     },
     {
       "database": "pubmed",
@@ -195,15 +404,63 @@
     },
     {
       "database": "pubmed",
+      "id": "35367706",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35367706/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7031247",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7031247/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7205876",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7205876/"
+    },
+    {
+      "database": "pubmed",
       "id": "7524207",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7524207/"
     },
     {
       "database": "pubmed",
+      "id": "8057302",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8057302/"
+    },
+    {
+      "database": "pubmed",
       "id": "9140037",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/9140037/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9154968",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9154968/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9406599",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9406599/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9435905",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9435905/"
     },
     {
       "database": "pubmed",
@@ -222,6 +479,12 @@
       "id": "9545565",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/9545565/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9836611",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9836611/"
     },
     {
       "database": "reaxys",
@@ -245,6 +508,32 @@
         {
           "database": null,
           "id": "IUPAC",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Capd",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Clintec",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -316,6 +605,97 @@
       ]
     },
     {
+      "name": "D-glucose, anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "D5W",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dextro energy",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dextrogel",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dextrose anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dextrose component of navstel",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dextrose solution",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Dextrose",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -323,6 +703,58 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dextrose, anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dextrose, unspecified form",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dextrose, unspecified",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Gambrosol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -342,6 +774,32 @@
       ]
     },
     {
+      "name": "Glucose anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glucose injection",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Glucose",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -355,6 +813,58 @@
       ]
     },
     {
+      "name": "Glucose, alpha-d-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glucose, anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glucose, unspecified form",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glucosum, anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Grape sugar",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -362,6 +872,84 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Gsf-syrup",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Liquid glucose",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-406891",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rapilose",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Yourgluco",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "dextrose",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

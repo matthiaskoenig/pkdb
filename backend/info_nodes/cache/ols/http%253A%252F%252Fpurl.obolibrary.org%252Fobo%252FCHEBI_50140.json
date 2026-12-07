@@ -6,13 +6,34 @@
     "(+-)-methadone hydrochloride",
     "6-(dimethylamino)-4,4-diphenylheptan-3-one hydrochloride",
     "6-(dimethylamino)-4,4-diphenylheptan-3-one hydrochloride",
+    "AN-148",
+    "Adanon hydrochloride",
     "Adolan",
     "Algolysin",
+    "Butalgin",
     "DL-Methadone hydrochloride",
+    "Dolofin hydrochloride",
     "Dolophine hydrochloride",
+    "Dolophine",
+    "Eptadone",
+    "Fenadone",
     "Heptadon",
+    "Ketalgin hydrochloride",
+    "Martindale",
+    "Mecodin",
+    "Methadone hcl",
+    "Methadone hydrochloride cii",
+    "Methadone hydrochloride intensol",
+    "Methadone hydrochloride",
+    "Methadose",
+    "Metharose",
+    "Methex",
+    "NSC-19600",
     "Phenadone hydrochloride",
-    "Physeptone"
+    "Physeptone",
+    "Pinadone",
+    "Synastone",
+    "Westadone"
   ],
   "annotation": {
     "charge": [
@@ -21,7 +42,8 @@
     "database_cross_reference": [
       "beilstein:3919789",
       "cas:1095-90-5",
-      "kegg.drug:D02102"
+      "kegg.drug:D02102",
+      "pubmed:209186"
     ],
     "generalized_empirical_formula": [
       "C21H27NO.HCl"
@@ -81,6 +103,12 @@
       "id": "D02102",
       "description": "kegg.drug",
       "url": null
+    },
+    {
+      "database": "pubmed",
+      "id": "209186",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/209186/"
     }
   ],
   "obo_synonym": [
@@ -124,6 +152,32 @@
       ]
     },
     {
+      "name": "AN-148",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Adanon hydrochloride",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Adolan",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -150,6 +204,19 @@
       ]
     },
     {
+      "name": "Butalgin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "DL-Methadone hydrochloride",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -157,6 +224,19 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dolofin hydrochloride",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -176,6 +256,45 @@
       ]
     },
     {
+      "name": "Dolophine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Eptadone",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fenadone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Heptadon",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -183,6 +302,149 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ketalgin hydrochloride",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Martindale",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mecodin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Methadone hcl",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Methadone hydrochloride cii",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Methadone hydrochloride intensol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Methadone hydrochloride",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Methadose",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Metharose",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Methex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-19600",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -209,6 +471,45 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pinadone",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Synastone",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Westadone",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

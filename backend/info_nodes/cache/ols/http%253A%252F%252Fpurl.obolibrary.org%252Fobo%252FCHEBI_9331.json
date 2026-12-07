@@ -7,8 +7,16 @@
   "synonyms": [
     "4-amino-N-(5-methyl-1,3,4-thiadiazol-2-yl)benzenesulfonamide",
     "4-amino-N-(5-methyl-1,3,4-thiadiazol-2-yl)benzenesulfonamide",
+    "Methazol",
+    "Microsul",
+    "NSC-757327",
+    "Proklar",
     "Rufol",
     "Sulfamethizole",
+    "Sulphamethylthiadiazole",
+    "Tetracid",
+    "Thiosulfil",
+    "Urolucosil",
     "sulfamethizol",
     "sulfamethizole",
     "sulfamethizolum",
@@ -30,9 +38,27 @@
       "lincs.smallmolecule:LSM-5455",
       "patent:US2447702",
       "pubmed:11431418",
+      "pubmed:14552772",
+      "pubmed:15603963",
+      "pubmed:15646539",
       "pubmed:17180970",
+      "pubmed:19128860",
+      "pubmed:20014752",
       "pubmed:20303138",
+      "pubmed:20553011",
+      "pubmed:20810286",
+      "pubmed:20843939",
       "pubmed:21275251",
+      "pubmed:21353784",
+      "pubmed:21601448",
+      "pubmed:22194678",
+      "pubmed:22961681",
+      "pubmed:23571415",
+      "pubmed:26948801",
+      "pubmed:31761384",
+      "pubmed:37468498",
+      "pubmed:38318365",
+      "pubmed:7021831",
       "reaxys:255002",
       "wikipedia.en:Sulfamethizole"
     ],
@@ -127,9 +153,39 @@
     },
     {
       "database": "pubmed",
+      "id": "14552772",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14552772/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15603963",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15603963/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
       "id": "17180970",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17180970/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19128860",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19128860/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
     },
     {
       "database": "pubmed",
@@ -139,9 +195,87 @@
     },
     {
       "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20810286",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20810286/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
       "id": "21275251",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21275251/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21353784",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21353784/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21601448",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21601448/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31761384",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31761384/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7021831",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7021831/"
     },
     {
       "database": "reaxys",
@@ -184,6 +318,58 @@
       ]
     },
     {
+      "name": "Methazol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Microsul",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-757327",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Proklar",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Rufol",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -204,6 +390,58 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sulphamethylthiadiazole",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tetracid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Thiosulfil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Urolucosil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

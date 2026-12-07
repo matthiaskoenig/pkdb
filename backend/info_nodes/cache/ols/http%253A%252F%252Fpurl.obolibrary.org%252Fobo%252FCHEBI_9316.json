@@ -5,12 +5,16 @@
     "An anilide resulting from the formal condensation of the aryl amino group of 4-(methoxymethyl)-<em>N</em>-phenyl-1-[2-(2-thienyl)ethyl]piperidin-4-amine with propanoic acid."
   ],
   "synonyms": [
+    "IDS-NS-001",
     "N-(4-(Methoxymethyl)-1-(2-(2-thienyl)ethyl)-4-piperidinyl)-N-phenylpropanamide",
     "N-(4-(Methoxymethyl)-1-(2-(2-thienyl)ethyl)-4-piperidyl)propionanilide",
     "N-{4-(methoxymethyl)-1-[2-(2-thienyl)ethyl]piperidin-4-yl}-N-phenylpropanamide",
     "N-{4-(methoxymethyl)-1-[2-(2-thienyl)ethyl]piperidin-4-yl}-N-phenylpropanamide",
+    "R 30,730",
+    "R-30730",
     "Sufentanyl",
     "sufentanil",
+    "sufentanilo",
     "sufentanilum"
   ],
   "annotation": {
@@ -30,10 +34,31 @@
       "pubmed:10945855",
       "pubmed:11137863",
       "pubmed:11504823",
+      "pubmed:11964599",
+      "pubmed:14971904",
       "pubmed:15475572",
       "pubmed:15828831",
+      "pubmed:16472241",
       "pubmed:16621415",
       "pubmed:17118343",
+      "pubmed:17827020",
+      "pubmed:18426954",
+      "pubmed:1847432",
+      "pubmed:19445515",
+      "pubmed:20070106",
+      "pubmed:2066993",
+      "pubmed:2170652",
+      "pubmed:22194678",
+      "pubmed:24249037",
+      "pubmed:26948801",
+      "pubmed:2709383",
+      "pubmed:2878076",
+      "pubmed:29939744",
+      "pubmed:31391893",
+      "pubmed:31597043",
+      "pubmed:38781921",
+      "pubmed:6094812",
+      "pubmed:6288945",
       "pubmed:9580589",
       "reaxys:499558",
       "wikipedia.en:Sufentanil"
@@ -153,6 +178,18 @@
     },
     {
       "database": "pubmed",
+      "id": "11964599",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11964599/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971904/"
+    },
+    {
+      "database": "pubmed",
       "id": "15475572",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15475572/"
@@ -165,6 +202,12 @@
     },
     {
       "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
       "id": "16621415",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16621415/"
@@ -174,6 +217,114 @@
       "id": "17118343",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17118343/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17827020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17827020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1847432",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1847432/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19445515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19445515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2066993",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2066993/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2170652",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2170652/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24249037",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24249037/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2709383",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2709383/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2878076",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2878076/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29939744",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29939744/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31391893",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31391893/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31597043",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31597043/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38781921",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38781921/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6288945",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6288945/"
     },
     {
       "database": "pubmed",
@@ -203,6 +354,19 @@
         {
           "database": null,
           "id": "IUPAC",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "IDS-NS-001",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -248,6 +412,32 @@
       ]
     },
     {
+      "name": "R 30,730",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "R-30730",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Sufentanyl",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -268,6 +458,19 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "sufentanilo",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

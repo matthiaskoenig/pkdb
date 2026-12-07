@@ -9,9 +9,27 @@
     "(2S,3aS,6aS)-1-[(2S)-2-{[(1S)-1-ethoxycarbonyl-3-phenylpropyl]amino}propanoyl]octahydrocyclopenta[b]pyrrole-2-carboxylic acid",
     "(2S-(1(R*(R*)),2alpha,3abeta,6abeta))-1-(2-((1-(Ethoxycarbonyl)-3-phenylpropyl)amino)-1-oxopropyl)octahydrocyclopenta(b)pyrrole-2-carboxylic acid",
     "Altace (TN)",
+    "Altace",
+    "C09AA05",
+    "Cardace",
+    "Corpril",
+    "Delix",
+    "Ecator",
+    "HOE 498",
+    "Hopace",
+    "Lopace",
+    "NSC-758933",
+    "Pramace",
+    "Ramace",
+    "Ramipres",
+    "Ramipril component of polycap",
     "Ramipril",
     "Ramiprilum",
+    "Ranace",
+    "Triatec",
     "Tritace",
+    "Unipril",
+    "Vesdil",
     "ramipril"
   ],
   "annotation": {
@@ -25,25 +43,36 @@
       "hmdb:HMDB0014324",
       "kegg.drug:D00421",
       "lincs.smallmolecule:LSM-5950",
+      "pubmed:10669559",
       "pubmed:11095026",
       "pubmed:11575208",
       "pubmed:12076194",
       "pubmed:12768220",
       "pubmed:15110900",
+      "pubmed:15646539",
       "pubmed:16144510",
+      "pubmed:16472241",
       "pubmed:16734081",
       "pubmed:17004100",
       "pubmed:17192135",
       "pubmed:17496463",
       "pubmed:17903031",
+      "pubmed:18834112",
+      "pubmed:20014752",
       "pubmed:20122169",
+      "pubmed:21112128",
+      "pubmed:21601448",
+      "pubmed:22194678",
+      "pubmed:22197392",
       "pubmed:22799880",
       "pubmed:23557551",
       "pubmed:23713675",
       "pubmed:23747952",
+      "pubmed:23777825",
       "pubmed:23842688",
       "pubmed:23842829",
       "pubmed:23951921",
+      "pubmed:23956101",
       "pubmed:24048485",
       "pubmed:24090393",
       "pubmed:24191305",
@@ -51,6 +80,13 @@
       "pubmed:24435506",
       "pubmed:24452090",
       "pubmed:24509355",
+      "pubmed:25922179",
+      "pubmed:26948801",
+      "pubmed:27490827",
+      "pubmed:27690430",
+      "pubmed:34748345",
+      "pubmed:37468498",
+      "pubmed:38318365",
       "reaxys:4214464",
       "vsdb:1888",
       "wikipedia.en:Ramipril"
@@ -134,6 +170,12 @@
     },
     {
       "database": "pubmed",
+      "id": "10669559",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10669559/"
+    },
+    {
+      "database": "pubmed",
       "id": "11095026",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11095026/"
@@ -164,9 +206,21 @@
     },
     {
       "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
       "id": "16144510",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16144510/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
     },
     {
       "database": "pubmed",
@@ -200,9 +254,45 @@
     },
     {
       "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
       "id": "20122169",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/20122169/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21112128",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21112128/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21601448",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21601448/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22197392",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22197392/"
     },
     {
       "database": "pubmed",
@@ -230,6 +320,12 @@
     },
     {
       "database": "pubmed",
+      "id": "23777825",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23777825/"
+    },
+    {
+      "database": "pubmed",
       "id": "23842688",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23842688/"
@@ -245,6 +341,12 @@
       "id": "23951921",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23951921/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
     },
     {
       "database": "pubmed",
@@ -287,6 +389,48 @@
       "id": "24509355",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24509355/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25922179",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25922179/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27490827",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27490827/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27690430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27690430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34748345",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34748345/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
     },
     {
       "database": "reaxys",
@@ -361,6 +505,188 @@
       ]
     },
     {
+      "name": "Altace",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "C09AA05",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cardace",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Corpril",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Delix",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ecator",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "HOE 498",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hopace",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lopace",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-758933",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pramace",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ramace",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ramipres",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ramipril component of polycap",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Ramipril",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -387,6 +713,32 @@
       ]
     },
     {
+      "name": "Ranace",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Triatec",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Tritace",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -394,6 +746,32 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Unipril",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vesdil",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

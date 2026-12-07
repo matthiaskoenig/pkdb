@@ -7,8 +7,17 @@
   "synonyms": [
     "4-[5-(4-methylphenyl)-3-(trifluoromethyl)-1H-pyrazol-1-yl]benzenesulfonamide",
     "4-[5-(4-methylphenyl)-3-(trifluoromethyl)-1H-pyrazol-1-yl]benzenesulfonamide",
+    "Celebra",
     "Celebrex",
+    "Celecoxib component of consensi",
+    "Celecoxib component of seglentis",
     "Celecoxib",
+    "DFN-15",
+    "DFN15",
+    "Elyxyb",
+    "NSC-719627",
+    "NSC-758624",
+    "SC-58635",
     "celecoxib",
     "celecoxibum",
     "p-(5-p-Tolyl-3-(trifluoromethyl)pyrazol-1-yl)benzenesulfonamide"
@@ -29,7 +38,54 @@
       "kegg.drug:D00567",
       "lincs.smallmolecule:LSM-2032",
       "pdb-ccd:CEL",
+      "pubmed:10197970",
+      "pubmed:10328307",
+      "pubmed:10406640",
+      "pubmed:10465547",
+      "pubmed:10576684",
+      "pubmed:10576685",
+      "pubmed:10649977",
+      "pubmed:10715145",
+      "pubmed:10821716",
+      "pubmed:10937738",
+      "pubmed:11101350",
+      "pubmed:11206450",
+      "pubmed:11412976",
+      "pubmed:11462976",
+      "pubmed:11520200",
+      "pubmed:11520213",
+      "pubmed:11563921",
+      "pubmed:11591502",
+      "pubmed:11814774",
+      "pubmed:11844666",
+      "pubmed:11906281",
+      "pubmed:11906292",
+      "pubmed:12217369",
+      "pubmed:12383007",
+      "pubmed:12565941",
+      "pubmed:12643942",
+      "pubmed:12729631",
+      "pubmed:12798335",
+      "pubmed:12835412",
+      "pubmed:12877584",
+      "pubmed:12954051",
+      "pubmed:14584938",
+      "pubmed:14640557",
+      "pubmed:14684306",
+      "pubmed:14698190",
       "pubmed:14736236",
+      "pubmed:14761182",
+      "pubmed:15050635",
+      "pubmed:15081007",
+      "pubmed:15084117",
+      "pubmed:15267236",
+      "pubmed:15341950",
+      "pubmed:15454242",
+      "pubmed:15537365",
+      "pubmed:15546727",
+      "pubmed:15566290",
+      "pubmed:15615524",
+      "pubmed:15646539",
       "pubmed:16580269",
       "pubmed:17983259",
       "pubmed:18405470",
@@ -46,6 +102,8 @@
       "pubmed:23506230",
       "pubmed:27756840",
       "pubmed:28166217",
+      "pubmed:9135032",
+      "pubmed:9934449",
       "reaxys:8280770",
       "wikipedia.en:Celecoxib"
     ],
@@ -110,7 +168,7 @@
       "database": "chemspider",
       "id": "2562",
       "description": "chemspider",
-      "url": "http://www.chemspider.com/Chemical-Structure.2562.html"
+      "url": "https://www.chemspider.com/2562"
     },
     {
       "database": "drugbank",
@@ -162,9 +220,291 @@
     },
     {
       "database": "pubmed",
+      "id": "10197970",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10197970/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10328307",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10328307/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10406640",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10406640/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10465547",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10465547/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10576684",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10576684/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10576685",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10576685/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10649977",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10649977/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10715145",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10715145/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10821716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10821716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10937738",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10937738/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11101350",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11101350/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11206450",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11206450/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11412976",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11412976/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11462976",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11462976/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11520200",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11520200/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11520213",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11520213/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11563921",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11563921/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11591502",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11591502/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11814774",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11814774/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11844666",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11844666/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11906281",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11906281/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11906292",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11906292/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12217369",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12217369/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12383007",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12383007/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12565941",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12565941/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12643942",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12643942/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12729631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12729631/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12798335",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12798335/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12835412",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12835412/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12877584",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12877584/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12954051",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12954051/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14584938",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14584938/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14640557",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14640557/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14684306",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14684306/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14698190",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14698190/"
+    },
+    {
+      "database": "pubmed",
       "id": "14736236",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14736236/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14761182",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14761182/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15050635",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15050635/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15081007",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15081007/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15084117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15084117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15267236",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15267236/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15341950",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15341950/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15454242",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15454242/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15537365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15537365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15546727",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15546727/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15566290",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15566290/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15615524",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15615524/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
     },
     {
       "database": "pubmed",
@@ -263,6 +603,18 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/28166217/"
     },
     {
+      "database": "pubmed",
+      "id": "9135032",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9135032/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9934449",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9934449/"
+    },
+    {
       "database": "reaxys",
       "id": "8280770",
       "description": "reaxys",
@@ -303,6 +655,19 @@
       ]
     },
     {
+      "name": "Celebra",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Celebrex",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -316,6 +681,32 @@
       ]
     },
     {
+      "name": "Celecoxib component of consensi",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Celecoxib component of seglentis",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Celecoxib",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -323,6 +714,84 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "DFN-15",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "DFN15",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Elyxyb",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-719627",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-758624",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SC-58635",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

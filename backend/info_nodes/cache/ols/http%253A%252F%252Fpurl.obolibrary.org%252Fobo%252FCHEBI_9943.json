@@ -7,8 +7,37 @@
   "synonyms": [
     "1-[2-(dimethylamino)-1-(4-methoxyphenyl)ethyl]cyclohexanol",
     "1-[2-(dimethylamino)-1-(4-methoxyphenyl)ethyl]cyclohexanol",
+    "Alventa xl",
+    "Amphero xl",
+    "Bonilux xl",
+    "Depefex xl",
+    "Efexor xl",
     "Elafax",
+    "Foraven xl",
+    "Kanghong",
+    "Mentaven xl",
+    "NSC-758676",
+    "Politid xl",
+    "Ranfaxine xl",
+    "Rodomel xl",
+    "Sunveniz xl",
+    "Tardcaps xl",
+    "Tifaxin xl",
+    "Tonpular xl",
+    "Trixat xl",
+    "Vaxalin xl",
+    "Venaxx xl",
+    "Venlablue xl",
+    "Venladex xl",
     "Venlafaxine",
+    "Venlalic xl",
+    "Venlaneo xl",
+    "Venlor",
+    "Vensir xl",
+    "Vexarin xl",
+    "Viepax xl",
+    "Viepax",
+    "Winfex xl",
     "venlafaxina",
     "venlafaxine",
     "venlafaxinum"
@@ -25,9 +54,59 @@
       "kegg.compound:C07187",
       "kegg.drug:D08670",
       "lincs.smallmolecule:LSM-1616",
+      "pubmed:10891117",
       "pubmed:11098420",
       "pubmed:12409680",
+      "pubmed:12649369",
+      "pubmed:14640559",
+      "pubmed:14971904",
+      "pubmed:15109646",
+      "pubmed:15646539",
+      "pubmed:15990295",
+      "pubmed:16019946",
+      "pubmed:16472241",
+      "pubmed:17725338",
       "pubmed:18321472",
+      "pubmed:18426954",
+      "pubmed:18557608",
+      "pubmed:19108654",
+      "pubmed:19256501",
+      "pubmed:19326942",
+      "pubmed:19445515",
+      "pubmed:19586686",
+      "pubmed:1976813",
+      "pubmed:20014752",
+      "pubmed:20020916",
+      "pubmed:20022146",
+      "pubmed:20022503",
+      "pubmed:20070106",
+      "pubmed:20378347",
+      "pubmed:20724153",
+      "pubmed:20829430",
+      "pubmed:21055935",
+      "pubmed:21071520",
+      "pubmed:21413808",
+      "pubmed:21624500",
+      "pubmed:21823597",
+      "pubmed:22194678",
+      "pubmed:22608762",
+      "pubmed:22931300",
+      "pubmed:22938049",
+      "pubmed:22961681",
+      "pubmed:23454828",
+      "pubmed:23602445",
+      "pubmed:23956101",
+      "pubmed:24249037",
+      "pubmed:24900709",
+      "pubmed:24974340",
+      "pubmed:25164761",
+      "pubmed:25494650",
+      "pubmed:26948801",
+      "pubmed:28731336",
+      "pubmed:29039662",
+      "pubmed:29291438",
+      "pubmed:31307886",
+      "pubmed:9871604",
       "reaxys:4234848",
       "wikipedia.en:Venlafaxine"
     ],
@@ -116,6 +195,12 @@
     },
     {
       "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
       "id": "11098420",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11098420/"
@@ -128,9 +213,303 @@
     },
     {
       "database": "pubmed",
+      "id": "12649369",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12649369/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14640559",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14640559/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15109646",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15109646/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15990295",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15990295/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16019946",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16019946/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17725338",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17725338/"
+    },
+    {
+      "database": "pubmed",
       "id": "18321472",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18321472/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18557608",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18557608/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19108654",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19108654/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19256501",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19256501/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19326942",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19326942/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19445515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19445515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19586686",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19586686/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1976813",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1976813/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20022146",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20022146/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20022503",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20022503/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20378347",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20378347/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20724153",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20724153/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20829430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20829430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21055935",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21055935/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21071520",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21071520/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21413808",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21413808/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21624500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21624500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21823597",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21823597/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22608762",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22608762/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22931300",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22931300/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22938049",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22938049/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23454828",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23454828/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23602445",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23602445/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24249037",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24249037/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24900709",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24900709/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24974340",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24974340/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25164761",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25164761/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25494650",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25494650/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28731336",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28731336/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29039662",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29039662/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29291438",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29291438/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31307886",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31307886/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9871604",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9871604/"
     },
     {
       "database": "reaxys",
@@ -173,6 +552,71 @@
       ]
     },
     {
+      "name": "Alventa xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amphero xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Bonilux xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Depefex xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Efexor xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Elafax",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -186,6 +630,214 @@
       ]
     },
     {
+      "name": "Foraven xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kanghong",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mentaven xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-758676",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Politid xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ranfaxine xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rodomel xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sunveniz xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tardcaps xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tifaxin xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tonpular xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Trixat xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vaxalin xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Venaxx xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Venlablue xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Venladex xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Venlafaxine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -193,6 +845,110 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Venlalic xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Venlaneo xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Venlor",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vensir xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vexarin xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Viepax xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Viepax",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Winfex xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

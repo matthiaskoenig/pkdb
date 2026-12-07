@@ -2,10 +2,14 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_63036",
   "lang": "en",
   "description": [
-    "A potassium salt in which dihydrogen phosphate(1−) is the counterion."
+    "A potassium salt in which dihydrogen phosphate(1\u2212) is the counterion."
   ],
   "synonyms": [
+    "E-340(I)",
+    "INS NO.340(I)",
+    "INS-340(I)",
     "MKP",
+    "Monobasic potassium phosphate",
     "Monopotassium dihydrogen phosphate",
     "Monopotassium monophosphate",
     "Monopotassium orthophosphate",
@@ -13,14 +17,20 @@
     "Orthophosphoric acid, monopotassium salt",
     "Phosphoric acid, monopotassium salt",
     "Phosphoric acid, potassium salt (1:1)",
+    "Pot dihydrogen phos",
     "Potassium acid phosphate",
+    "Potassium biphosphate",
     "Potassium dihydrogen orthophosphate",
     "Potassium dihydrogen phosphate",
     "Potassium phosphate monobasic",
     "Potassium phosphate",
+    "Potassium phosphate, monobasic component of tis-u-sol",
+    "Potassium phosphate, monobasic",
+    "Potassium phosphate,monobasic",
     "Sorensen's potassium phosphate",
     "potassium dihydrogen phosphate",
-    "potassium dihydrogen phosphate"
+    "potassium dihydrogen phosphate",
+    "potassium phosphate, monobasic"
   ],
   "annotation": {
     "charge": [
@@ -30,6 +40,9 @@
       "cas:7778-77-0",
       "pubmed:21130014",
       "pubmed:21931886",
+      "pubmed:24681981",
+      "pubmed:29884581",
+      "pubmed:30017112",
       "reaxys:15935277",
       "wikipedia.en:Monopotassium_phosphate"
     ],
@@ -93,6 +106,24 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/21931886/"
     },
     {
+      "database": "pubmed",
+      "id": "24681981",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24681981/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29884581",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29884581/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30017112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30017112/"
+    },
+    {
       "database": "reaxys",
       "id": "15935277",
       "description": "reaxys",
@@ -120,6 +151,45 @@
       ]
     },
     {
+      "name": "E-340(I)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "INS NO.340(I)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "INS-340(I)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "MKP",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -127,6 +197,19 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Monobasic potassium phosphate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -224,6 +307,19 @@
       ]
     },
     {
+      "name": "Pot dihydrogen phos",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Potassium acid phosphate",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -231,6 +327,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Potassium biphosphate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -289,6 +398,45 @@
       ]
     },
     {
+      "name": "Potassium phosphate, monobasic component of tis-u-sol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Potassium phosphate, monobasic",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Potassium phosphate,monobasic",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Sorensen's potassium phosphate",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -309,6 +457,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "potassium phosphate, monobasic",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

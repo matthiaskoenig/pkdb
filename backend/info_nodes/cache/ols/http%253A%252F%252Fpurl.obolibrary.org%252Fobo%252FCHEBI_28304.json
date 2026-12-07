@@ -2,15 +2,19 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_28304",
   "lang": "en",
   "description": [
-    "A highly sulfated linear glycosaminoglycan comprising complex patterns of uronic acid-(1→4)-<small>D</small>-glucosamine repeating subunits. Used as an injectable anticoagulant, it has the highest negative charge density of any known biological molecule."
+    "A highly sulfated linear glycosaminoglycan comprising complex patterns of uronic acid-(1\u21924)-<small>D</small>-glucosamine repeating subunits. Used as an injectable anticoagulant, it has the highest negative charge density of any known biological molecule."
   ],
   "synonyms": [
+    "B01AB10",
     "Bemiparin",
     "Certoparin",
     "Cy 222",
     "Enoxaparin",
     "Fluxum",
+    "Heparin porcine intestinal mucosa",
+    "Heparin porcine",
     "Heparin",
+    "Heparin, porcine",
     "Heparinic acid",
     "Parnaparin",
     "Reviparin",
@@ -31,6 +35,8 @@
       "kegg.drug:D07510",
       "pubmed:16860191",
       "pubmed:18809206",
+      "pubmed:20014752",
+      "pubmed:22194678",
       "pubmed:8713797",
       "wikipedia.en:Heparin"
     ],
@@ -108,6 +114,18 @@
     },
     {
       "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
       "id": "8713797",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/8713797/"
@@ -120,6 +138,19 @@
     }
   ],
   "obo_synonym": [
+    {
+      "name": "B01AB10",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
     {
       "name": "Bemiparin",
       "scope": "hasRelatedSynonym",
@@ -186,6 +217,32 @@
       ]
     },
     {
+      "name": "Heparin porcine intestinal mucosa",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Heparin porcine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Heparin",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -193,6 +250,19 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Heparin, porcine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

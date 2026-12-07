@@ -11,9 +11,35 @@
     "4-Chloro-N-furfuryl-5-sulfamoylanthranilic acid",
     "4-chloro-2-{[(furan-2-yl)methyl]amino}-5-sulfamoylbenzoic acid",
     "4-chloro-2-{[(furan-2-yl)methyl]amino}-5-sulfamoylbenzoic acid",
+    "Aluzine 20",
+    "Aluzine 40",
+    "Aluzine 500",
+    "Aquamed",
+    "Diuresal",
+    "Dryptal",
+    "Froop",
+    "Frumax",
+    "Frumil",
     "Frusemide",
+    "Frusetic",
+    "Frusid",
+    "Frusol",
+    "Furoscix",
     "Furosemide",
-    "Lasix (TN)"
+    "Furosemidum",
+    "Hydroled",
+    "LB-502",
+    "Lasix (TN)",
+    "Lasix ret",
+    "Lasix",
+    "Logirene",
+    "Marsemide",
+    "Mirfat",
+    "NSC-269420",
+    "Oedemex",
+    "Rusyde",
+    "Tenkofruse",
+    "furosemida"
   ],
   "annotation": {
     "charge": [
@@ -26,8 +52,58 @@
       "hmdb:HMDB0001933",
       "kegg.drug:D00331",
       "lincs.smallmolecule:LSM-5847",
+      "pubmed:10224140",
+      "pubmed:10525100",
+      "pubmed:10565843",
+      "pubmed:10660625",
+      "pubmed:10727523",
+      "pubmed:10836148",
+      "pubmed:10841786",
+      "pubmed:10841799",
+      "pubmed:10891117",
+      "pubmed:10991988",
+      "pubmed:11300874",
+      "pubmed:11306713",
+      "pubmed:11728183",
+      "pubmed:1263208",
+      "pubmed:12897087",
+      "pubmed:1433206",
+      "pubmed:14521410",
+      "pubmed:1501234",
+      "pubmed:15267234",
       "pubmed:15286542",
+      "pubmed:15646539",
       "pubmed:18701232",
+      "pubmed:1992150",
+      "pubmed:2724291",
+      "pubmed:3656355",
+      "pubmed:3712385",
+      "pubmed:3735318",
+      "pubmed:3989818",
+      "pubmed:423171",
+      "pubmed:6431103",
+      "pubmed:6502592",
+      "pubmed:660587",
+      "pubmed:6737427",
+      "pubmed:6834392",
+      "pubmed:6876086",
+      "pubmed:7086820",
+      "pubmed:7086830",
+      "pubmed:7086844",
+      "pubmed:7205867",
+      "pubmed:7277395",
+      "pubmed:7277396",
+      "pubmed:7288821",
+      "pubmed:7452697",
+      "pubmed:7754369",
+      "pubmed:7966129",
+      "pubmed:8632425",
+      "pubmed:8831754",
+      "pubmed:915900",
+      "pubmed:940121",
+      "pubmed:9836611",
+      "pubmed:9887087",
+      "pubmed:9950961",
       "reaxys:1399731",
       "vsdb:1770",
       "wikipedia.en:Furosemide"
@@ -115,15 +191,315 @@
     },
     {
       "database": "pubmed",
+      "id": "10224140",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10224140/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10525100",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10525100/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10565843",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10565843/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10660625",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10660625/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10727523",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10727523/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10836148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836148/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841799",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841799/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10991988",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10991988/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11300874",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11300874/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11306713",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11306713/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1263208",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1263208/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12897087",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12897087/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1433206",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1433206/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14521410",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14521410/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1501234",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1501234/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15267234",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15267234/"
+    },
+    {
+      "database": "pubmed",
       "id": "15286542",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15286542/"
     },
     {
       "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
       "id": "18701232",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18701232/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1992150",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1992150/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2724291",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2724291/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3656355",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3656355/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3712385",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3712385/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3735318",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3735318/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3989818",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3989818/"
+    },
+    {
+      "database": "pubmed",
+      "id": "423171",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/423171/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6431103",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6431103/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6502592",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6502592/"
+    },
+    {
+      "database": "pubmed",
+      "id": "660587",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/660587/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6737427",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6737427/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6834392",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6834392/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6876086",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6876086/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7086820",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7086820/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7086830",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7086830/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7086844",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7086844/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7205867",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7205867/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7277395",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7277395/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7277396",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7277396/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7288821",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7288821/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7452697",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7452697/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7754369",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7754369/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7966129",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7966129/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8632425",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8632425/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8831754",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8831754/"
+    },
+    {
+      "database": "pubmed",
+      "id": "915900",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/915900/"
+    },
+    {
+      "database": "pubmed",
+      "id": "940121",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/940121/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9836611",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9836611/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9887087",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9887087/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9950961",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9950961/"
     },
     {
       "database": "reaxys",
@@ -224,6 +600,123 @@
       ]
     },
     {
+      "name": "Aluzine 20",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aluzine 40",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aluzine 500",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Aquamed",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Diuresal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dryptal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Froop",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Frumax",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Frumil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Frusemide",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -231,6 +724,58 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Frusetic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Frusid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Frusol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Furoscix",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -250,6 +795,45 @@
       ]
     },
     {
+      "name": "Furosemidum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydroled",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "LB-502",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Lasix (TN)",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -257,6 +841,136 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lasix ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lasix",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Logirene",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Marsemide",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mirfat",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-269420",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Oedemex",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rusyde",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tenkofruse",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "furosemida",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

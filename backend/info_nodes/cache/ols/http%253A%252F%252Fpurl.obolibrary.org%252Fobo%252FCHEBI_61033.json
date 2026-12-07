@@ -5,7 +5,12 @@
     "A synthetic pentasaccharide which, apart from the <em>O</em>-methyl group at the reducing end of the molecule, consists of monomeric sugar units which are identical to a sequence of five monomeric sugar units that can be isolated after either chemical or enzymatic cleavage of the polymeric glycosaminoglycans heparin and heparan sulfate."
   ],
   "synonyms": [
+    "Fondaparinux",
     "Natural heparin pentasaccharide",
+    "ORG-31540 FREE ACID",
+    "ORG31540 FREE ACID",
+    "SR 901107A",
+    "SR-901107A",
     "fondaparin",
     "methyl 2-deoxy-6-O-sulfo-2-(sulfoamino)-alpha-D-glucopyranosyl-(1->4)-beta-D-glucopyranuronosyl-(1->4)-2-deoxy-3,6-di-O-sulfo-2-(sulfoamino)-alpha-D-glucopyranosyl-(1->4)-2-O-sulfo-alpha-L-idopyranuronosyl-(1->4)-2-deoxy-6-O-sulfo-2-(sulfoamino)-alpha-D-glucopyranoside",
     "methyl 2-deoxy-6-O-sulfo-2-(sulfoamino)-alpha-D-glucopyranosyl-(1->4)-beta-D-glucopyranuronosyl-(1->4)-2-deoxy-3,6-di-O-sulfo-2-(sulfoamino)-alpha-D-glucopyranosyl-(1->4)-2-O-sulfo-alpha-L-idopyranuronosyl-(1->4)-2-deoxy-6-O-sulfo-2-(sulfoamino)-alpha-D-glucopyranoside"
@@ -26,6 +31,7 @@
       "pubmed:31251320",
       "pubmed:31549765",
       "pubmed:31782283",
+      "pubmed:32216347",
       "reaxys:9381701",
       "wikipedia.en:Fondaparinux"
     ],
@@ -140,6 +146,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/31782283/"
     },
     {
+      "database": "pubmed",
+      "id": "32216347",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32216347/"
+    },
+    {
       "database": "reaxys",
       "id": "9381701",
       "description": "reaxys",
@@ -167,6 +179,19 @@
       ]
     },
     {
+      "name": "Fondaparinux",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Natural heparin pentasaccharide",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -174,6 +199,58 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ORG-31540 FREE ACID",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ORG31540 FREE ACID",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SR 901107A",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SR-901107A",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

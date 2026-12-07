@@ -3,17 +3,46 @@
   "lang": "en",
   "description": [],
   "synonyms": [
+    "B1654",
+    "Carbonic acid sodium salt (1:1)",
     "E 500",
     "E-500",
+    "E-500(II)",
     "E500",
+    "Genitron tp-bch 51051",
+    "Hydrocerol esc 5671",
+    "INS NO.500(II)",
+    "INS-500(II)",
+    "Monosodium carbonate",
+    "NSC-134031",
     "NaHCO3",
+    "Nabic",
+    "Natrii hydrogenocarbonas",
     "Natriumhydrogenkarbonat",
+    "Natrum bicarbonicum",
+    "Nurse harveys",
+    "S-bicarb sf",
+    "S-bicarb",
+    "Sodibic",
+    "Sodium bicarbonate anhydrous",
+    "Sodium bicarbonate component of baros",
+    "Sodium bicarbonate component of colyte",
+    "Sodium bicarbonate component of golytely",
+    "Sodium bicarbonate component of halflytely",
+    "Sodium bicarbonate component of konvomep",
+    "Sodium bicarbonate component of navstel",
+    "Sodium bicarbonate component of normocarb",
+    "Sodium bicarbonate component of nulytely",
+    "Sodium bicarbonate component of suclear",
+    "Sodium bicarbonate component of zegerid",
     "Sodium bicarbonate",
     "Sodium hydrogencarbonate",
+    "Thamicarb",
     "baking soda",
     "bicarbonate of soda",
     "carbonic acid monosodium salt",
     "sodium acid carbonate",
+    "sodium bicarbonate",
     "sodium hydrogen carbonate",
     "sodium hydrogencarbonate",
     "sodium hydrogencarbonate"
@@ -28,6 +57,34 @@
       "kegg.compound:C12603",
       "kegg.drug:D01203",
       "ppdb:2873",
+      "pubmed:15501037",
+      "pubmed:15664815",
+      "pubmed:20014752",
+      "pubmed:20553011",
+      "pubmed:21163660",
+      "pubmed:21377369",
+      "pubmed:21570835",
+      "pubmed:22194678",
+      "pubmed:22227210",
+      "pubmed:22835873",
+      "pubmed:23072866",
+      "pubmed:23200251",
+      "pubmed:23414801",
+      "pubmed:23414807",
+      "pubmed:23769640",
+      "pubmed:23790722",
+      "pubmed:24210500",
+      "pubmed:24461298",
+      "pubmed:25168745",
+      "pubmed:25168748",
+      "pubmed:26068018",
+      "pubmed:26145820",
+      "pubmed:26778292",
+      "pubmed:26948801",
+      "pubmed:27480028",
+      "pubmed:27914949",
+      "pubmed:28238511",
+      "pubmed:28754318",
       "wikipedia.en:Sodium_Bicarbonate"
     ],
     "generalized_empirical_formula": [
@@ -102,6 +159,174 @@
       "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/2873.htm"
     },
     {
+      "database": "pubmed",
+      "id": "15501037",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15501037/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15664815",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15664815/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21163660",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21163660/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21377369",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21377369/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21570835",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21570835/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22227210",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22227210/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22835873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22835873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23072866",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23072866/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23200251",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23200251/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23414801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23414801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23414807",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23414807/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23769640",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23769640/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23790722",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23790722/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24210500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24210500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24461298",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24461298/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25168745",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25168745/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25168748",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25168748/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26068018",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26068018/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26145820",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26145820/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26778292",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26778292/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27480028",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27480028/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27914949",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27914949/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28238511",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28238511/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28754318",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28754318/"
+    },
+    {
       "database": "wikipedia.en",
       "id": "Sodium_Bicarbonate",
       "description": "wikipedia.en",
@@ -117,6 +342,32 @@
         {
           "database": null,
           "id": "IUPAC",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "B1654",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Carbonic acid sodium salt (1:1)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -149,6 +400,19 @@
       ]
     },
     {
+      "name": "E-500(II)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "E500",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -156,6 +420,84 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Genitron tp-bch 51051",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocerol esc 5671",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "INS NO.500(II)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "INS-500(II)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Monosodium carbonate",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-134031",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -175,6 +517,32 @@
       ]
     },
     {
+      "name": "Nabic",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Natrii hydrogenocarbonas",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Natriumhydrogenkarbonat",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -182,6 +550,214 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Natrum bicarbonicum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nurse harveys",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "S-bicarb sf",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "S-bicarb",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sodibic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sodium bicarbonate anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sodium bicarbonate component of baros",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sodium bicarbonate component of colyte",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sodium bicarbonate component of golytely",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sodium bicarbonate component of halflytely",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sodium bicarbonate component of konvomep",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sodium bicarbonate component of navstel",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sodium bicarbonate component of normocarb",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sodium bicarbonate component of nulytely",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sodium bicarbonate component of suclear",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sodium bicarbonate component of zegerid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -208,6 +784,19 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Thamicarb",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -260,6 +849,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "sodium bicarbonate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

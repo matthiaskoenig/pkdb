@@ -5,12 +5,35 @@
     "A member of the class of  acetamides that is acetamide in which one of the hydrogens attached to the nitrogen atom is replaced by a 2-(5-methoxy-1<em>H</em>-indol-3-yl)ethyl group. It is a hormone secreted by the pineal gland in humans."
   ],
   "synonyms": [
+    "5-methoxy n-acetyl-tryptamine",
     "5-methoxy-N-acetyltryptamine",
+    "BCI-049",
+    "General nutrit",
+    "Health aid",
+    "Heidadouppi",
+    "Icenia",
+    "J5.258B",
+    "Life ext",
+    "Melapure",
+    "Melatonin neurim",
     "Melatonin",
     "N-Acetyl-5-methoxytryptamine",
     "N-[2-(5-methoxy-1H-indol-3-yl)ethyl]acetamide",
     "N-[2-(5-methoxy-1H-indol-3-yl)ethyl]acetamide",
     "N-[2-(5-methoxyindol-3-yl)ethyl]acetamide",
+    "NSC-113928",
+    "NSC-302012",
+    "NSC-56423",
+    "Natrol",
+    "Nature's blend",
+    "Natures bounty",
+    "Quality health",
+    "S.gard",
+    "Slenyto",
+    "Tartrol",
+    "Travelag",
+    "Vespro",
+    "Vytalonin",
     "melatonin",
     "melatonine"
   ],
@@ -28,10 +51,60 @@
       "lincs.smallmolecule:LSM-4779",
       "metacyc.compound:N-ACETYL-5-METHOXY-TRYPTAMINE",
       "pdb-ccd:ML1",
+      "pubmed:10090792",
+      "pubmed:10224140",
+      "pubmed:10737738",
+      "pubmed:11063602",
+      "pubmed:11520198",
+      "pubmed:11960497",
+      "pubmed:12061881",
+      "pubmed:12213062",
+      "pubmed:12213063",
+      "pubmed:12358729",
+      "pubmed:12643943",
+      "pubmed:12646022",
+      "pubmed:12672242",
+      "pubmed:1315395",
+      "pubmed:14643330",
+      "pubmed:14980664",
+      "pubmed:15013015",
+      "pubmed:15203165",
+      "pubmed:15293992",
+      "pubmed:15380218",
+      "pubmed:15566297",
+      "pubmed:15646539",
+      "pubmed:15713384",
+      "pubmed:15943478",
+      "pubmed:16420031",
       "pubmed:16678784",
+      "pubmed:16759094",
+      "pubmed:17149869",
+      "pubmed:17284452",
+      "pubmed:17346859",
+      "pubmed:17459711",
+      "pubmed:17481904",
+      "pubmed:17988084",
+      "pubmed:18052314",
       "pubmed:18212404",
       "pubmed:18485664",
+      "pubmed:423184",
+      "pubmed:7707316",
+      "pubmed:7783136",
+      "pubmed:7932550",
+      "pubmed:8258829",
       "pubmed:8290600",
+      "pubmed:8411005",
+      "pubmed:8627603",
+      "pubmed:8759629",
+      "pubmed:9057860",
+      "pubmed:9207940",
+      "pubmed:9207941",
+      "pubmed:9435890",
+      "pubmed:9484496",
+      "pubmed:9733487",
+      "pubmed:9748358",
+      "pubmed:9804685",
+      "pubmed:9873728",
       "reaxys:205542",
       "wikipedia.en:Melatonin"
     ],
@@ -137,9 +210,207 @@
     },
     {
       "database": "pubmed",
+      "id": "10090792",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10090792/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10224140",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10224140/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10737738",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10737738/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11063602",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11063602/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11520198",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11520198/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11960497",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11960497/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12061881",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12061881/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12213062",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12213062/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12213063",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12213063/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12358729",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12358729/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12643943",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12643943/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12646022",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12646022/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12672242",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12672242/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1315395",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1315395/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14643330",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14643330/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14980664",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14980664/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15013015",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15013015/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15203165",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15203165/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15293992",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15293992/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15380218",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15380218/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15566297",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15566297/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15713384",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15713384/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15943478",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15943478/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16420031",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16420031/"
+    },
+    {
+      "database": "pubmed",
       "id": "16678784",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16678784/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16759094",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16759094/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17149869",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17149869/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17284452",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17284452/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17346859",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17346859/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17459711",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17459711/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17481904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17481904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17988084",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17988084/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18052314",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18052314/"
     },
     {
       "database": "pubmed",
@@ -155,9 +426,111 @@
     },
     {
       "database": "pubmed",
+      "id": "423184",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/423184/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7707316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7707316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7783136",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7783136/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7932550",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7932550/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8258829",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8258829/"
+    },
+    {
+      "database": "pubmed",
       "id": "8290600",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/8290600/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8411005",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8411005/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8627603",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8627603/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8759629",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8759629/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9057860",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9057860/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9207940",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9207940/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9207941",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9207941/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9435890",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9435890/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9484496",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9484496/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9733487",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9733487/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9748358",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9748358/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9804685",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9804685/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873728",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873728/"
     },
     {
       "database": "reaxys",
@@ -187,6 +560,19 @@
       ]
     },
     {
+      "name": "5-methoxy n-acetyl-tryptamine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "5-methoxy-N-acetyltryptamine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -194,6 +580,123 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BCI-049",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "General nutrit",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Health aid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Heidadouppi",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Icenia",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "J5.258B",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Life ext",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Melapure",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Melatonin neurim",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -246,6 +749,175 @@
         {
           "database": null,
           "id": "nist",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-113928",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-302012",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-56423",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Natrol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nature's blend",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Natures bounty",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Quality health",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "S.gard",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Slenyto",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tartrol",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Travelag",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vespro",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vytalonin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

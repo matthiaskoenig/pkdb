@@ -16,6 +16,9 @@
     "(2R)-2-(3,4-dimethoxyphenyl)-5-{[2-(3,4-dimethoxyphenyl)ethyl](methyl)amino}-2-(propan-2-yl)pentanenitrile",
     "(R)-(+)-verapamil",
     "(R)-verapamil",
+    "D-verapamil",
+    "Verapamil (r)-form",
+    "Verapamil, (r)-",
     "dexverapamil",
     "dexverapamilo",
     "dexverapamilum"
@@ -26,6 +29,14 @@
     ],
     "database_cross_reference": [
       "cas:38321-02-7",
+      "pubmed:12477351",
+      "pubmed:12569305",
+      "pubmed:16248836",
+      "pubmed:17646169",
+      "pubmed:18052129",
+      "pubmed:20373811",
+      "pubmed:21135265",
+      "pubmed:32435393",
       "pubmed:7636539",
       "pubmed:8698736",
       "pubmed:8698738",
@@ -80,6 +91,54 @@
       "id": "38321-02-7",
       "description": "cas",
       "url": "https://commonchemistry.cas.org/detail?cas_rn=38321-02-7"
+    },
+    {
+      "database": "pubmed",
+      "id": "12477351",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12477351/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12569305",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12569305/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16248836",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16248836/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17646169",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17646169/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18052129",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18052129/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20373811",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20373811/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21135265",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21135265/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32435393",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32435393/"
     },
     {
       "database": "pubmed",
@@ -263,6 +322,45 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "D-verapamil",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Verapamil (r)-form",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Verapamil, (r)-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

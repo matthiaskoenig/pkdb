@@ -25,7 +25,7 @@
   "ontology_iri": "http://purl.obolibrary.org/obo/pr.owl",
   "is_obsolete": false,
   "term_replaced_by": null,
-  "is_defining_ontology": true,
+  "is_defining_ontology": false,
   "has_children": true,
   "is_root": false,
   "short_form": "PR_000003809",

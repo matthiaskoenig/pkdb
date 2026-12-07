@@ -7,11 +7,37 @@
   "synonyms": [
     "2-(Diethylamino)-2',6'-acetoxylidide",
     "2-(Diethylamino)-N-(2,6-dimethylphenyl)acetamide",
+    "ALGRX 3268",
+    "ALGRX-3268",
+    "Alphacaine",
+    "Dentipatch",
+    "Embolex",
+    "Iontocaine",
+    "Lidocaine component of emla",
+    "Lidocaine component of fortacin",
+    "Lidocaine component of lanabiotic",
+    "Lidocaine component of oraqix",
+    "Lidocaine component of pliaglis",
+    "Lidocaine component of rocephin kit",
+    "Lidocaine component of synera",
     "Lidocaine",
+    "Lidocainum",
     "Lidoderm",
+    "Lignocaine hcl",
+    "Lmx 4",
     "N-(2,6-dimethylphenyl)-N(2),N(2)-diethylglycinamide",
     "N-(2,6-dimethylphenyl)-N(2),N(2)-diethylglycinamide",
-    "alpha-diethylamino-2,6-dimethylacetanilide"
+    "NSC-40030",
+    "Octocaine",
+    "Oraqix",
+    "Vagisil",
+    "Xylestesin",
+    "Xylocaine",
+    "Xylodase",
+    "Xylotox",
+    "Ztlido",
+    "alpha-diethylamino-2,6-dimethylacetanilide",
+    "lidocaina"
   ],
   "annotation": {
     "charge": [
@@ -28,14 +54,64 @@
       "patent:GB706409",
       "patent:GB758224",
       "patent:US2441498",
+      "pubmed:10866370",
+      "pubmed:10891117",
       "pubmed:11106996",
       "pubmed:11120381",
+      "pubmed:11160873",
+      "pubmed:11170622",
       "pubmed:11431418",
+      "pubmed:11448232",
+      "pubmed:11602674",
       "pubmed:11692349",
+      "pubmed:11728183",
+      "pubmed:11743742",
+      "pubmed:12061889",
+      "pubmed:1263207",
+      "pubmed:14521410",
+      "pubmed:14971904",
+      "pubmed:14985103",
+      "pubmed:15027870",
       "pubmed:15056998",
+      "pubmed:15177465",
+      "pubmed:15857133",
+      "pubmed:15920768",
+      "pubmed:16019946",
       "pubmed:16668583",
+      "pubmed:16789751",
       "pubmed:17214917",
+      "pubmed:17228875",
+      "pubmed:17300161",
+      "pubmed:17506538",
+      "pubmed:17827020",
       "pubmed:18940244",
+      "pubmed:2299628",
+      "pubmed:2362268",
+      "pubmed:2579237",
+      "pubmed:2579238",
+      "pubmed:2754714",
+      "pubmed:3184128",
+      "pubmed:3572967",
+      "pubmed:3681896",
+      "pubmed:3806567",
+      "pubmed:4009592",
+      "pubmed:513065",
+      "pubmed:513066",
+      "pubmed:6167716",
+      "pubmed:6737418",
+      "pubmed:690997",
+      "pubmed:7205874",
+      "pubmed:7205876",
+      "pubmed:7277383",
+      "pubmed:7288820",
+      "pubmed:7359531",
+      "pubmed:8230126",
+      "pubmed:8355250",
+      "pubmed:845875",
+      "pubmed:8691454",
+      "pubmed:874956",
+      "pubmed:874964",
+      "pubmed:940109",
       "reaxys:2215784",
       "vsdb:1903",
       "wikipedia.en:Lidocaine"
@@ -143,6 +219,18 @@
     },
     {
       "database": "pubmed",
+      "id": "10866370",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10866370/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
       "id": "11106996",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11106996/"
@@ -155,9 +243,33 @@
     },
     {
       "database": "pubmed",
+      "id": "11160873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11160873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11170622",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11170622/"
+    },
+    {
+      "database": "pubmed",
       "id": "11431418",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11431418/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11448232",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11448232/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11602674",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11602674/"
     },
     {
       "database": "pubmed",
@@ -167,9 +279,81 @@
     },
     {
       "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11743742",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11743742/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12061889",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12061889/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1263207",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1263207/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14521410",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14521410/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14985103",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14985103/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15027870",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15027870/"
+    },
+    {
+      "database": "pubmed",
       "id": "15056998",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15056998/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15177465",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15177465/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15857133",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15857133/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15920768",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15920768/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16019946",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16019946/"
     },
     {
       "database": "pubmed",
@@ -179,15 +363,207 @@
     },
     {
       "database": "pubmed",
+      "id": "16789751",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16789751/"
+    },
+    {
+      "database": "pubmed",
       "id": "17214917",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17214917/"
     },
     {
       "database": "pubmed",
+      "id": "17228875",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17228875/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17300161",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17300161/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17506538",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17506538/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17827020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17827020/"
+    },
+    {
+      "database": "pubmed",
       "id": "18940244",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18940244/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2299628",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2299628/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2362268",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2362268/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2579237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2579237/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2579238",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2579238/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2754714",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2754714/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3184128",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3184128/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3572967",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3572967/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3681896",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3681896/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3806567",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3806567/"
+    },
+    {
+      "database": "pubmed",
+      "id": "4009592",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4009592/"
+    },
+    {
+      "database": "pubmed",
+      "id": "513065",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/513065/"
+    },
+    {
+      "database": "pubmed",
+      "id": "513066",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/513066/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6167716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6167716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6737418",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6737418/"
+    },
+    {
+      "database": "pubmed",
+      "id": "690997",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/690997/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7205874",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7205874/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7205876",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7205876/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7277383",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7277383/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7288820",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7288820/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7359531",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7359531/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8230126",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8230126/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8355250",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8355250/"
+    },
+    {
+      "database": "pubmed",
+      "id": "845875",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/845875/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8691454",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8691454/"
+    },
+    {
+      "database": "pubmed",
+      "id": "874956",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/874956/"
+    },
+    {
+      "database": "pubmed",
+      "id": "874964",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/874964/"
+    },
+    {
+      "database": "pubmed",
+      "id": "940109",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/940109/"
     },
     {
       "database": "reaxys",
@@ -249,6 +625,175 @@
       ]
     },
     {
+      "name": "ALGRX 3268",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ALGRX-3268",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Alphacaine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dentipatch",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Embolex",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Iontocaine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lidocaine component of emla",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lidocaine component of fortacin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lidocaine component of lanabiotic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lidocaine component of oraqix",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lidocaine component of pliaglis",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lidocaine component of rocephin kit",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lidocaine component of synera",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Lidocaine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -256,6 +801,19 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lidocainum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -275,6 +833,32 @@
       ]
     },
     {
+      "name": "Lignocaine hcl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lmx 4",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "N-(2,6-dimethylphenyl)-N(2),N(2)-diethylglycinamide",
       "scope": "hasRelatedSynonym",
       "type": "IUPAC NAME",
@@ -288,6 +872,123 @@
       ]
     },
     {
+      "name": "NSC-40030",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Octocaine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Oraqix",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vagisil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Xylestesin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Xylocaine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Xylodase",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Xylotox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ztlido",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "alpha-diethylamino-2,6-dimethylacetanilide",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -295,6 +996,19 @@
         {
           "database": null,
           "id": "nist",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "lidocaina",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

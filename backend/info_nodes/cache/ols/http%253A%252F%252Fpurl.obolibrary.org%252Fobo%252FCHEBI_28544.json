@@ -2,7 +2,7 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_28544",
   "lang": "en",
   "description": [
-    "A cardenolide glycoside in which the 3β-hydroxy group of digitoxigenin carries a 2,6-dideoxy-β-<small>D</small>-<i>ribo</i>-hexopyranosyl-(1→4)-2,6-dideoxy-β-<small>D</small>-<i>ribo</i>-hexopyranosyl-(1→4)-2,6-dideoxy-β-<small>D</small>-<i>ribo</i>-hexopyranosyl trisaccharide chain."
+    "A cardenolide glycoside in which the 3\u03b2-hydroxy group of digitoxigenin carries a 2,6-dideoxy-\u03b2-<small>D</small>-<i>ribo</i>-hexopyranosyl-(1\u21924)-2,6-dideoxy-\u03b2-<small>D</small>-<i>ribo</i>-hexopyranosyl-(1\u21924)-2,6-dideoxy-\u03b2-<small>D</small>-<i>ribo</i>-hexopyranosyl trisaccharide chain."
   ],
   "synonyms": [
     "3beta-[2,6-dideoxy-beta-D-ribo-hexopyranosyl-(1->4)-2,6-dideoxy-beta-D-ribo-hexopyranosyl-(1->4)-2,6-dideoxy-beta-D-ribo-hexopyranosyloxy]-14-hydroxy-5beta-card-20(22)-enolide",

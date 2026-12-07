@@ -4,14 +4,76 @@
   "description": [],
   "synonyms": [
     "4-(2'-Nitrophenyl)-2,6-dimethyl-1,4-dihydropyridin-3,5-dicarbonsaeuredimethylester",
+    "Adalat a.r.",
+    "Adalat cc",
+    "Adalat ic",
+    "Adalat la 20",
+    "Adalat la 30",
+    "Adalat la 60",
+    "Adalat ret",
     "Adalat",
+    "Adalate lp",
+    "Adanif xl",
     "Adapine",
+    "Adipine mr 10",
+    "Adipine mr 20",
+    "Adipine xl",
+    "Afeditab cr",
+    "Angiopine 10",
+    "Angiopine 40 la",
+    "Angiopine 5",
+    "Angiopine mr 10",
+    "Angiopine mr 20",
+    "BAY A 1040",
+    "BAY-A-1040",
+    "Calanif",
+    "Calchan mr 10",
+    "Calchan mr 20",
+    "Calcilat",
+    "Cardilate mr",
+    "Coracten sr",
+    "Coracten xl",
     "Coracten",
+    "Coroday mr",
+    "Fortipine la40",
+    "Genalat 10 ret",
+    "Genalat 20 ret",
+    "Hypolar ret 10",
+    "Hypolar ret 20",
+    "Hypolar xl 30",
+    "Kentipine mr 10",
+    "Kentipine mr 20",
+    "Kentipine",
+    "NSC-757242",
+    "Neozipine xl",
+    "Nife-wolff",
     "Nifecard",
     "Nifecor",
+    "Nifedipine hydrochloride",
+    "Nifedipine slow release",
     "Nifedipine",
     "Nifedipres",
+    "Nifedipress mr 10",
+    "Nifedipress mr 20",
+    "Nifedotard 20 mr",
+    "Nifelease",
+    "Nifensar xl",
+    "Nifopress mr",
+    "Nifopress ret",
+    "Nimodrel mr 10",
+    "Nimodrel mr 20",
+    "Nimodrel xl",
+    "Nivaten ret",
+    "Procardia xl",
     "Procardia",
+    "Slofedipine xl 30",
+    "Slofedipine xl 60",
+    "Tensipine mr 10",
+    "Tensipine mr 20",
+    "Unipine xl",
+    "Valni 20 ret",
+    "Valni xl",
+    "Vasad",
     "dimethyl 2,6-dimethyl-4-(2-nitrophenyl)-1,4-dihydropyridine-3,5-dicarboxylate",
     "dimethyl 2,6-dimethyl-4-(2-nitrophenyl)-1,4-dihydropyridine-3,5-dicarboxylate",
     "nifedipine",
@@ -30,6 +92,56 @@
       "kegg.compound:C07266",
       "kegg.drug:D00437",
       "lincs.smallmolecule:LSM-4176",
+      "pubmed:1319494",
+      "pubmed:1377748",
+      "pubmed:1387168",
+      "pubmed:1552511",
+      "pubmed:1920352",
+      "pubmed:1992115",
+      "pubmed:1995904",
+      "pubmed:2002467",
+      "pubmed:2002473",
+      "pubmed:2066997",
+      "pubmed:2153819",
+      "pubmed:2231602",
+      "pubmed:2261014",
+      "pubmed:2296021",
+      "pubmed:2342074",
+      "pubmed:2435903",
+      "pubmed:2435904",
+      "pubmed:2552119",
+      "pubmed:2579237",
+      "pubmed:2795609",
+      "pubmed:2834556",
+      "pubmed:2840504",
+      "pubmed:2846838",
+      "pubmed:2918502",
+      "pubmed:2943898",
+      "pubmed:3023614",
+      "pubmed:3172124",
+      "pubmed:3184128",
+      "pubmed:3346879",
+      "pubmed:3361580",
+      "pubmed:3560157",
+      "pubmed:3746811",
+      "pubmed:3783581",
+      "pubmed:3783612",
+      "pubmed:3981541",
+      "pubmed:6256552",
+      "pubmed:6304312",
+      "pubmed:6471067",
+      "pubmed:6502606",
+      "pubmed:6631915",
+      "pubmed:7057416",
+      "pubmed:7513748",
+      "pubmed:7837222",
+      "pubmed:8246246",
+      "pubmed:8377012",
+      "pubmed:8411014",
+      "pubmed:8496700",
+      "pubmed:8496910",
+      "pubmed:8709132",
+      "pubmed:8809167",
       "wikipedia.en:Nifedipine"
     ],
     "generalized_empirical_formula": [
@@ -116,6 +228,306 @@
       "url": null
     },
     {
+      "database": "pubmed",
+      "id": "1319494",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1319494/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1377748",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1377748/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1387168",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1387168/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1552511",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1552511/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1920352",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1920352/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1992115",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1992115/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1995904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1995904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2002467",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2002467/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2002473",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2002473/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2066997",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2066997/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2153819",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2153819/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2231602",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2231602/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2261014",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2261014/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2296021",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2296021/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2342074",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2342074/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2435903",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2435903/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2435904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2435904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2552119",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2552119/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2579237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2579237/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2795609",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2795609/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2834556",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2834556/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2840504",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2840504/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2846838",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2846838/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2918502",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2918502/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2943898",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2943898/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3023614",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3023614/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3172124",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3172124/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3184128",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3184128/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3346879",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3346879/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3361580",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3361580/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3560157",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3560157/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3746811",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3746811/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3783581",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3783581/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3783612",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3783612/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3981541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3981541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6256552",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6256552/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6304312",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6304312/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6471067",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6471067/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6502606",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6502606/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6631915",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6631915/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7057416",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7057416/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7513748",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7513748/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7837222",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7837222/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8246246",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8246246/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8377012",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8377012/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8411014",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8411014/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8496700",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8496700/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8496910",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8496910/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8709132",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8709132/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8809167",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8809167/"
+    },
+    {
       "database": "wikipedia.en",
       "id": "Nifedipine",
       "description": "wikipedia.en",
@@ -150,6 +562,97 @@
       ]
     },
     {
+      "name": "Adalat a.r.",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Adalat cc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Adalat ic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Adalat la 20",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Adalat la 30",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Adalat la 60",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Adalat ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Adalat",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -157,6 +660,32 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Adalate lp",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Adanif xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -176,6 +705,240 @@
       ]
     },
     {
+      "name": "Adipine mr 10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Adipine mr 20",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Adipine xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Afeditab cr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Angiopine 10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Angiopine 40 la",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Angiopine 5",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Angiopine mr 10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Angiopine mr 20",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BAY A 1040",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BAY-A-1040",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Calanif",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Calchan mr 10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Calchan mr 20",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Calcilat",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cardilate mr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Coracten sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Coracten xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Coracten",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -183,6 +946,175 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Coroday mr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fortipine la40",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Genalat 10 ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Genalat 20 ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hypolar ret 10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hypolar ret 20",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hypolar xl 30",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kentipine mr 10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kentipine mr 20",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kentipine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-757242",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Neozipine xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nife-wolff",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -215,6 +1147,32 @@
       ]
     },
     {
+      "name": "Nifedipine hydrochloride",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nifedipine slow release",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Nifedipine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -241,6 +1199,162 @@
       ]
     },
     {
+      "name": "Nifedipress mr 10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nifedipress mr 20",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nifedotard 20 mr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nifelease",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nifensar xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nifopress mr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nifopress ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nimodrel mr 10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nimodrel mr 20",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nimodrel xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nivaten ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Procardia xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Procardia",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -248,6 +1362,110 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Slofedipine xl 30",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Slofedipine xl 60",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tensipine mr 10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tensipine mr 20",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Unipine xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Valni 20 ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Valni xl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vasad",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

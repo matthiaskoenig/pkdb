@@ -7,7 +7,76 @@
   "synonyms": [
     "6-chloro-3,4-dihydro-2H-1,2,4-benzothiadiazine-7-sulfonamide 1,1-dioxide",
     "6-chloro-3,4-dihydro-2H-1,2,4-benzothiadiazine-7-sulfonamide 1,1-dioxide",
+    "Apo-hydro",
+    "Carozide",
+    "Copalia-hct",
+    "Dafiro-hct",
     "Esidrix (TN)",
+    "Exforge-hct",
+    "Hydrochlorothiaizide",
+    "Hydrochlorothiazide component of accuretic",
+    "Hydrochlorothiazide component of aldactazide",
+    "Hydrochlorothiazide component of aldoril",
+    "Hydrochlorothiazide component of amturnide",
+    "Hydrochlorothiazide component of apresazide",
+    "Hydrochlorothiazide component of apresoline-esidrix",
+    "Hydrochlorothiazide component of avalide",
+    "Hydrochlorothiazide component of benicar hct",
+    "Hydrochlorothiazide component of cam-ap-es",
+    "Hydrochlorothiazide component of diovan hct",
+    "Hydrochlorothiazide component of dutoprol",
+    "Hydrochlorothiazide component of dyazide",
+    "Hydrochlorothiazide component of esimil",
+    "Hydrochlorothiazide component of exforge hct",
+    "Hydrochlorothiazide component of h.r.-50",
+    "Hydrochlorothiazide component of hydra-zide",
+    "Hydrochlorothiazide component of hydralazine hydrochloride--reserpine",
+    "Hydrochlorothiazide component of hydrap-es",
+    "Hydrochlorothiazide component of hydro-reserp",
+    "Hydrochlorothiazide component of hydro-ride",
+    "Hydrochlorothiazide component of hydropres",
+    "Hydrochlorothiazide component of hydroserpine plus (r-h-h)",
+    "Hydrochlorothiazide component of hyzaar",
+    "Hydrochlorothiazide component of ibersartan/ zentiva",
+    "Hydrochlorothiazide component of ifirmacombi",
+    "Hydrochlorothiazide component of irbesartan/ teva",
+    "Hydrochlorothiazide component of irbesartan/-bms",
+    "Hydrochlorothiazide component of kervezide",
+    "Hydrochlorothiazide component of kinzalkomb",
+    "Hydrochlorothiazide component of lopressor hct",
+    "Hydrochlorothiazide component of lotensin hct",
+    "Hydrochlorothiazide component of maxzide",
+    "Hydrochlorothiazide component of micardis hct",
+    "Hydrochlorothiazide component of micardisplus",
+    "Hydrochlorothiazide component of moduretic",
+    "Hydrochlorothiazide component of monopril hct",
+    "Hydrochlorothiazide component of normozide",
+    "Hydrochlorothiazide component of oreticyl forte",
+    "Hydrochlorothiazide component of polycap",
+    "Hydrochlorothiazide component of prinzide",
+    "Hydrochlorothiazide component of pritorplus",
+    "Hydrochlorothiazide component of quinaretic",
+    "Hydrochlorothiazide component of rasitrio",
+    "Hydrochlorothiazide component of riprazo",
+    "Hydrochlorothiazide component of ser-a-gen",
+    "Hydrochlorothiazide component of ser-ap-es",
+    "Hydrochlorothiazide component of serpasil-esidrix",
+    "Hydrochlorothiazide component of sprimeo-hct",
+    "Hydrochlorothiazide component of tekturna hct",
+    "Hydrochlorothiazide component of teveten hct",
+    "Hydrochlorothiazide component of tolucombi",
+    "Hydrochlorothiazide component of tribenzor",
+    "Hydrochlorothiazide component of unipres",
+    "Hydrochlorothiazide component of uniretic",
+    "Hydrochlorothiazide component of vaseretic",
+    "Hydrochlorothiazide component of viskazide",
+    "Hydrochlorothiazide component of zestoretic",
+    "Hydrochlorothiazide component of ziac",
+    "Imprida-hct",
+    "NSC-53477",
+    "Pantemon",
+    "Rasilez-hct",
+    "SU-5879",
     "hidroclorotiazida",
     "hydrochlorothiazide",
     "hydrochlorothiazidum"
@@ -25,9 +94,59 @@
       "kegg.drug:D00340",
       "lincs.smallmolecule:LSM-5308",
       "pdb-ccd:HCZ",
+      "pubmed:10049739",
+      "pubmed:10841786",
+      "pubmed:10891117",
+      "pubmed:10991988",
+      "pubmed:11300874",
+      "pubmed:11728183",
+      "pubmed:12166932",
+      "pubmed:1433206",
+      "pubmed:15267234",
+      "pubmed:15646539",
+      "pubmed:15801837",
+      "pubmed:16472241",
+      "pubmed:17417631",
+      "pubmed:17418579",
+      "pubmed:17870541",
+      "pubmed:18457386",
+      "pubmed:18788725",
+      "pubmed:18834112",
+      "pubmed:19056282",
+      "pubmed:19586686",
+      "pubmed:19734051",
+      "pubmed:19963379",
+      "pubmed:20014752",
+      "pubmed:20022146",
+      "pubmed:20163115",
+      "pubmed:20185316",
+      "pubmed:20373811",
+      "pubmed:20553011",
+      "pubmed:20843939",
+      "pubmed:2342054",
       "pubmed:24055851",
       "pubmed:24657333",
       "pubmed:24849193",
+      "pubmed:2724291",
+      "pubmed:3001305",
+      "pubmed:3681899",
+      "pubmed:3712385",
+      "pubmed:3735318",
+      "pubmed:6431103",
+      "pubmed:6502601",
+      "pubmed:660587",
+      "pubmed:6737427",
+      "pubmed:6834392",
+      "pubmed:7086830",
+      "pubmed:7205867",
+      "pubmed:7277395",
+      "pubmed:7277396",
+      "pubmed:7288821",
+      "pubmed:7452697",
+      "pubmed:7966129",
+      "pubmed:8093626",
+      "pubmed:915900",
+      "pubmed:9836611",
       "reaxys:625101",
       "wikipedia.en:Hydrochlorothiazide"
     ],
@@ -122,6 +241,186 @@
     },
     {
       "database": "pubmed",
+      "id": "10049739",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10049739/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10991988",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10991988/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11300874",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11300874/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12166932",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12166932/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1433206",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1433206/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15267234",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15267234/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15801837",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15801837/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17417631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17417631/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17418579",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17418579/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18457386",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18457386/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18788725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18788725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19056282",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19056282/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19586686",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19586686/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19734051",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19734051/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19963379",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19963379/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20022146",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20022146/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20163115",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20163115/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20373811",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20373811/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2342054",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2342054/"
+    },
+    {
+      "database": "pubmed",
       "id": "24055851",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24055851/"
@@ -137,6 +436,126 @@
       "id": "24849193",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24849193/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2724291",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2724291/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3001305",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3001305/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3681899",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3681899/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3712385",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3712385/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3735318",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3735318/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6431103",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6431103/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6502601",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6502601/"
+    },
+    {
+      "database": "pubmed",
+      "id": "660587",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/660587/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6737427",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6737427/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6834392",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6834392/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7086830",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7086830/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7205867",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7205867/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7277395",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7277395/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7277396",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7277396/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7288821",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7288821/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7452697",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7452697/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7966129",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7966129/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8093626",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8093626/"
+    },
+    {
+      "database": "pubmed",
+      "id": "915900",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/915900/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9836611",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9836611/"
     },
     {
       "database": "reaxys",
@@ -179,6 +598,58 @@
       ]
     },
     {
+      "name": "Apo-hydro",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Carozide",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Copalia-hct",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dafiro-hct",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Esidrix (TN)",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -186,6 +657,851 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Exforge-hct",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiaizide",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of accuretic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of aldactazide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of aldoril",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of amturnide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of apresazide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of apresoline-esidrix",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of avalide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of benicar hct",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of cam-ap-es",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of diovan hct",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of dutoprol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of dyazide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of esimil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of exforge hct",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of h.r.-50",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of hydra-zide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of hydralazine hydrochloride--reserpine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of hydrap-es",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of hydro-reserp",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of hydro-ride",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of hydropres",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of hydroserpine plus (r-h-h)",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of hyzaar",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of ibersartan/ zentiva",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of ifirmacombi",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of irbesartan/ teva",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of irbesartan/-bms",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of kervezide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of kinzalkomb",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of lopressor hct",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of lotensin hct",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of maxzide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of micardis hct",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of micardisplus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of moduretic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of monopril hct",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of normozide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of oreticyl forte",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of polycap",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of prinzide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of pritorplus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of quinaretic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of rasitrio",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of riprazo",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of ser-a-gen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of ser-ap-es",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of serpasil-esidrix",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of sprimeo-hct",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of tekturna hct",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of teveten hct",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of tolucombi",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of tribenzor",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of unipres",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of uniretic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of vaseretic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of viskazide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of zestoretic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrochlorothiazide component of ziac",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Imprida-hct",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-53477",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pantemon",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rasilez-hct",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SU-5879",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

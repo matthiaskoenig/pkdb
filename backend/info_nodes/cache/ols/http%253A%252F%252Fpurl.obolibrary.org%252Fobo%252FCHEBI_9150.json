@@ -8,11 +8,23 @@
     "(1S,3R,7S,8S,8aR)-8-{2-[(2R,4R)-4-hydroxy-6-oxotetrahydro-2H-pyran-2-yl]ethyl}-3,7-dimethyl-1,2,3,7,8,8a-hexahydronaphthalen-1-yl 2,2-dimethylbutanoate",
     "(1S,3R,7S,8S,8aR)-8-{2-[(2R,4R)-4-hydroxy-6-oxotetrahydro-2H-pyran-2-yl]ethyl}-3,7-dimethyl-1,2,3,7,8,8a-hexahydronaphthalen-1-yl 2,2-dimethylbutanoate",
     "2,2-dimethylbutyric acid, 8-ester with (4R,6R)-6-(2-((1S,2S,6R,8S,8aR)-1,2,6,7,8,8a-hexahydro-8-hydroxy-2,6-dimethyl-1-naphthyl)ethyl)tetrahydro-4-hydroxy-2H-pyran-2-one",
+    "C10AA01",
+    "Flolipid",
+    "Lacersa",
+    "MK-0733",
     "MK-733",
+    "NSC-758706",
+    "Ranzolont",
+    "Simvador",
+    "Simvastatin component of juvisync",
+    "Simvastatin component of polycap",
+    "Simvastatin component of simcor",
+    "Simvastatin component of vytorin",
     "Simvastatin",
     "Simvastatina",
     "Simvastatine",
     "Simvastatinum",
+    "Zocor heart-pro",
     "Zocor",
     "simvastatin"
   ],
@@ -30,17 +42,67 @@
       "lincs.smallmolecule:LSM-2492",
       "patent:EP33538",
       "patent:US4444784",
+      "pubmed:10397612",
+      "pubmed:10601278",
+      "pubmed:10891117",
+      "pubmed:11150166",
       "pubmed:11336576",
+      "pubmed:11474784",
+      "pubmed:11716514",
       "pubmed:12827636",
+      "pubmed:12852766",
       "pubmed:14561068",
       "pubmed:14691614",
+      "pubmed:14741258",
       "pubmed:14973129",
+      "pubmed:15206993",
+      "pubmed:15497697",
+      "pubmed:15616150",
+      "pubmed:15646539",
+      "pubmed:15686898",
+      "pubmed:15686906",
+      "pubmed:15970799",
+      "pubmed:15990295",
+      "pubmed:16107159",
       "pubmed:16144183",
+      "pubmed:16384704",
+      "pubmed:16472241",
+      "pubmed:16680159",
+      "pubmed:17502414",
+      "pubmed:17560788",
+      "pubmed:17574411",
+      "pubmed:17574412",
       "pubmed:17640385",
+      "pubmed:17870541",
+      "pubmed:17889533",
+      "pubmed:18155906",
       "pubmed:18199328",
+      "pubmed:18268089",
+      "pubmed:18412317",
+      "pubmed:18457386",
       "pubmed:18688862",
+      "pubmed:18779350",
+      "pubmed:18788725",
       "pubmed:18936176",
+      "pubmed:19062296",
+      "pubmed:19530681",
+      "pubmed:19586686",
+      "pubmed:20014752",
+      "pubmed:20576575",
+      "pubmed:20829430",
+      "pubmed:20843939",
+      "pubmed:21447733",
+      "pubmed:21624500",
+      "pubmed:21702499",
+      "pubmed:21802946",
+      "pubmed:22194678",
+      "pubmed:22328583",
+      "pubmed:22541068",
+      "pubmed:22587986",
       "pubmed:22737247",
+      "pubmed:22931300",
+      "pubmed:22961681",
+      "pubmed:23570542",
       "wikipedia.en:Simvastatin"
     ],
     "generalized_empirical_formula": [
@@ -143,15 +205,57 @@
     },
     {
       "database": "pubmed",
+      "id": "10397612",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10397612/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10601278",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10601278/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11150166",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11150166/"
+    },
+    {
+      "database": "pubmed",
       "id": "11336576",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11336576/"
     },
     {
       "database": "pubmed",
+      "id": "11474784",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11474784/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11716514",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11716514/"
+    },
+    {
+      "database": "pubmed",
       "id": "12827636",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12827636/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12852766",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12852766/"
     },
     {
       "database": "pubmed",
@@ -167,9 +271,69 @@
     },
     {
       "database": "pubmed",
+      "id": "14741258",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14741258/"
+    },
+    {
+      "database": "pubmed",
       "id": "14973129",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14973129/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15206993",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15206993/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15497697",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15497697/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15616150",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15616150/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15686898",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15686898/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15686906",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15686906/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15970799",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15970799/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15990295",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15990295/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16107159",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16107159/"
     },
     {
       "database": "pubmed",
@@ -179,9 +343,69 @@
     },
     {
       "database": "pubmed",
+      "id": "16384704",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16384704/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16680159",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16680159/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17502414",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17502414/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17560788",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17560788/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17574411",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17574411/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17574412",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17574412/"
+    },
+    {
+      "database": "pubmed",
       "id": "17640385",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17640385/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17889533",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17889533/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18155906",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18155906/"
     },
     {
       "database": "pubmed",
@@ -191,9 +415,39 @@
     },
     {
       "database": "pubmed",
+      "id": "18268089",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18268089/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18412317",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18412317/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18457386",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18457386/"
+    },
+    {
+      "database": "pubmed",
       "id": "18688862",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18688862/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18779350",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18779350/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18788725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18788725/"
     },
     {
       "database": "pubmed",
@@ -203,9 +457,117 @@
     },
     {
       "database": "pubmed",
+      "id": "19062296",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19062296/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19530681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19530681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19586686",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19586686/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20576575",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20576575/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20829430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20829430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21447733",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21447733/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21624500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21624500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21702499",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21702499/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21802946",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21802946/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22328583",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22328583/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22541068",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22541068/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22587986",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22587986/"
+    },
+    {
+      "database": "pubmed",
       "id": "22737247",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22737247/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22931300",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22931300/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23570542",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23570542/"
     },
     {
       "database": "wikipedia.en",
@@ -255,6 +617,58 @@
       ]
     },
     {
+      "name": "C10AA01",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Flolipid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lacersa",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "MK-0733",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "MK-733",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -262,6 +676,97 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-758706",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ranzolont",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Simvador",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Simvastatin component of juvisync",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Simvastatin component of polycap",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Simvastatin component of simcor",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Simvastatin component of vytorin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -314,6 +819,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zocor heart-pro",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

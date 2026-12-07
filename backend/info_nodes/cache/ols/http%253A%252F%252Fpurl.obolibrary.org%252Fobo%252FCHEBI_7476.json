@@ -19,7 +19,34 @@
     "(S)-2-(6-Methoxy-2-naphthyl)propionic acid",
     "(S)-6-Methoxy-alpha-methyl-2-naphthaleneacetic acid",
     "(S)-Naproxen",
+    "Arthrosin 250 ec",
+    "Arthrosin 250",
+    "Arthrosin 500 ec",
+    "Arthrosin 500",
+    "Condrotec",
+    "Feminax ultra",
+    "Grenoxal",
+    "Kenosyn",
+    "Laraflex",
+    "NAPROXEN COMPONENT OF PN400",
+    "NSC-750183",
+    "NSC-757239",
+    "Napratec op",
+    "Naprosyn 375",
+    "Naprosyn ec",
+    "Naproxen component of vimovo",
     "Naproxen",
+    "Pranoxen continus",
+    "Prosaid",
+    "RS-3540",
+    "Rheuflex 250",
+    "Rheuflex 500",
+    "Rimoxyn",
+    "Stirlescent",
+    "Timpron 250 ec",
+    "Timpron 500 ec",
+    "Timpron",
+    "Valrox",
     "naproxen",
     "naproxene",
     "naproxeno",
@@ -39,9 +66,58 @@
       "lincs.smallmolecule:LSM-5689",
       "patent:US3904682",
       "patent:US4009197",
+      "pubmed:10075763",
+      "pubmed:10220563",
+      "pubmed:10579873",
+      "pubmed:10649977",
+      "pubmed:10821711",
+      "pubmed:10836148",
+      "pubmed:10841786",
+      "pubmed:10866370",
+      "pubmed:10891117",
+      "pubmed:10956225",
+      "pubmed:10991954",
+      "pubmed:11300874",
+      "pubmed:11728183",
+      "pubmed:11883641",
+      "pubmed:12540240",
+      "pubmed:140243",
+      "pubmed:15013005",
+      "pubmed:15267234",
+      "pubmed:15369391",
+      "pubmed:1560438",
+      "pubmed:15646539",
+      "pubmed:1635053",
       "pubmed:18044350",
+      "pubmed:1900533",
+      "pubmed:2113951",
       "pubmed:24478225",
+      "pubmed:2724294",
+      "pubmed:3086558",
+      "pubmed:309946",
+      "pubmed:3572970",
+      "pubmed:3820215",
+      "pubmed:6094812",
+      "pubmed:6218302",
+      "pubmed:660585",
+      "pubmed:6608000",
+      "pubmed:6972450",
+      "pubmed:722734",
+      "pubmed:7562922",
+      "pubmed:7739006",
+      "pubmed:7932530",
+      "pubmed:8831759",
+      "pubmed:9057869",
+      "pubmed:9135032",
+      "pubmed:9171873",
+      "pubmed:9461646",
+      "pubmed:950647",
+      "pubmed:9544211",
+      "pubmed:9544212",
+      "pubmed:9719605",
       "pubmed:9784154",
+      "pubmed:9836611",
+      "pubmed:9925732",
       "wikipedia.en:Naproxen"
     ],
     "generalized_empirical_formula": [
@@ -144,9 +220,153 @@
     },
     {
       "database": "pubmed",
+      "id": "10075763",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10075763/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10220563",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10220563/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10579873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10579873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10649977",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10649977/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10821711",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10821711/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10836148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836148/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10866370",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10866370/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10956225",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10956225/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10991954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10991954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11300874",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11300874/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11883641",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11883641/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12540240",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12540240/"
+    },
+    {
+      "database": "pubmed",
+      "id": "140243",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/140243/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15013005",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15013005/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15267234",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15267234/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15369391",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15369391/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1560438",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1560438/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1635053",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1635053/"
+    },
+    {
+      "database": "pubmed",
       "id": "18044350",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18044350/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1900533",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1900533/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2113951",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2113951/"
     },
     {
       "database": "pubmed",
@@ -156,9 +376,159 @@
     },
     {
       "database": "pubmed",
+      "id": "2724294",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2724294/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3086558",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3086558/"
+    },
+    {
+      "database": "pubmed",
+      "id": "309946",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/309946/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3572970",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3572970/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3820215",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3820215/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6218302",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6218302/"
+    },
+    {
+      "database": "pubmed",
+      "id": "660585",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/660585/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6608000",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6608000/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6972450",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6972450/"
+    },
+    {
+      "database": "pubmed",
+      "id": "722734",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/722734/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7562922",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7562922/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7739006",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7739006/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7932530",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7932530/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8831759",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8831759/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9057869",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9057869/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9135032",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9135032/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9171873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9171873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9461646",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9461646/"
+    },
+    {
+      "database": "pubmed",
+      "id": "950647",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/950647/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9544211",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9544211/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9544212",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9544212/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9719605",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9719605/"
+    },
+    {
+      "database": "pubmed",
       "id": "9784154",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/9784154/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9836611",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9836611/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9925732",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9925732/"
     },
     {
       "database": "wikipedia.en",
@@ -351,6 +721,214 @@
       ]
     },
     {
+      "name": "Arthrosin 250 ec",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Arthrosin 250",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Arthrosin 500 ec",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Arthrosin 500",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Condrotec",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Feminax ultra",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Grenoxal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kenosyn",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Laraflex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NAPROXEN COMPONENT OF PN400",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-750183",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-757239",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Napratec op",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Naprosyn 375",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Naprosyn ec",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Naproxen component of vimovo",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Naproxen",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -358,6 +936,149 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pranoxen continus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Prosaid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "RS-3540",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rheuflex 250",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rheuflex 500",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rimoxyn",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Stirlescent",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Timpron 250 ec",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Timpron 500 ec",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Timpron",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Valrox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

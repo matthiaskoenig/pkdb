@@ -11,9 +11,16 @@
     "3,7-dimethyl-3,7-dihydro-1H-purine-2,6-dione",
     "3,7-dimethylpurine-2,6-dione",
     "3,7-dimethylxanthine",
+    "FEMA NO. 3591",
+    "NSC-5039",
+    "SC-15090",
+    "Santheose",
     "THEOBROMINE",
     "Theobromin",
     "Theobromine",
+    "Theobromine(20%)",
+    "Theobrominum",
+    "Xantheose",
     "theobromine"
   ],
   "annotation": {
@@ -33,19 +40,32 @@
       "pdb-ccd:37T",
       "pubmed:10456233",
       "pubmed:11600064",
+      "pubmed:11741482",
       "pubmed:16979558",
+      "pubmed:17417631",
       "pubmed:18632476",
       "pubmed:18964243",
       "pubmed:19018565",
+      "pubmed:20004571",
+      "pubmed:20681583",
       "pubmed:21839757",
       "pubmed:21871761",
+      "pubmed:2213834",
       "pubmed:22751681",
       "pubmed:22770225",
       "pubmed:22824731",
       "pubmed:22866022",
+      "pubmed:23062825",
       "pubmed:23094271",
       "pubmed:23236361",
+      "pubmed:23571415",
       "pubmed:28166217",
+      "pubmed:34019396",
+      "pubmed:34391892",
+      "pubmed:37468498",
+      "pubmed:38318365",
+      "pubmed:3965711",
+      "pubmed:8230124",
       "pubmed:9468592",
       "reaxys:16464",
       "wikipedia.en:Theobromine"
@@ -170,9 +190,21 @@
     },
     {
       "database": "pubmed",
+      "id": "11741482",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11741482/"
+    },
+    {
+      "database": "pubmed",
       "id": "16979558",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16979558/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17417631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17417631/"
     },
     {
       "database": "pubmed",
@@ -194,6 +226,18 @@
     },
     {
       "database": "pubmed",
+      "id": "20004571",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20004571/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20681583",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20681583/"
+    },
+    {
+      "database": "pubmed",
       "id": "21839757",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21839757/"
@@ -203,6 +247,12 @@
       "id": "21871761",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21871761/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2213834",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2213834/"
     },
     {
       "database": "pubmed",
@@ -230,6 +280,12 @@
     },
     {
       "database": "pubmed",
+      "id": "23062825",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23062825/"
+    },
+    {
+      "database": "pubmed",
       "id": "23094271",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23094271/"
@@ -242,9 +298,51 @@
     },
     {
       "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
       "id": "28166217",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/28166217/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34019396",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34019396/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34391892",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34391892/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3965711",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3965711/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8230124",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8230124/"
     },
     {
       "database": "pubmed",
@@ -345,6 +443,58 @@
       ]
     },
     {
+      "name": "FEMA NO. 3591",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-5039",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SC-15090",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Santheose",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "THEOBROMINE",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -378,6 +528,45 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Theobromine(20%)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Theobrominum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Xantheose",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

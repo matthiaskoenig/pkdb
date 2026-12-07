@@ -7,6 +7,7 @@
   "synonyms": [
     "1-(4-methoxyphenyl)-7-oxo-6-[4-(2-oxopiperidin-1-yl)phenyl]-4,5,6,7-tetrahydro-1H-pyrazolo[3,4-c]pyridine-3-carboxamide",
     "1-(4-methoxyphenyl)-7-oxo-6-[4-(2-oxopiperidin-1-yl)phenyl]-4,5,6,7-tetrahydro-1H-pyrazolo[3,4-c]pyridine-3-carboxamide",
+    "Apixaban accord",
     "BMS 562247-01",
     "BMS-562247",
     "BMS-562247-01",
@@ -27,6 +28,13 @@
       "patent:WO2008031782",
       "patent:WO2010030983",
       "pdb-ccd:GG2",
+      "pubmed:17588746",
+      "pubmed:17914785",
+      "pubmed:18424044",
+      "pubmed:19046881",
+      "pubmed:19297154",
+      "pubmed:20100660",
+      "pubmed:20503967",
       "pubmed:21318583",
       "pubmed:21954450",
       "pubmed:21985171",
@@ -47,6 +55,19 @@
       "pubmed:23342716",
       "pubmed:23344716",
       "pubmed:23351997",
+      "pubmed:23382458",
+      "pubmed:23454828",
+      "pubmed:24951330",
+      "pubmed:25978966",
+      "pubmed:26318999",
+      "pubmed:27663548",
+      "pubmed:28389110",
+      "pubmed:34010555",
+      "pubmed:34902735",
+      "pubmed:36462436",
+      "pubmed:36634753",
+      "pubmed:37468498",
+      "pubmed:38889609",
       "reaxys:11244786",
       "wikipedia.en:Apixaban"
     ],
@@ -138,6 +159,48 @@
       "id": "GG2",
       "description": "pdb-ccd",
       "url": null
+    },
+    {
+      "database": "pubmed",
+      "id": "17588746",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17588746/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17914785",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17914785/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18424044",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18424044/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19046881",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19046881/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19297154",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19297154/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20100660",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20100660/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20503967",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20503967/"
     },
     {
       "database": "pubmed",
@@ -260,6 +323,84 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/23351997/"
     },
     {
+      "database": "pubmed",
+      "id": "23382458",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23382458/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23454828",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23454828/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24951330",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24951330/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25978966",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25978966/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26318999",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26318999/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27663548",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27663548/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28389110",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28389110/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34010555",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34010555/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34902735",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34902735/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36462436",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36462436/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36634753",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36634753/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38889609",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38889609/"
+    },
+    {
       "database": "reaxys",
       "id": "11244786",
       "description": "reaxys",
@@ -294,6 +435,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Apixaban accord",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

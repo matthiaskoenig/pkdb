@@ -12,6 +12,15 @@
     "5-(2-chlorophenyl)-7-nitro-1H-benzo[e][1,4]diazepin-2(3H)-one",
     "5-(o-chlorophenyl)-7-nitro-1,3-dihydro-2H-1,4-benzodiazepin-2-one",
     "CLONAZEPAM",
+    "Clonazepam civ",
+    "Klonopin rapidly disintegrating",
+    "NSC-179913",
+    "RO 5-4023",
+    "RO-5-4023",
+    "RO-54023",
+    "Ravotril",
+    "Rivatril",
+    "Rivotril",
     "clonazepam",
     "clonazepamum"
   ],
@@ -29,8 +38,46 @@
       "patent:US3121076",
       "patent:US3335181",
       "pubmed:10633040",
+      "pubmed:10891117",
+      "pubmed:11428922",
       "pubmed:12213069",
       "pubmed:12873507",
+      "pubmed:1495012",
+      "pubmed:15646539",
+      "pubmed:15828832",
+      "pubmed:15920768",
+      "pubmed:16019946",
+      "pubmed:17251020",
+      "pubmed:17335185",
+      "pubmed:17571865",
+      "pubmed:17870541",
+      "pubmed:18426954",
+      "pubmed:19275170",
+      "pubmed:19445515",
+      "pubmed:20070106",
+      "pubmed:20869876",
+      "pubmed:21055935",
+      "pubmed:2170646",
+      "pubmed:2202830",
+      "pubmed:22194678",
+      "pubmed:24568674",
+      "pubmed:26483200",
+      "pubmed:26550826",
+      "pubmed:26948801",
+      "pubmed:2848124",
+      "pubmed:2885419",
+      "pubmed:32648758",
+      "pubmed:32877805",
+      "pubmed:33764065",
+      "pubmed:37468498",
+      "pubmed:7359533",
+      "pubmed:7861419",
+      "pubmed:8496700",
+      "pubmed:8784441",
+      "pubmed:8978839",
+      "pubmed:8978853",
+      "pubmed:926122",
+      "pubmed:9748357",
       "wikipedia.en:Clonazepam"
     ],
     "generalized_empirical_formula": [
@@ -133,6 +180,18 @@
     },
     {
       "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11428922",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11428922/"
+    },
+    {
+      "database": "pubmed",
       "id": "12213069",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12213069/"
@@ -142,6 +201,222 @@
       "id": "12873507",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12873507/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1495012",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1495012/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15828832",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15828832/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15920768",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15920768/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16019946",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16019946/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17251020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17251020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17335185",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17335185/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17571865",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17571865/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19275170",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19275170/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19445515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19445515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20869876",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20869876/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21055935",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21055935/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2170646",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2170646/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2202830",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2202830/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24568674",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24568674/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26483200",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26483200/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26550826",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26550826/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2848124",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2848124/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2885419",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2885419/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32648758",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32648758/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32877805",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32877805/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33764065",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33764065/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7359533",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7359533/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7861419",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7861419/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8496700",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8496700/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8784441",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8784441/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8978839",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8978839/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8978853",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8978853/"
+    },
+    {
+      "database": "pubmed",
+      "id": "926122",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/926122/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9748357",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9748357/"
     },
     {
       "database": "wikipedia.en",
@@ -233,6 +508,123 @@
       "name": "CLONAZEPAM",
       "scope": "hasRelatedSynonym",
       "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Clonazepam civ",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Klonopin rapidly disintegrating",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-179913",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "RO 5-4023",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "RO-5-4023",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "RO-54023",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ravotril",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rivatril",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rivotril",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
       "xrefs": [
         {
           "database": null,

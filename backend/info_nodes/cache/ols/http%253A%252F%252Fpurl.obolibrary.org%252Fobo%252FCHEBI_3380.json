@@ -9,23 +9,43 @@
     "1-[(2S)-2-methyl-3-sulfanylpropanoyl]-L-proline",
     "1-[(2S)-2-methyl-3-sulfanylpropanoyl]-L-proline",
     "Acepress",
+    "Acepril",
     "Apopril",
+    "C09AA01",
     "CP",
     "Capoten",
     "Captolane",
+    "Captomax",
+    "Captomex",
     "Captopryl",
     "Captoril",
     "Cesplon",
     "D-2-methyl-3-mercaptopropanoyl-L-proline",
     "D-3-mercapto-2-methylpropanoyl-L-proline",
     "Dilabar",
+    "Ecopace",
+    "Farcopril",
     "Garranil",
     "Hypertil",
+    "Hypopress",
+    "Hyteneze 12.5",
+    "Hyteneze 25",
+    "Hyteneze 50",
+    "Kaplon",
     "L-Captopril",
     "Lopirin",
+    "Lopril",
+    "Mepha",
+    "NSC-757419",
+    "Noyada",
+    "SA-333",
+    "SQ -14225",
+    "SQ 14,225",
     "Tenosbon",
+    "Tensiomin",
     "Tensobon",
     "Tensoprel",
+    "Zapto",
     "captopril",
     "captoprilum"
   ],
@@ -42,6 +62,15 @@
       "lincs.smallmolecule:LSM-5648",
       "patent:US4046889",
       "patent:US4105776",
+      "pubmed:10669559",
+      "pubmed:10891117",
+      "pubmed:11728183",
+      "pubmed:11895100",
+      "pubmed:11906289",
+      "pubmed:12132663",
+      "pubmed:1433185",
+      "pubmed:1517742",
+      "pubmed:2160536",
       "pubmed:23137627",
       "pubmed:23161035",
       "pubmed:23278692",
@@ -49,10 +78,51 @@
       "pubmed:23328620",
       "pubmed:23397376",
       "pubmed:23410042",
+      "pubmed:2342054",
       "pubmed:23422724",
       "pubmed:23429803",
       "pubmed:23435971",
       "pubmed:2420897",
+      "pubmed:2544729",
+      "pubmed:2831364",
+      "pubmed:2832605",
+      "pubmed:2836590",
+      "pubmed:2981324",
+      "pubmed:2983075",
+      "pubmed:2983076",
+      "pubmed:2984419",
+      "pubmed:2991517",
+      "pubmed:2991518",
+      "pubmed:2993618",
+      "pubmed:2995670",
+      "pubmed:2999394",
+      "pubmed:3005576",
+      "pubmed:3009814",
+      "pubmed:3020249",
+      "pubmed:3035180",
+      "pubmed:3336020",
+      "pubmed:3379417",
+      "pubmed:6173481",
+      "pubmed:6256550",
+      "pubmed:6259352",
+      "pubmed:6267277",
+      "pubmed:6279843",
+      "pubmed:6292422",
+      "pubmed:6298428",
+      "pubmed:6298429",
+      "pubmed:6310112",
+      "pubmed:6310113",
+      "pubmed:6330355",
+      "pubmed:6620309",
+      "pubmed:8360884",
+      "pubmed:8459398",
+      "pubmed:8544178",
+      "pubmed:8759637",
+      "pubmed:9379435",
+      "pubmed:9397177",
+      "pubmed:9733984",
+      "pubmed:9873498",
+      "pubmed:9880528",
       "wikipedia.en:Captopril"
     ],
     "generalized_empirical_formula": [
@@ -146,6 +216,60 @@
     },
     {
       "database": "pubmed",
+      "id": "10669559",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10669559/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11895100",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11895100/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11906289",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11906289/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12132663",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12132663/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1433185",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1433185/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1517742",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1517742/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2160536",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2160536/"
+    },
+    {
+      "database": "pubmed",
       "id": "23137627",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23137627/"
@@ -188,6 +312,12 @@
     },
     {
       "database": "pubmed",
+      "id": "2342054",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2342054/"
+    },
+    {
+      "database": "pubmed",
       "id": "23422724",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23422724/"
@@ -209,6 +339,246 @@
       "id": "2420897",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/2420897/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2544729",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2544729/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2831364",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2831364/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2832605",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2832605/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2836590",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2836590/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2981324",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2981324/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2983075",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2983075/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2983076",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2983076/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2984419",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2984419/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2991517",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2991517/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2991518",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2991518/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2993618",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2993618/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2995670",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2995670/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2999394",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2999394/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3005576",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3005576/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3009814",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3009814/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3020249",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3020249/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3035180",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3035180/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3336020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3336020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3379417",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3379417/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6173481",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6173481/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6256550",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6256550/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6259352",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6259352/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6267277",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6267277/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6279843",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6279843/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6292422",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6292422/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6298428",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6298428/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6298429",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6298429/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6310112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6310112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6310113",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6310113/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6330355",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6330355/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6620309",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6620309/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8360884",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8360884/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8459398",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8459398/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8544178",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8544178/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8759637",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8759637/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9379435",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9379435/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9397177",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9397177/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9733984",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9733984/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9880528",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9880528/"
     },
     {
       "database": "wikipedia.en",
@@ -271,6 +641,19 @@
       ]
     },
     {
+      "name": "Acepril",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Apopril",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -278,6 +661,19 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "C09AA01",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -317,6 +713,32 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Captomax",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Captomex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -401,6 +823,32 @@
       ]
     },
     {
+      "name": "Ecopace",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Farcopril",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Garranil",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -421,6 +869,71 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hypopress",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hyteneze 12.5",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hyteneze 25",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hyteneze 50",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kaplon",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -453,6 +966,97 @@
       ]
     },
     {
+      "name": "Lopril",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mepha",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-757419",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Noyada",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SA-333",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SQ -14225",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SQ 14,225",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Tenosbon",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -460,6 +1064,19 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tensiomin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -486,6 +1103,19 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zapto",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

@@ -2,16 +2,19 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_4784",
   "lang": "en",
   "description": [
-    "A dicarboxylic acid monoester that is ethyl 4-phenylbutanoate in which a hydrogen α to the carboxy group is substituted by the amino group of <small>L</small>-alanyl-<small>L</small>-proline (<i>S</i>-configuration)."
+    "A dicarboxylic acid monoester that is ethyl 4-phenylbutanoate in which a hydrogen \u03b1 to the carboxy group is substituted by the amino group of <small>L</small>-alanyl-<small>L</small>-proline (<i>S</i>-configuration)."
   ],
   "synonyms": [
     "(S)-1-(N-(1-(ethoxycarbonyl)-3-phenylpropyl)-L-alanyl)-L-proline",
     "(S)-1-{(S)-2-[1-((S)-Ethoxycarbonyl)-3-phenyl-propylamino]-propionyl}-pyrrolidine-2-carboxylic acid",
     "1-(N-((S)-1-carboxy-3-phenylpropyl)-L-alanyl)-L-proline 1'-ethyl ester",
+    "C09AA02",
     "ENALAPRIL",
     "Enalapril",
+    "Lexxel",
     "N-[(2S)-1-ethoxy-1-oxo-4-phenylbutan-2-yl]-L-alanyl-L-proline",
     "N-[(2S)-1-ethoxy-1-oxo-4-phenylbutan-2-yl]-L-alanyl-L-proline",
+    "Olinapril",
     "analapril",
     "enalapril",
     "enalaprila",
@@ -34,14 +37,57 @@
       "metacyc.compound:CPD0-2065",
       "patent:EP12401",
       "patent:US4374829",
+      "pubmed:10052994",
       "pubmed:10669559",
+      "pubmed:10859154",
       "pubmed:11523315",
+      "pubmed:11895100",
+      "pubmed:12065749",
+      "pubmed:12477342",
       "pubmed:12725609",
+      "pubmed:15027870",
+      "pubmed:15100168",
+      "pubmed:15618677",
+      "pubmed:15646539",
+      "pubmed:16472241",
+      "pubmed:17870541",
+      "pubmed:18788725",
+      "pubmed:18834112",
       "pubmed:19019755",
       "pubmed:19549507",
+      "pubmed:19586686",
+      "pubmed:19734051",
+      "pubmed:19821586",
+      "pubmed:19822427",
+      "pubmed:1992145",
+      "pubmed:1995872",
+      "pubmed:20014752",
+      "pubmed:20022146",
+      "pubmed:20190787",
+      "pubmed:20373811",
+      "pubmed:21458999",
+      "pubmed:21601448",
+      "pubmed:2160536",
+      "pubmed:21624500",
+      "pubmed:22194678",
+      "pubmed:22541068",
       "pubmed:23030053",
       "pubmed:23413003",
+      "pubmed:2342054",
+      "pubmed:2544729",
+      "pubmed:2704033",
+      "pubmed:2836590",
+      "pubmed:2913292",
+      "pubmed:2981324",
+      "pubmed:2993618",
+      "pubmed:2995669",
+      "pubmed:2999393",
+      "pubmed:2999394",
+      "pubmed:3009814",
+      "pubmed:3020249",
+      "pubmed:3035180",
       "pubmed:32835726",
+      "pubmed:3336020",
       "pubmed:33643971",
       "pubmed:33881639",
       "pubmed:33963573",
@@ -50,6 +96,12 @@
       "pubmed:34412508",
       "pubmed:34440064",
       "pubmed:34533783",
+      "pubmed:8021921",
+      "pubmed:9650585",
+      "pubmed:9706043",
+      "pubmed:9733984",
+      "pubmed:9794920",
+      "pubmed:9880528",
       "wikipedia.en:Enalapril"
     ],
     "generalized_empirical_formula": [
@@ -112,7 +164,7 @@
       "database": "chemspider",
       "id": "4534998",
       "description": "chemspider",
-      "url": "http://www.chemspider.com/Chemical-Structure.4534998.html"
+      "url": "https://www.chemspider.com/4534998"
     },
     {
       "database": "drugbank",
@@ -170,9 +222,21 @@
     },
     {
       "database": "pubmed",
+      "id": "10052994",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10052994/"
+    },
+    {
+      "database": "pubmed",
       "id": "10669559",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/10669559/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10859154",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10859154/"
     },
     {
       "database": "pubmed",
@@ -182,9 +246,75 @@
     },
     {
       "database": "pubmed",
+      "id": "11895100",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11895100/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12065749",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12065749/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12477342",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12477342/"
+    },
+    {
+      "database": "pubmed",
       "id": "12725609",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12725609/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15027870",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15027870/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15100168",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15100168/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15618677",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15618677/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18788725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18788725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
     },
     {
       "database": "pubmed",
@@ -200,6 +330,102 @@
     },
     {
       "database": "pubmed",
+      "id": "19586686",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19586686/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19734051",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19734051/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19821586",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19821586/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19822427",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19822427/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1992145",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1992145/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1995872",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1995872/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20022146",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20022146/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20190787",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20190787/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20373811",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20373811/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21458999",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21458999/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21601448",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21601448/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2160536",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2160536/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21624500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21624500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22541068",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22541068/"
+    },
+    {
+      "database": "pubmed",
       "id": "23030053",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23030053/"
@@ -212,9 +438,93 @@
     },
     {
       "database": "pubmed",
+      "id": "2342054",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2342054/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2544729",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2544729/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2704033",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2704033/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2836590",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2836590/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2913292",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2913292/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2981324",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2981324/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2993618",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2993618/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2995669",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2995669/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2999393",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2999393/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2999394",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2999394/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3009814",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3009814/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3020249",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3020249/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3035180",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3035180/"
+    },
+    {
+      "database": "pubmed",
       "id": "32835726",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/32835726/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3336020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3336020/"
     },
     {
       "database": "pubmed",
@@ -263,6 +573,42 @@
       "id": "34533783",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/34533783/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8021921",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8021921/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9650585",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9650585/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9706043",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9706043/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9733984",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9733984/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9794920",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9794920/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9880528",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9880528/"
     },
     {
       "database": "wikipedia.en",
@@ -325,6 +671,19 @@
       ]
     },
     {
+      "name": "C09AA02",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "ENALAPRIL",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -351,6 +710,19 @@
       ]
     },
     {
+      "name": "Lexxel",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "N-[(2S)-1-ethoxy-1-oxo-4-phenylbutan-2-yl]-L-alanyl-L-proline",
       "scope": "hasRelatedSynonym",
       "type": "IUPAC NAME",
@@ -358,6 +730,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Olinapril",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

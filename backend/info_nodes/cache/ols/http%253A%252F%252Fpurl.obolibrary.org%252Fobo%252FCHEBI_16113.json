@@ -2,15 +2,25 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_16113",
   "lang": "en",
   "description": [
-    "A cholestanoid consisting of cholestane having a double bond at the 5,6-position as well as a 3β-hydroxy group."
+    "A cholestanoid consisting of cholestane having a double bond at the 5,6-position as well as a 3\u03b2-hydroxy group."
   ],
   "synonyms": [
     "(3beta,14beta,17alpha)-cholest-5-en-3-ol",
     "CHOLESTEROL",
+    "Cholest-5-en-3-ol (3.beta.)-",
     "Cholest-5-en-3beta-ol",
     "Cholest-5-en-3beta-ol",
     "Cholesterin",
+    "Cholesterinum",
+    "Cholesterol component of alf",
+    "Cholesterol component of alf43",
+    "Cholesterol component of alfq",
+    "Cholesterol component of army liposome formulation",
     "Cholesterol",
+    "Lidinit",
+    "Lidinite",
+    "NSC-8798",
+    "Provitamin-d",
     "cholest-5-en-3beta-ol",
     "cholest-5-en-3beta-ol",
     "cholesterol"
@@ -31,16 +41,54 @@
       "metacyc.compound:CHOLESTEROL",
       "pdb-ccd:CLR",
       "pubmed:10901445",
+      "pubmed:11020281",
+      "pubmed:11027568",
+      "pubmed:11300870",
       "pubmed:11412894",
+      "pubmed:12109909",
+      "pubmed:12668685",
+      "pubmed:15369402",
+      "pubmed:16134935",
       "pubmed:16341241",
+      "pubmed:16565714",
+      "pubmed:17194716",
+      "pubmed:18294737",
+      "pubmed:18440096",
+      "pubmed:18455270",
+      "pubmed:18818073",
+      "pubmed:19473028",
+      "pubmed:19788270",
+      "pubmed:19821610",
+      "pubmed:20081855",
+      "pubmed:20565070",
+      "pubmed:21507644",
+      "pubmed:21865038",
+      "pubmed:22417637",
+      "pubmed:22647881",
+      "pubmed:23571415",
+      "pubmed:23830695",
+      "pubmed:23962564",
       "pubmed:24287311",
+      "pubmed:24928400",
       "pubmed:25308664",
       "pubmed:25451949",
       "pubmed:25522988",
       "pubmed:25658343",
+      "pubmed:2579237",
       "pubmed:25977713",
+      "pubmed:26508549",
+      "pubmed:29100802",
+      "pubmed:29412659",
+      "pubmed:30822712",
+      "pubmed:32945672",
+      "pubmed:33854703",
+      "pubmed:33949869",
+      "pubmed:36916802",
       "pubmed:4696527",
+      "pubmed:6827528",
+      "pubmed:8158169",
       "pubmed:8838010",
+      "pubmed:9873599",
       "reaxys:2060565",
       "wikipedia.en:Cholesterol"
     ],
@@ -159,9 +207,51 @@
     },
     {
       "database": "pubmed",
+      "id": "11020281",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11020281/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11027568",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11027568/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11300870",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11300870/"
+    },
+    {
+      "database": "pubmed",
       "id": "11412894",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11412894/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12109909",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12109909/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12668685",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12668685/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15369402",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15369402/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16134935",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16134935/"
     },
     {
       "database": "pubmed",
@@ -171,9 +261,123 @@
     },
     {
       "database": "pubmed",
+      "id": "16565714",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16565714/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17194716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17194716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18294737",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18294737/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18440096",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18440096/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18455270",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18455270/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18818073",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18818073/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19473028",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19473028/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19788270",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19788270/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19821610",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19821610/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20081855",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20081855/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20565070",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20565070/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21507644",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21507644/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21865038",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21865038/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22417637",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22417637/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22647881",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22647881/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23830695",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23830695/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23962564",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23962564/"
+    },
+    {
+      "database": "pubmed",
       "id": "24287311",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24287311/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24928400",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24928400/"
     },
     {
       "database": "pubmed",
@@ -201,9 +405,63 @@
     },
     {
       "database": "pubmed",
+      "id": "2579237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2579237/"
+    },
+    {
+      "database": "pubmed",
       "id": "25977713",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25977713/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26508549",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26508549/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29100802",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29100802/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29412659",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29412659/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30822712",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30822712/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32945672",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32945672/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33854703",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33854703/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33949869",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33949869/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36916802",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36916802/"
     },
     {
       "database": "pubmed",
@@ -213,9 +471,27 @@
     },
     {
       "database": "pubmed",
+      "id": "6827528",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6827528/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8158169",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8158169/"
+    },
+    {
+      "database": "pubmed",
       "id": "8838010",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/8838010/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873599",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873599/"
     },
     {
       "database": "reaxys",
@@ -284,6 +560,19 @@
       ]
     },
     {
+      "name": "Cholest-5-en-3-ol (3.beta.)-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Cholest-5-en-3beta-ol",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -310,6 +599,71 @@
       ]
     },
     {
+      "name": "Cholesterinum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cholesterol component of alf",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cholesterol component of alf43",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cholesterol component of alfq",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cholesterol component of army liposome formulation",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Cholesterol",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -317,6 +671,58 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lidinit",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lidinite",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-8798",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Provitamin-d",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

@@ -29,6 +29,18 @@
       "pubmed:10348748",
       "pubmed:10848923",
       "pubmed:15504827",
+      "pubmed:15646539",
+      "pubmed:15828818",
+      "pubmed:20014752",
+      "pubmed:20185316",
+      "pubmed:23927658",
+      "pubmed:27823885",
+      "pubmed:28477572",
+      "pubmed:31864776",
+      "pubmed:35483322",
+      "pubmed:37468498",
+      "pubmed:38318365",
+      "pubmed:430476",
       "pubmed:8866915",
       "reaxys:2811599",
       "wikipedia.en:Proguanil"
@@ -133,6 +145,78 @@
       "id": "15504827",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15504827/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15828818",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15828818/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23927658",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23927658/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27823885",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27823885/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28477572",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28477572/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31864776",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31864776/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35483322",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35483322/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "430476",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/430476/"
     },
     {
       "database": "pubmed",

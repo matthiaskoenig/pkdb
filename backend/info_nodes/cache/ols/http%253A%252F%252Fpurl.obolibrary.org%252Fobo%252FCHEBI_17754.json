@@ -7,15 +7,37 @@
   "synonyms": [
     "1,2,3-Propanetriol",
     "1,2,3-Trihydroxypropane",
+    "E-422",
+    "E422",
+    "FEMA NO. 2525",
     "GLYCEROL",
+    "Glycerin component of monoctanoin  d",
+    "Glycerin component of procalamine",
     "Glycerin",
+    "Glycerin,anhydrous",
+    "Glycerinum",
     "Glyceritol",
+    "Glycerol 85%",
     "Glycerol",
+    "Glycogelatin",
     "Glyzerin",
     "Gro",
+    "INS NO.422",
+    "INS-422",
+    "Keybells",
+    "M 314429",
+    "NSC-9230",
+    "Nirolex",
     "Oelsuess",
+    "PZN 7474853",
     "Propanetriol",
+    "Senokot direct relief",
+    "Tixylix baby",
+    "Tixylix toddler",
     "Trihydroxypropane",
+    "Waterhouse",
+    "glicerol",
+    "glycerin",
     "glycerine",
     "glycerol",
     "glycerolum",
@@ -56,6 +78,7 @@
       "pubmed:14563847",
       "pubmed:15026783",
       "pubmed:15342117",
+      "pubmed:15351776",
       "pubmed:15786693",
       "pubmed:15983192",
       "pubmed:16244855",
@@ -71,16 +94,22 @@
       "pubmed:17979222",
       "pubmed:19184438",
       "pubmed:19231894",
+      "pubmed:19338303",
       "pubmed:19460032",
       "pubmed:19548674",
       "pubmed:19795216",
       "pubmed:19956799",
+      "pubmed:20014752",
+      "pubmed:20020916",
+      "pubmed:21524914",
       "pubmed:22705534",
       "pubmed:23562176",
       "pubmed:23747440",
       "pubmed:24643482",
       "pubmed:24835191",
       "pubmed:25108762",
+      "pubmed:37468498",
+      "pubmed:38656153",
       "pubmed:558160",
       "pubmed:6299616",
       "pubmed:7031247",
@@ -148,7 +177,7 @@
       "database": "chemspider",
       "id": "733",
       "description": "chemspider",
-      "url": "http://www.chemspider.com/Chemical-Structure.733.html"
+      "url": "https://www.chemspider.com/733"
     },
     {
       "database": "drugbank",
@@ -308,6 +337,12 @@
     },
     {
       "database": "pubmed",
+      "id": "15351776",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15351776/"
+    },
+    {
+      "database": "pubmed",
       "id": "15786693",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15786693/"
@@ -398,6 +433,12 @@
     },
     {
       "database": "pubmed",
+      "id": "19338303",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19338303/"
+    },
+    {
+      "database": "pubmed",
       "id": "19460032",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19460032/"
@@ -419,6 +460,24 @@
       "id": "19956799",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19956799/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21524914",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21524914/"
     },
     {
       "database": "pubmed",
@@ -455,6 +514,18 @@
       "id": "25108762",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25108762/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38656153",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38656153/"
     },
     {
       "database": "pubmed",
@@ -546,6 +617,45 @@
       ]
     },
     {
+      "name": "E-422",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "E422",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "FEMA NO. 2525",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "GLYCEROL",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -553,6 +663,32 @@
         {
           "database": null,
           "id": "pdb-ccd",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glycerin component of monoctanoin  d",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glycerin component of procalamine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -572,6 +708,32 @@
       ]
     },
     {
+      "name": "Glycerin,anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glycerinum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Glyceritol",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -585,6 +747,19 @@
       ]
     },
     {
+      "name": "Glycerol 85%",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Glycerol",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -592,6 +767,19 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glycogelatin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -624,6 +812,84 @@
       ]
     },
     {
+      "name": "INS NO.422",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "INS-422",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Keybells",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "M 314429",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-9230",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nirolex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Oelsuess",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -631,6 +897,19 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "PZN 7474853",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -650,6 +929,45 @@
       ]
     },
     {
+      "name": "Senokot direct relief",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tixylix baby",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tixylix toddler",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Trihydroxypropane",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -657,6 +975,45 @@
         {
           "database": null,
           "id": "hmdb",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Waterhouse",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "glicerol",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "glycerin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

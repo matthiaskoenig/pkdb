@@ -7,6 +7,7 @@
   "synonyms": [
     "1-Acetamido-4-ethoxybenzene",
     "4-Ethoxyacetanilide",
+    "Acetamide, n-(4-ethoxyphenol)-",
     "Acetophenetidin",
     "Acetophenetidine",
     "Acetophenetin",
@@ -17,8 +18,13 @@
     "Contradol",
     "Contradouleur",
     "Fenacetina",
+    "Fenidina",
+    "Kalmin",
     "N-(4-ethoxyphenyl)acetamide",
     "N-(4-ethoxyphenyl)acetamide",
+    "NSC-7651",
+    "P-acetophenetidide",
+    "Phenacetin melting point standard",
     "Phenacetin",
     "Phenacetine",
     "Phenacetinum",
@@ -37,8 +43,55 @@
       "lincs.smallmolecule:LSM-2851",
       "patent:US2887513",
       "pdb-ccd:N4E",
+      "pubmed:10220563",
+      "pubmed:10866370",
+      "pubmed:10991954",
+      "pubmed:15646539",
+      "pubmed:16183274",
+      "pubmed:17428028",
+      "pubmed:18396854",
+      "pubmed:18426954",
+      "pubmed:18457386",
+      "pubmed:18482840",
+      "pubmed:18768239",
+      "pubmed:18834112",
+      "pubmed:20014752",
+      "pubmed:20020916",
+      "pubmed:20185316",
+      "pubmed:20553011",
+      "pubmed:20799726",
+      "pubmed:20829430",
+      "pubmed:20843939",
+      "pubmed:20864340",
+      "pubmed:21458999",
+      "pubmed:21998403",
+      "pubmed:22194678",
+      "pubmed:22207054",
+      "pubmed:22331994",
+      "pubmed:22541068",
+      "pubmed:22942316",
+      "pubmed:22949628",
+      "pubmed:23033255",
+      "pubmed:23241029",
+      "pubmed:23571415",
+      "pubmed:23956101",
       "pubmed:24201458",
       "pubmed:24447449",
+      "pubmed:31158845",
+      "pubmed:32182061",
+      "pubmed:32453591",
+      "pubmed:32480301",
+      "pubmed:33515864",
+      "pubmed:35679690",
+      "pubmed:35797898",
+      "pubmed:36442370",
+      "pubmed:36577220",
+      "pubmed:37468498",
+      "pubmed:37706660",
+      "pubmed:38294952",
+      "pubmed:38318365",
+      "pubmed:38996652",
+      "pubmed:7002186",
       "reaxys:1869238",
       "wikipedia.en:Phenacetin"
     ],
@@ -133,6 +186,198 @@
     },
     {
       "database": "pubmed",
+      "id": "10220563",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10220563/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10866370",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10866370/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10991954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10991954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16183274",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16183274/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17428028",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17428028/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18396854",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18396854/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18457386",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18457386/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18482840",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18482840/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18768239",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18768239/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20799726",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20799726/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20829430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20829430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20864340",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20864340/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21458999",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21458999/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21998403",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21998403/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22207054",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22207054/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22331994",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22331994/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22541068",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22541068/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22942316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22942316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22949628",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22949628/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23033255",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23033255/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23241029",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23241029/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
+    },
+    {
+      "database": "pubmed",
       "id": "24201458",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24201458/"
@@ -142,6 +387,96 @@
       "id": "24447449",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24447449/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31158845",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31158845/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32182061",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32182061/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32453591",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32453591/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32480301",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32480301/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33515864",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33515864/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35679690",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35679690/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35797898",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35797898/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36442370",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36442370/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36577220",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36577220/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37706660",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37706660/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38294952",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38294952/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38996652",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38996652/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7002186",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7002186/"
     },
     {
       "database": "reaxys",
@@ -191,6 +526,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetamide, n-(4-ethoxyphenol)-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -327,6 +675,32 @@
       ]
     },
     {
+      "name": "Fenidina",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kalmin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "N-(4-ethoxyphenyl)acetamide",
       "scope": "hasRelatedSynonym",
       "type": "IUPAC NAME",
@@ -347,6 +721,45 @@
         {
           "database": null,
           "id": "uniprot_ft",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-7651",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "P-acetophenetidide",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Phenacetin melting point standard",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

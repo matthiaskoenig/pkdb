@@ -15,6 +15,8 @@
     "Creatine anhydride",
     "Creatinine",
     "Kreatinin",
+    "Kreatininum",
+    "NSC-13123",
     "creatinina",
     "creatinine"
   ],
@@ -28,15 +30,24 @@
       "kegg.compound:C00791",
       "kegg.drug:D03600",
       "metacyc.compound:CREATININE",
+      "pubmed:10385678",
+      "pubmed:10525100",
+      "pubmed:10841786",
       "pubmed:11256540",
       "pubmed:11981083",
+      "pubmed:12089365",
+      "pubmed:15658873",
       "pubmed:17190852",
       "pubmed:17422601",
       "pubmed:18182718",
+      "pubmed:18327252",
+      "pubmed:18788725",
       "pubmed:19236048",
       "pubmed:19715855",
       "pubmed:19968328",
+      "pubmed:20373811",
       "pubmed:21775764",
+      "pubmed:21955456",
       "pubmed:22047975",
       "pubmed:22121923",
       "pubmed:22166252",
@@ -51,6 +62,11 @@
       "pubmed:22441184",
       "pubmed:22459582",
       "pubmed:22498455",
+      "pubmed:23160821",
+      "pubmed:23571415",
+      "pubmed:7392035",
+      "pubmed:8691461",
+      "pubmed:9836611",
       "reaxys:112064",
       "wikipedia.en:Creatinine"
     ],
@@ -132,6 +148,24 @@
     },
     {
       "database": "pubmed",
+      "id": "10385678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10385678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10525100",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10525100/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841786/"
+    },
+    {
+      "database": "pubmed",
       "id": "11256540",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11256540/"
@@ -141,6 +175,18 @@
       "id": "11981083",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11981083/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12089365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12089365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15658873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15658873/"
     },
     {
       "database": "pubmed",
@@ -162,6 +208,18 @@
     },
     {
       "database": "pubmed",
+      "id": "18327252",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18327252/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18788725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18788725/"
+    },
+    {
+      "database": "pubmed",
       "id": "19236048",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19236048/"
@@ -180,9 +238,21 @@
     },
     {
       "database": "pubmed",
+      "id": "20373811",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20373811/"
+    },
+    {
+      "database": "pubmed",
       "id": "21775764",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21775764/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21955456",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21955456/"
     },
     {
       "database": "pubmed",
@@ -267,6 +337,36 @@
       "id": "22498455",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22498455/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23160821",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23160821/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7392035",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7392035/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8691461",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8691461/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9836611",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9836611/"
     },
     {
       "database": "reaxys",
@@ -407,6 +507,32 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kreatininum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-13123",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

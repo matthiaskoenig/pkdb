@@ -2,16 +2,33 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_4631",
   "lang": "en",
   "description": [
-    "A disaccharide derivative that consists of  diosmetin substituted by a 6-<em>O</em>-(α-<small>L</small>-rhamnopyranosyl)-β-<small>D</small>-glucopyranosyl moiety at position 7 via a glycosidic linkage."
+    "A disaccharide derivative that consists of  diosmetin substituted by a 6-<em>O</em>-(\u03b1-<small>L</small>-rhamnopyranosyl)-\u03b2-<small>D</small>-glucopyranosyl moiety at position 7 via a glycosidic linkage."
   ],
   "synonyms": [
     "3',5,7-trihydroxy-4'-methoxyflavone 7-rhamnoglucoside",
     "3',5,7-trihydroxy-4'-methoxyflavone-7-rutinoside",
     "5-hydroxy-2-(3-hydroxy-4-methoxyphenyl)-4-oxo-4H-1-benzopyran-7-yl 6-O-(6-deoxy-alpha-L-mannopyranosyl)-beta-D-glucopyranoside",
     "5-hydroxy-2-(3-hydroxy-4-methoxyphenyl)-4-oxo-4H-1-benzopyran-7-yl 6-O-(6-deoxy-alpha-L-mannopyranosyl)-beta-D-glucopyranoside",
+    "Buchu resin",
+    "Daflon",
     "Diosmetin 7-O-rutinoside",
+    "Diosmetin 7-rutinoside",
+    "Diosven",
+    "Dioven",
+    "Diovenor",
+    "Flebaven",
+    "Flebavena",
+    "Hemerven",
+    "Insuven",
+    "Litosmil",
+    "NSC-758417",
+    "Tovene",
+    "Varinon",
+    "Ven-detrex",
+    "Venosmine",
     "diosmetin 7-neohesperidoside",
     "diosmin",
+    "diosmina",
     "diosmine",
     "diosminum",
     "neodiosmin"
@@ -28,8 +45,29 @@
       "knapsack:C00004362",
       "lincs.smallmolecule:LSM-5989",
       "lipidmaps:LMPK12110819",
+      "pubmed:10096854",
+      "pubmed:17166721",
+      "pubmed:18249545",
+      "pubmed:20014752",
+      "pubmed:23062825",
+      "pubmed:23249276",
+      "pubmed:23571415",
+      "pubmed:24900231",
       "pubmed:25620156",
       "pubmed:25821971",
+      "pubmed:27374881",
+      "pubmed:30552007",
+      "pubmed:31176093",
+      "pubmed:31493745",
+      "pubmed:32083866",
+      "pubmed:32205046",
+      "pubmed:33412152",
+      "pubmed:3379415",
+      "pubmed:35033884",
+      "pubmed:36731248",
+      "pubmed:37468498",
+      "pubmed:38295689",
+      "pubmed:38318365",
       "reaxys:74883",
       "wikipedia.en:Diosmin"
     ],
@@ -118,6 +156,54 @@
     },
     {
       "database": "pubmed",
+      "id": "10096854",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10096854/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17166721",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17166721/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18249545",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18249545/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23062825",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23062825/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23249276",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23249276/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24900231",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24900231/"
+    },
+    {
+      "database": "pubmed",
       "id": "25620156",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25620156/"
@@ -127,6 +213,84 @@
       "id": "25821971",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25821971/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27374881",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27374881/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30552007",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30552007/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31176093",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31176093/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31493745",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31493745/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32083866",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32083866/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32205046",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32205046/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33412152",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33412152/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3379415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3379415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35033884",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35033884/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36731248",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36731248/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38295689",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38295689/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
     },
     {
       "database": "reaxys",
@@ -195,6 +359,32 @@
       ]
     },
     {
+      "name": "Buchu resin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Daflon",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Diosmetin 7-O-rutinoside",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -202,6 +392,188 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Diosmetin 7-rutinoside",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Diosven",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dioven",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Diovenor",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Flebaven",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Flebavena",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hemerven",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Insuven",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Litosmil",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-758417",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tovene",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Varinon",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ven-detrex",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Venosmine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -228,6 +600,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "diosmina",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

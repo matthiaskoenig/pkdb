@@ -8,6 +8,7 @@
     "4-{2-[(2R,3R)-3-(2,5-difluorophenyl)-3-hydroxy-4-(1H-1,2,4-triazol-1-yl)butan-2-yl]-1,3-thiazol-4-yl}benzonitrile",
     "4-{2-[(2R,3R)-3-(2,5-difluorophenyl)-3-hydroxy-4-(1H-1,2,4-triazol-1-yl)butan-2-yl]-1,3-thiazol-4-yl}benzonitrile",
     "BAL 4815",
+    "BAL-4815",
     "isavuconazol",
     "isavuconazole",
     "isavuconazolum"
@@ -18,6 +19,15 @@
     ],
     "database_cross_reference": [
       "cas:241479-67-4",
+      "pubmed:17307977",
+      "pubmed:18212095",
+      "pubmed:18212101",
+      "pubmed:18559645",
+      "pubmed:18955539",
+      "pubmed:19164153",
+      "pubmed:19451288",
+      "pubmed:20086140",
+      "pubmed:20566770",
       "pubmed:25313209",
       "pubmed:25488140",
       "pubmed:25561337",
@@ -26,6 +36,10 @@
       "pubmed:25940222",
       "pubmed:25986029",
       "pubmed:26000646",
+      "pubmed:34003642",
+      "pubmed:34189911",
+      "pubmed:35134679",
+      "pubmed:35483322",
       "reaxys:9295730",
       "wikipedia.en:Isavuconazole"
     ],
@@ -78,6 +92,60 @@
     },
     {
       "database": "pubmed",
+      "id": "17307977",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17307977/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18212095",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18212095/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18212101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18212101/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18559645",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18559645/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18955539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18955539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19164153",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19164153/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19451288",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19451288/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20086140",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20086140/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20566770",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20566770/"
+    },
+    {
+      "database": "pubmed",
       "id": "25313209",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25313209/"
@@ -123,6 +191,30 @@
       "id": "26000646",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/26000646/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34003642",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34003642/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34189911",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34189911/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35134679",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35134679/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35483322",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35483322/"
     },
     {
       "database": "reaxys",
@@ -172,6 +264,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BAL-4815",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

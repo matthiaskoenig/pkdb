@@ -13,11 +13,14 @@
     "(S)-(+)-methadone",
     "(S)-6-(dimethylamino)-4,4-diphenyl-3-heptanone",
     "(S)-methadone",
+    "Dextromethadone",
     "REL-1017",
     "S-(+)-methadone",
     "S-methadone",
     "d-6-(dimethylamino)-4,4-diphenyl-3-heptanone",
-    "d-methadone"
+    "d-methadone",
+    "esmetadona",
+    "esmethadone"
   ],
   "annotation": {
     "charge": [
@@ -27,6 +30,8 @@
       "cas:5653-80-5",
       "chemspider:559067",
       "drugbank:DB15198",
+      "pubmed:17074798",
+      "pubmed:17870541",
       "pubmed:21175445",
       "pubmed:23249875",
       "pubmed:23935979",
@@ -40,6 +45,9 @@
       "pubmed:31454827",
       "pubmed:32302325",
       "pubmed:33345336",
+      "pubmed:6268789",
+      "pubmed:6284938",
+      "pubmed:7097722",
       "reaxys:3213667",
       "wikipedia.en:Dextromethadone"
     ],
@@ -94,13 +102,25 @@
       "database": "chemspider",
       "id": "559067",
       "description": "chemspider",
-      "url": "http://www.chemspider.com/Chemical-Structure.559067.html"
+      "url": "https://www.chemspider.com/559067"
     },
     {
       "database": "drugbank",
       "id": "DB15198",
       "description": "drugbank",
       "url": "https://go.drugbank.com/drugs/DB15198"
+    },
+    {
+      "database": "pubmed",
+      "id": "17074798",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17074798/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
     },
     {
       "database": "pubmed",
@@ -179,6 +199,24 @@
       "id": "33345336",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33345336/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6268789",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6268789/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6284938",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6284938/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7097722",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7097722/"
     },
     {
       "database": "reaxys",
@@ -299,6 +337,19 @@
       ]
     },
     {
+      "name": "Dextromethadone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "REL-1017",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -358,6 +409,45 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "esmetadona",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "esmethadone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "esmethadone",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

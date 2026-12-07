@@ -7,6 +7,18 @@
   "synonyms": [
     "5-(difluoromethoxy)-2-{[(3,4-dimethoxypyridin-2-yl)methyl]sulfinyl}-1H-benzimidazole",
     "5-(difluoromethoxy)-2-{[(3,4-dimethoxypyridin-2-yl)methyl]sulfinyl}-1H-benzimidazole",
+    "Altopan",
+    "BY 1023",
+    "BY-1023",
+    "BY1023",
+    "NSC-759257",
+    "Pantocid",
+    "Protium i.v.",
+    "SK&F 96022",
+    "SK&F-96022",
+    "SK-96022",
+    "SKF-96022",
+    "Zovanta",
     "pantoprazol",
     "pantoprazole",
     "pantoprazolum"
@@ -27,6 +39,34 @@
       "patent:US4758579",
       "pubmed:11110229",
       "pubmed:11240974",
+      "pubmed:11770010",
+      "pubmed:1313110",
+      "pubmed:15313923",
+      "pubmed:15646539",
+      "pubmed:17150362",
+      "pubmed:17870541",
+      "pubmed:18426954",
+      "pubmed:19445515",
+      "pubmed:20014752",
+      "pubmed:20070106",
+      "pubmed:20185316",
+      "pubmed:20373811",
+      "pubmed:22047694",
+      "pubmed:22194678",
+      "pubmed:22355035",
+      "pubmed:22541068",
+      "pubmed:23122865",
+      "pubmed:23241029",
+      "pubmed:23454828",
+      "pubmed:23571415",
+      "pubmed:25513712",
+      "pubmed:26948801",
+      "pubmed:29175675",
+      "pubmed:31158845",
+      "pubmed:31276900",
+      "pubmed:35483322",
+      "pubmed:37468498",
+      "pubmed:9022797",
       "reaxys:5361474",
       "vsdb:2958",
       "wikipedia.en:Pantoprazole"
@@ -139,6 +179,174 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/11240974/"
     },
     {
+      "database": "pubmed",
+      "id": "11770010",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11770010/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1313110",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1313110/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15313923",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15313923/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17150362",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17150362/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19445515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19445515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20373811",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20373811/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22047694",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22047694/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22355035",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22355035/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22541068",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22541068/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23122865",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23122865/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23241029",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23241029/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23454828",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23454828/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25513712",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25513712/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29175675",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29175675/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31158845",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31158845/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31276900",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31276900/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35483322",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35483322/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9022797",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9022797/"
+    },
+    {
       "database": "reaxys",
       "id": "5361474",
       "description": "reaxys",
@@ -179,6 +387,162 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Altopan",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BY 1023",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BY-1023",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BY1023",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-759257",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pantocid",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Protium i.v.",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SK&F 96022",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SK&F-96022",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SK-96022",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SKF-96022",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zovanta",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
