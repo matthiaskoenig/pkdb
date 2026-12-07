@@ -47,7 +47,7 @@ or:
 
 ## Manual references and candidate search
 
-A manual reference requires a title and at least one author or organization. Its publication date is optional. Unpublished or unindexed literature remains usable without an identifier.
+A manual reference requires a title and at least one author or organization. Its publication date is optional. Unpublished or unindexed literature remains usable without an identifier. `pkdb new SUBSTANCE/NAME --title TITLE (--author NAME | --organization NAME) [--reference-key KEY] [--publication-date DATE]` creates such a study in one step: `study.json` names no publication, and the `sid` of `reference.json` is the reference key, which defaults to the name of the study. The server matches the study by that key instead of a PubMed ID or a DOI, so a report of a regulatory agency, such as a review of the PMDA, the FDA or the EMA, is curated like a paper.
 
 ```bash
 pkdb reference resolve /path/to/Study \

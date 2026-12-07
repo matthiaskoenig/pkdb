@@ -13,7 +13,12 @@ from pydantic import ValidationError
 
 from pkdb.identity import Author
 from pkdb.lifecycle.names import case_twin, parse_location
-from pkdb.references import ReferenceError, ReferenceResolver, sync_reference
+from pkdb.references import (
+    ReferenceError,
+    ReferenceResolver,
+    create_manual_reference,
+    sync_reference,
+)
 from pkdb.repository import PAPERS, STUDIES
 from pkdb.schemas.review import Review
 from pkdb.schemas.validation import ValidationIssue
@@ -89,6 +94,11 @@ def create_study(
     access: str,
     author: Author,
     resolver: ReferenceResolver,
+    reference_key: str | None = None,
+    title: str | None = None,
+    authors: Sequence[str] = (),
+    organizations: Sequence[str] = (),
+    publication_date: str | None = None,
     agent_version: str | None = None,
     run_id: str | None = None,
     assets: Sequence[Path] = (),
@@ -116,8 +126,23 @@ def create_study(
         )
     if pmid is not None and doi is not None:
         raise NewStudyRefused("Give a PubMed ID or a DOI, not both")
-    if pmid is None and doi is None:
+    unpublished = bool(
+        reference_key or title or publication_date or authors or organizations
+    )
+    if pmid is None and doi is None and not unpublished:
         raise NewStudyRefused("Give a PubMed ID or a DOI")
+    if unpublished and (pmid is not None or doi is not None):
+        raise NewStudyRefused(
+            "A published paper is named by its PubMed ID or a DOI; give these "
+            "or the reference of an unpublished report, not both"
+        )
+    manual = (
+        _manual_reference(
+            name, reference_key, title, authors, organizations, publication_date
+        )
+        if unpublished
+        else None
+    )
     paper = Path(root) / PAPERS / substance / name
     shown = f"{PAPERS}/{substance}/{name}"
     found = _paper_files(paper, name)
@@ -149,7 +174,7 @@ def create_study(
             # The folder has the study's name: formatting writes it into the
             # tables and the reference takes it as its name.
             folder = staging / name
-            reference = _build(folder, metadata, found.taken, resolver)
+            reference = _build(folder, metadata, found.taken, resolver, manual)
             if target.exists():
                 raise NewStudyRefused(f"{STUDIES}/{substance}/{name} exists already")
             folder.rename(target)
@@ -236,6 +261,7 @@ def _build(
     metadata: StudyMetadata,
     papers: list[Path],
     resolver: ReferenceResolver,
+    manual: dict | None = None,
 ) -> str | None:
     """Write the files of a new study and return the reference change."""
     folder.mkdir()
@@ -246,7 +272,13 @@ def _build(
     for path in papers:
         shutil.copyfile(path, folder / path.name)
     try:
-        reference = sync_reference(folder, resolver)
+        reference = (
+            sync_reference(folder, resolver)
+            if manual is None
+            else create_manual_reference(
+                folder, manual["seed"], resolver, sid=manual["sid"]
+            )
+        )
     except ReferenceError as error:
         raise NewStudyRefused(str(error)) from None
     formatted = format_folder(folder)
@@ -361,6 +393,36 @@ def _assets(files: Iterable[Path]) -> list[dict[str, str]]:
     return assets
 
 
+def _manual_reference(
+    name: str,
+    reference_key: str | None,
+    title: str | None,
+    authors: Sequence[str],
+    organizations: Sequence[str],
+    publication_date: str | None,
+) -> dict:
+    """The reference key and the lookup seed of a study without a publication.
+
+    An unpublished report, such as an assessment report of a regulatory
+    agency, has no PubMed ID and no DOI: the curator names it, and the key
+    defaults to the name of the study.
+    """
+    if not title:
+        raise NewStudyRefused("A study without a publication needs its title")
+    if not (authors or organizations):
+        raise NewStudyRefused(
+            "A study without a publication needs an author or organization"
+        )
+    seed: dict = {
+        "title": title,
+        "authors": [{"last_name": author} for author in authors]
+        + [{"organization": organization} for organization in organizations],
+    }
+    if publication_date is not None:
+        seed["publication_date"] = publication_date
+    return {"sid": reference_key or name, "seed": seed}
+
+
 def _metadata(
     pmid: str | None,
     doi: str | None,
@@ -372,11 +434,16 @@ def _metadata(
     """The checked study.json of the new study."""
     data: dict = {
         "format": 2,
-        "reference": {"pmid": pmid} if pmid is not None else {"doi": doi},
         "creator": author.user,
         "licence": licence,
         "access": access,
     }
+    # A study without a publication has no identifiers: reference.json alone
+    # describes the report.
+    if pmid is not None:
+        data["reference"] = {"pmid": pmid}
+    elif doi is not None:
+        data["reference"] = {"doi": doi}
     if provenance is not None:
         data["provenance"] = provenance
     try:

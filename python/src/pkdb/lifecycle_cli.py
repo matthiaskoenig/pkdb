@@ -43,9 +43,32 @@ def register(commands) -> None:
         ),
     )
     new.add_argument("location", metavar="SUBSTANCE/NAME")
-    publication = new.add_mutually_exclusive_group(required=True)
+    publication = new.add_mutually_exclusive_group()
     publication.add_argument("--pmid", help="PubMed ID of the paper")
     publication.add_argument("--doi", help="DOI of the paper")
+    unpublished = new.add_argument_group(
+        "unpublished report",
+        "A report without a PubMed ID and a DOI, such as an assessment report "
+        "of a regulatory agency, is named by the curator.",
+    )
+    unpublished.add_argument(
+        "--reference-key",
+        help="Identifier of the report in PK-DB (default: the name of the study)",
+    )
+    unpublished.add_argument("--title", help="Title of the report")
+    unpublished.add_argument(
+        "--author",
+        action="append",
+        default=[],
+        help="Author display name; repeat for more",
+    )
+    unpublished.add_argument(
+        "--organization",
+        action="append",
+        default=[],
+        help="Organization that published the report; repeat for more",
+    )
+    unpublished.add_argument("--publication-date", help="YYYY, YYYY-MM, or YYYY-MM-DD")
     new.add_argument(
         "--licence",
         required=True,
@@ -245,6 +268,11 @@ def _new_study(args, github) -> int:
             access=args.access,
             author=author,
             resolver=resolver,
+            reference_key=args.reference_key,
+            title=args.title,
+            authors=args.author,
+            organizations=args.organization,
+            publication_date=args.publication_date,
             agent_version=args.agent_version,
             run_id=args.run_id,
             assets=args.asset,
