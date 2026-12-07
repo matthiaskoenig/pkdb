@@ -850,3 +850,132 @@ def test_a_bad_token_writes_nothing(checkout, resolver, monkeypatch, capsys):
     assert main([*WITH_ISSUE, *OPTIONS]) == 2
     assert "whitespace" in capsys.readouterr().err
     assert not (checkout / "studies" / "caffeine").exists()
+
+
+# Studies without a publication: no PubMed ID and no DOI, see pkdb#1035.
+
+REPORT: dict[str, Any] = {
+    "title": "Lenvima Capsules 4 mg, Lenvima Capsules 10 mg - 2.7.6 Summary of Individual Studies",
+    "organizations": ["Eisai Co., Ltd."],
+}
+
+
+def test_a_study_without_a_publication_gets_a_manual_reference(checkout, resolver):
+    result = create_study(
+        checkout,
+        "lenvatinib/PMDA2015",
+        pmid=None,
+        doi=None,
+        licence="closed",
+        access="private",
+        author=Author("ana"),
+        resolver=resolver,
+        reference_key="PMDA2015",
+        publication_date="2015",
+        **REPORT,
+    )
+    folder = checkout / "studies" / "lenvatinib" / "PMDA2015"
+    assert result.folder == folder and is_v2_folder(folder)
+    metadata = read_metadata(folder).metadata
+    assert metadata.reference is None
+    reference = json.loads((folder / "reference.json").read_text(encoding="utf-8"))
+    assert (reference["sid"], reference["name"]) == ("PMDA2015", "PMDA2015")
+    assert reference["title"] == REPORT["title"]
+    assert reference["authors"] == [
+        {"first_name": "", "last_name": "", "organization": "Eisai Co., Ltd."}
+    ]
+    assert reference["publication_date"] == "2015"
+    assert reference.get("pmid") is None and reference.get("doi") is None
+    assert result.reference == "Created reference.json for PMDA2015"
+
+
+def test_the_reference_key_defaults_to_the_study_name(checkout, resolver):
+    result = create_study(
+        checkout,
+        "lenvatinib/PMDA2015",
+        pmid=None,
+        doi=None,
+        licence="closed",
+        access="private",
+        author=Author("ana"),
+        resolver=resolver,
+        **REPORT,
+    )
+    reference = json.loads(
+        (result.folder / "reference.json").read_text(encoding="utf-8")
+    )
+    assert reference["sid"] == "PMDA2015"
+
+
+def test_a_study_without_a_publication_needs_a_title(checkout, resolver):
+    with pytest.raises(NewStudyRefused, match="title"):
+        create_study(
+            checkout,
+            "lenvatinib/PMDA2015",
+            pmid=None,
+            doi=None,
+            licence="closed",
+            access="private",
+            author=Author("ana"),
+            resolver=resolver,
+            organizations=["Eisai Co., Ltd."],
+        )
+    assert not (checkout / "studies" / "lenvatinib").exists()
+
+
+def test_a_study_without_a_publication_needs_an_author_or_organization(
+    checkout, resolver
+):
+    with pytest.raises(NewStudyRefused, match="author or organization"):
+        create_study(
+            checkout,
+            "lenvatinib/PMDA2015",
+            pmid=None,
+            doi=None,
+            licence="closed",
+            access="private",
+            author=Author("ana"),
+            resolver=resolver,
+            title=REPORT["title"],
+        )
+    assert not (checkout / "studies" / "lenvatinib").exists()
+
+
+def test_a_reference_key_is_refused_beside_a_publication(checkout, resolver):
+    with pytest.raises(NewStudyRefused, match="PubMed ID or a DOI"):
+        new(checkout, resolver, reference_key="Smith2020", **REPORT)
+    assert_nothing_written(checkout)
+
+
+def test_new_command_creates_a_study_without_a_publication(
+    checkout, resolver, monkeypatch, capsys
+):
+    monkeypatch.chdir(checkout)
+    arguments = [
+        "new",
+        "lenvatinib/PMDA2015",
+        "--reference-key",
+        "PMDA2015",
+        "--title",
+        REPORT["title"],
+        "--organization",
+        "Eisai Co., Ltd.",
+        "--publication-date",
+        "2015",
+        "--user",
+        "ana",
+        "--no-issue",
+        "--licence",
+        "closed",
+        "--access",
+        "private",
+        "--offline",
+        "--format",
+        "json",
+    ]
+    assert main(arguments) == 0
+    output = json.loads(capsys.readouterr().out)
+    assert output["location"] == "lenvatinib/PMDA2015"
+    assert output["reference"] == "Created reference.json for PMDA2015"
+    assert output["paper"] == f"Eisai Co., Ltd. (2015) {REPORT['title']}"
+    assert is_v2_folder(checkout / "studies" / "lenvatinib" / "PMDA2015")

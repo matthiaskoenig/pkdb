@@ -741,6 +741,20 @@ def save_reference(folder, preview):
         atomic_json(folder / "reference.json", reference.model_dump(mode="json"))
 
 
+def create_manual_reference(folder, seed, resolver, *, sid):
+    """Write reference.json of a study without a PubMed ID or a DOI.
+
+    The study is an unpublished report, so no provider describes it: `sid` is
+    the reference key the curator chose and the seed carries the title, the
+    authors and the publication date.
+    """
+    folder = Path(folder)
+    revision = _file_digest(folder)
+    reference = resolver.resolve(seed, sid=str(sid), name=folder.resolve().name)
+    save_reference(folder, {"reference": reference, "revision": revision})
+    return f"Created reference.json for {sid}"
+
+
 def sync_reference(folder, resolver):
     """Create or replace reference.json when it does not describe the study's PMID.
 
