@@ -2,7 +2,7 @@
   "iri": "http://purl.obolibrary.org/obo/CHMO_0001109",
   "lang": "en",
   "description": [
-    "Mass spectrometry involving multiple mass-selection steps, with some form of fragmentation occurring between each stage. Sample ionisation is achieved by forcing a solution (usually in an organic solvent) of the sample through a small heated capillary (at a flow rate of 1–10 uL min-1) into an electric field to produce a very fine mist of positively charged droplets."
+    "Mass spectrometry involving multiple mass-selection steps, with some form of fragmentation occurring between each stage. Sample ionisation is achieved by forcing a solution (usually in an organic solvent) of the sample through a small heated capillary (at a flow rate of 1\u201310 uL min-1) into an electric field to produce a very fine mist of positively charged droplets."
   ],
   "synonyms": [
     "ES+ MS/MS",
@@ -28,7 +28,7 @@
   "in_subset": null,
   "obo_definition_citation": [
     {
-      "definition": "Mass spectrometry involving multiple mass-selection steps, with some form of fragmentation occurring between each stage. Sample ionisation is achieved by forcing a solution (usually in an organic solvent) of the sample through a small heated capillary (at a flow rate of 1–10 uL min-1) into an electric field to produce a very fine mist of positively charged droplets.",
+      "definition": "Mass spectrometry involving multiple mass-selection steps, with some form of fragmentation occurring between each stage. Sample ionisation is achieved by forcing a solution (usually in an organic solvent) of the sample through a small heated capillary (at a flow rate of 1\u201310 uL min-1) into an electric field to produce a very fine mist of positively charged droplets.",
       "oboXrefs": [
         {
           "database": null,

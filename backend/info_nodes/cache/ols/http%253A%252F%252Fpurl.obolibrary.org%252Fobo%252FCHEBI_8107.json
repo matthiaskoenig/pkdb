@@ -10,7 +10,16 @@
     "5,5-diphenylimidazolidine-2,4-dione",
     "5,5-diphenyltetrahydro-1H-2,4-imidazoledione",
     "DILANTIN",
+    "Dilabid",
+    "Dilantin-125",
+    "Dilantin-30",
+    "Epamin",
+    "Hydantol",
+    "Lepitoin",
+    "NSC-8722",
     "PHENTYTOIN",
+    "PHENYTOIN COMPONENT OF SM-88",
+    "Zentropil",
     "fenitoina",
     "phenytoin",
     "phenytoine",
@@ -34,8 +43,58 @@
       "pubmed:15246836",
       "pubmed:15744730",
       "pubmed:16303054",
+      "pubmed:1875341",
+      "pubmed:1992141",
+      "pubmed:2061925",
+      "pubmed:2170646",
+      "pubmed:2299648",
+      "pubmed:2308141",
+      "pubmed:2308142",
+      "pubmed:2579237",
+      "pubmed:2724297",
+      "pubmed:2724304",
+      "pubmed:2846842",
+      "pubmed:2891853",
+      "pubmed:2909750",
+      "pubmed:3016269",
+      "pubmed:3121857",
+      "pubmed:3336019",
+      "pubmed:3346877",
+      "pubmed:3361569",
+      "pubmed:3572976",
+      "pubmed:3572983",
+      "pubmed:3572984",
+      "pubmed:3599026",
+      "pubmed:3656350",
+      "pubmed:3735320",
+      "pubmed:3783589",
+      "pubmed:3783590",
+      "pubmed:3806565",
+      "pubmed:3820228",
+      "pubmed:3950916",
+      "pubmed:3989820",
+      "pubmed:4032429",
+      "pubmed:423197",
+      "pubmed:458826",
+      "pubmed:6094812",
+      "pubmed:6330354",
+      "pubmed:6620305",
+      "pubmed:6690687",
+      "pubmed:6716399",
+      "pubmed:6716402",
+      "pubmed:6737420",
+      "pubmed:6864737",
       "pubmed:7105825",
+      "pubmed:7205879",
+      "pubmed:7241510",
+      "pubmed:7265133",
+      "pubmed:7277391",
+      "pubmed:7392039",
       "pubmed:7602118",
+      "pubmed:833815",
+      "pubmed:833825",
+      "pubmed:845875",
+      "pubmed:915897",
       "pubmed:9186244",
       "reaxys:384532",
       "wikipedia.en:Phenytoin"
@@ -164,15 +223,315 @@
     },
     {
       "database": "pubmed",
+      "id": "1875341",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1875341/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1992141",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1992141/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2061925",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2061925/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2170646",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2170646/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2299648",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2299648/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2308141",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2308141/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2308142",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2308142/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2579237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2579237/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2724297",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2724297/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2724304",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2724304/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2846842",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2846842/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2891853",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2891853/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2909750",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2909750/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3016269",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3016269/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3121857",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3121857/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3336019",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3336019/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3346877",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3346877/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3361569",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3361569/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3572976",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3572976/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3572983",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3572983/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3572984",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3572984/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3599026",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3599026/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3656350",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3656350/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3735320",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3735320/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3783589",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3783589/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3783590",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3783590/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3806565",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3806565/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3820228",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3820228/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3950916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3950916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3989820",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3989820/"
+    },
+    {
+      "database": "pubmed",
+      "id": "4032429",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4032429/"
+    },
+    {
+      "database": "pubmed",
+      "id": "423197",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/423197/"
+    },
+    {
+      "database": "pubmed",
+      "id": "458826",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/458826/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6330354",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6330354/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6620305",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6620305/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6690687",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6690687/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6716399",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6716399/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6716402",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6716402/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6737420",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6737420/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6864737",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6864737/"
+    },
+    {
+      "database": "pubmed",
       "id": "7105825",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7105825/"
     },
     {
       "database": "pubmed",
+      "id": "7205879",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7205879/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7241510",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7241510/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7265133",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7265133/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7277391",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7277391/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7392039",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7392039/"
+    },
+    {
+      "database": "pubmed",
       "id": "7602118",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7602118/"
+    },
+    {
+      "database": "pubmed",
+      "id": "833815",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/833815/"
+    },
+    {
+      "database": "pubmed",
+      "id": "833825",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/833825/"
+    },
+    {
+      "database": "pubmed",
+      "id": "845875",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/845875/"
+    },
+    {
+      "database": "pubmed",
+      "id": "915897",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/915897/"
     },
     {
       "database": "pubmed",
@@ -286,7 +645,124 @@
       ]
     },
     {
+      "name": "Dilabid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dilantin-125",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dilantin-30",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Epamin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydantol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lepitoin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-8722",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "PHENTYTOIN",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "PHENYTOIN COMPONENT OF SM-88",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zentropil",
       "scope": "hasRelatedSynonym",
       "type": null,
       "xrefs": [

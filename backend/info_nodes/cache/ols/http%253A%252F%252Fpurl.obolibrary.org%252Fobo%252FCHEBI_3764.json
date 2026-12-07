@@ -11,9 +11,40 @@
     "1-(o-Chlorotrityl)imidazole",
     "1-[(2-chlorophenyl)(diphenyl)methyl]-1H-imidazole",
     "1-[(2-chlorophenyl)(diphenyl)methyl]-1H-imidazole",
+    "Abtrim",
+    "Actavall",
+    "BAY 5097",
+    "BAY-5097",
+    "Candiden",
+    "Canesten af",
+    "Canesten crm combi",
+    "Canesten internal",
+    "Canesten vc",
+    "Canesten",
+    "Clotrimazole component of lotrisone",
     "Clotrimazole",
+    "Fungederm",
+    "GNF-PF-3499",
+    "Gyne-lotrimin 3 combination pack",
+    "Gyne-lotrimin 3",
+    "Gyne-lotrimin combination pack",
+    "Gyne-lotrimin",
+    "Gynix",
     "Lotrimin (TN)",
-    "Mycelex (TN)"
+    "Masnoderm",
+    "Mycelex (TN)",
+    "Mycelex",
+    "Mycelex-7 combination pack",
+    "Mycelex-7",
+    "Mycelex-g",
+    "Mycil gold",
+    "NSC-257473",
+    "Privacom",
+    "SVT-15652",
+    "Trimysten",
+    "Trivagizole 3",
+    "Trivagizole",
+    "clotrimazol"
   ],
   "annotation": {
     "charge": [
@@ -28,8 +59,58 @@
       "kegg.drug:D00282",
       "lincs.smallmolecule:LSM-5341",
       "pdb-ccd:CL6",
+      "pubmed:10956200",
+      "pubmed:11297522",
+      "pubmed:11448232",
+      "pubmed:11728183",
+      "pubmed:11836020",
+      "pubmed:11961113",
+      "pubmed:12193012",
+      "pubmed:12235267",
+      "pubmed:12699389",
+      "pubmed:12773039",
+      "pubmed:1433223",
+      "pubmed:14521410",
+      "pubmed:14570758",
+      "pubmed:14698156",
+      "pubmed:14741287",
+      "pubmed:15055987",
+      "pubmed:15261267",
+      "pubmed:15646539",
+      "pubmed:15686890",
+      "pubmed:16464586",
+      "pubmed:16499319",
+      "pubmed:16680159",
+      "pubmed:16824761",
+      "pubmed:17129641",
+      "pubmed:17158937",
+      "pubmed:17189664",
+      "pubmed:17194716",
+      "pubmed:17200113",
+      "pubmed:17263523",
+      "pubmed:17337097",
+      "pubmed:17350734",
+      "pubmed:17447748",
+      "pubmed:17489580",
+      "pubmed:17493808",
+      "pubmed:17560783",
+      "pubmed:17620378",
       "pubmed:18728240",
       "pubmed:24892421",
+      "pubmed:2509636",
+      "pubmed:3302257",
+      "pubmed:3302258",
+      "pubmed:3309312",
+      "pubmed:3546691",
+      "pubmed:357722",
+      "pubmed:4020834",
+      "pubmed:6298430",
+      "pubmed:6834379",
+      "pubmed:6834396",
+      "pubmed:7310826",
+      "pubmed:8336342",
+      "pubmed:8632764",
+      "pubmed:8917702",
       "reaxys:622318",
       "wikipedia.en:Clotrimazole"
     ],
@@ -124,6 +205,222 @@
     },
     {
       "database": "pubmed",
+      "id": "10956200",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10956200/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11297522",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11297522/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11448232",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11448232/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11836020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11836020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11961113",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11961113/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12193012",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12193012/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12235267",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12235267/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12699389",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12699389/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12773039",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12773039/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1433223",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1433223/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14521410",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14521410/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14570758",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14570758/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14698156",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14698156/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14741287",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14741287/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15055987",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15055987/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15261267",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15261267/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15686890",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15686890/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16464586",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16464586/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16499319",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16499319/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16680159",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16680159/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16824761",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16824761/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17129641",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17129641/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17158937",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17158937/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17189664",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17189664/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17194716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17194716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17200113",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17200113/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17263523",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17263523/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17337097",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17337097/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17350734",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17350734/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17447748",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17447748/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17489580",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17489580/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17493808",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17493808/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17560783",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17560783/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17620378",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17620378/"
+    },
+    {
+      "database": "pubmed",
       "id": "18728240",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18728240/"
@@ -133,6 +430,90 @@
       "id": "24892421",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24892421/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2509636",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2509636/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3302257",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3302257/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3302258",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3302258/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3309312",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3309312/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3546691",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3546691/"
+    },
+    {
+      "database": "pubmed",
+      "id": "357722",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/357722/"
+    },
+    {
+      "database": "pubmed",
+      "id": "4020834",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4020834/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6298430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6298430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6834379",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6834379/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6834396",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6834396/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7310826",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7310826/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8336342",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8336342/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8632764",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8632764/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8917702",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8917702/"
     },
     {
       "database": "reaxys",
@@ -227,6 +608,149 @@
       ]
     },
     {
+      "name": "Abtrim",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Actavall",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BAY 5097",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BAY-5097",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Candiden",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Canesten af",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Canesten crm combi",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Canesten internal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Canesten vc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Canesten",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Clotrimazole component of lotrisone",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Clotrimazole",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -253,6 +777,97 @@
       ]
     },
     {
+      "name": "Fungederm",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "GNF-PF-3499",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Gyne-lotrimin 3 combination pack",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Gyne-lotrimin 3",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Gyne-lotrimin combination pack",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Gyne-lotrimin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Gynix",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Lotrimin (TN)",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -266,6 +881,19 @@
       ]
     },
     {
+      "name": "Masnoderm",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Mycelex (TN)",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -273,6 +901,162 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mycelex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mycelex-7 combination pack",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mycelex-7",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mycelex-g",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mycil gold",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-257473",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Privacom",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SVT-15652",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Trimysten",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Trivagizole 3",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Trivagizole",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "clotrimazol",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

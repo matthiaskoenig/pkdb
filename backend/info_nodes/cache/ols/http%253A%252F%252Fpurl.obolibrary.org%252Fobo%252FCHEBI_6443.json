@@ -2,7 +2,7 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_6443",
   "lang": "en",
   "description": [
-    "The (−)-enantiomer of norgestrel."
+    "The (\u2212)-enantiomer of norgestrel."
   ],
   "synonyms": [
     "(-)-13-ethyl-17-hydroxy-18,19-dinor-17alpha-pregn-4-en-20-yn-3-one",
@@ -21,18 +21,78 @@
     "17alpha-ethynyl-17beta-hydroxy-18a-homoestr-4-en-3-one",
     "18-Methyl-17-alpha-ethynyl-19-nortestosterone",
     "18-Methylnorethisterone",
+    "Athentia next",
+    "BAY86-5028",
     "D-(-)-norgestrel",
     "D-norgestrel",
+    "Emerres una",
+    "Emerres",
+    "Ezinelle",
+    "Fallback solo",
+    "Her style",
+    "Isteranda",
     "Jadelle",
+    "Jaydess",
+    "Kyleena",
+    "Levonelle one step",
     "Levonelle",
+    "Levonelle-2",
+    "Levonorgestrel component of afirmelle",
+    "Levonorgestrel component of alesse",
+    "Levonorgestrel component of altavera",
+    "Levonorgestrel component of aviane",
+    "Levonorgestrel component of balcoltra",
+    "Levonorgestrel component of climara pro",
+    "Levonorgestrel component of elifemme",
+    "Levonorgestrel component of enpresse",
+    "Levonorgestrel component of introvale",
+    "Levonorgestrel component of kurvelo",
+    "Levonorgestrel component of kyleena",
+    "Levonorgestrel component of lessina",
+    "Levonorgestrel component of levlite",
+    "Levonorgestrel component of levonest",
+    "Levonorgestrel component of levora",
+    "Levonorgestrel component of loseasonique",
+    "Levonorgestrel component of lybrel",
+    "Levonorgestrel component of marlissa",
+    "Levonorgestrel component of myzilra",
+    "Levonorgestrel component of nordette",
+    "Levonorgestrel component of opcicon one-step",
+    "Levonorgestrel component of orsythia",
+    "Levonorgestrel component of portia",
+    "Levonorgestrel component of preven",
+    "Levonorgestrel component of quartette",
+    "Levonorgestrel component of quasense",
+    "Levonorgestrel component of seasonale",
+    "Levonorgestrel component of seasonique",
+    "Levonorgestrel component of setlakin",
+    "Levonorgestrel component of triphasil",
+    "Levonorgestrel component of trivora",
+    "Levonorgestrel component of twirla",
+    "Levonorgestrel component of tyblume",
+    "Levonorgestrel component of vienva",
     "Levonova",
+    "Levosert",
+    "Liletta",
     "Microlut",
     "Microluton",
     "Microval",
     "Mirena",
+    "NSC-744007",
     "NorLevo",
+    "Norgeston",
+    "Norgestrel (-)-form",
+    "Norgestrel, (-)-",
+    "Norplant ii",
+    "Norplant",
+    "Opcicon one-step",
     "Plan B",
+    "Plan b one-step",
     "Postinor",
+    "Postinor-2",
+    "Skyla",
+    "Upostelle",
+    "WY-5104",
     "d(-)-norgestrel",
     "levonorgestrel",
     "levonorgestrelum"
@@ -54,17 +114,28 @@
       "patent:US3959322",
       "pdb-ccd:NOG",
       "pubmed:12042264",
+      "pubmed:15646539",
+      "pubmed:16472241",
       "pubmed:16860047",
+      "pubmed:17870541",
+      "pubmed:18426954",
+      "pubmed:20022146",
+      "pubmed:22194678",
+      "pubmed:23956101",
       "pubmed:26353967",
+      "pubmed:26948801",
       "pubmed:3400986",
       "pubmed:35039074",
+      "pubmed:35797110",
       "pubmed:36044657",
       "pubmed:36096186",
       "pubmed:3660438",
+      "pubmed:37468498",
       "pubmed:37648421",
       "pubmed:37691755",
       "pubmed:38128094",
       "pubmed:38289806",
+      "pubmed:38318365",
       "pubmed:38836931",
       "pubmed:4031432",
       "pubmed:7188238",
@@ -72,6 +143,7 @@
       "pubmed:720077",
       "pubmed:808983",
       "pubmed:8200219",
+      "pubmed:926114",
       "pubmed:975814",
       "wikipedia.en:Levonorgestrel"
     ],
@@ -194,15 +266,63 @@
     },
     {
       "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
       "id": "16860047",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16860047/"
     },
     {
       "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20022146",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20022146/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
+    },
+    {
+      "database": "pubmed",
       "id": "26353967",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/26353967/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
     },
     {
       "database": "pubmed",
@@ -215,6 +335,12 @@
       "id": "35039074",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/35039074/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35797110",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35797110/"
     },
     {
       "database": "pubmed",
@@ -233,6 +359,12 @@
       "id": "3660438",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/3660438/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
     },
     {
       "database": "pubmed",
@@ -257,6 +389,12 @@
       "id": "38289806",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/38289806/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
     },
     {
       "database": "pubmed",
@@ -299,6 +437,12 @@
       "id": "8200219",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/8200219/"
+    },
+    {
+      "database": "pubmed",
+      "id": "926114",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/926114/"
     },
     {
       "database": "pubmed",
@@ -523,6 +667,32 @@
       ]
     },
     {
+      "name": "Athentia next",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BAY86-5028",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "D-(-)-norgestrel",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -549,6 +719,84 @@
       ]
     },
     {
+      "name": "Emerres una",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Emerres",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ezinelle",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fallback solo",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Her style",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isteranda",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Jadelle",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -556,6 +804,45 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Jaydess",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kyleena",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonelle one step",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -575,6 +862,461 @@
       ]
     },
     {
+      "name": "Levonelle-2",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of afirmelle",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of alesse",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of altavera",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of aviane",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of balcoltra",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of climara pro",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of elifemme",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of enpresse",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of introvale",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of kurvelo",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of kyleena",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of lessina",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of levlite",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of levonest",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of levora",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of loseasonique",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of lybrel",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of marlissa",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of myzilra",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of nordette",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of opcicon one-step",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of orsythia",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of portia",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of preven",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of quartette",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of quasense",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of seasonale",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of seasonique",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of setlakin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of triphasil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of trivora",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of twirla",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of tyblume",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levonorgestrel component of vienva",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Levonova",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -582,6 +1324,32 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Levosert",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Liletta",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -640,6 +1408,19 @@
       ]
     },
     {
+      "name": "NSC-744007",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "NorLevo",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -647,6 +1428,84 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Norgeston",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Norgestrel (-)-form",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Norgestrel, (-)-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Norplant ii",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Norplant",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Opcicon one-step",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -666,6 +1525,19 @@
       ]
     },
     {
+      "name": "Plan b one-step",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Postinor",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -673,6 +1545,58 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Postinor-2",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Skyla",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Upostelle",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "WY-5104",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

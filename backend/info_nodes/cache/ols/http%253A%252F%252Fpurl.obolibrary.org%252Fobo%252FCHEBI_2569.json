@@ -6,10 +6,13 @@
   ],
   "synonyms": [
     "Alfentanyl",
+    "IDS-NA-014",
     "N-(1-(2-(4-Ethyl-5-oxo-2-tetrazolin-1-yl)ethyl)-4-(methoxymethyl)-4-piperidyl)propionanilide",
     "N-{1-[2-(4-ethyl-5-oxo-4,5-dihydro-1H-tetrazol-1-yl)ethyl]-4-(methoxymethyl)piperidin-4-yl}-N-phenylpropanamide",
     "N-{1-[2-(4-ethyl-5-oxo-4,5-dihydro-1H-tetrazol-1-yl)ethyl]-4-(methoxymethyl)piperidin-4-yl}-N-phenylpropanamide",
+    "R-39209-",
     "alfentanil",
+    "alfentanilo",
     "alfentanilum"
   ],
   "annotation": {
@@ -27,9 +30,35 @@
       "patent:US2014005223",
       "patent:US4167574",
       "pubmed:11240593",
+      "pubmed:11384238",
+      "pubmed:11964599",
       "pubmed:11999595",
+      "pubmed:14971904",
+      "pubmed:15658873",
+      "pubmed:15920768",
+      "pubmed:16472241",
       "pubmed:16621415",
+      "pubmed:17544548",
+      "pubmed:18285471",
+      "pubmed:18426954",
+      "pubmed:1847432",
+      "pubmed:18834112",
+      "pubmed:19445515",
+      "pubmed:20020916",
+      "pubmed:20070106",
+      "pubmed:20185316",
+      "pubmed:2066993",
+      "pubmed:20829430",
+      "pubmed:21458999",
+      "pubmed:2170652",
+      "pubmed:22194678",
       "pubmed:23446076",
+      "pubmed:2585442",
+      "pubmed:26948801",
+      "pubmed:2709383",
+      "pubmed:2878076",
+      "pubmed:31391893",
+      "pubmed:38781921",
       "reaxys:1188293",
       "wikipedia.en:Alfentanil"
     ],
@@ -136,9 +165,45 @@
     },
     {
       "database": "pubmed",
+      "id": "11384238",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11384238/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11964599",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11964599/"
+    },
+    {
+      "database": "pubmed",
       "id": "11999595",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11999595/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15658873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15658873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15920768",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15920768/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
     },
     {
       "database": "pubmed",
@@ -148,9 +213,129 @@
     },
     {
       "database": "pubmed",
+      "id": "17544548",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17544548/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18285471",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18285471/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1847432",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1847432/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19445515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19445515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2066993",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2066993/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20829430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20829430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21458999",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21458999/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2170652",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2170652/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
       "id": "23446076",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23446076/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2585442",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2585442/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2709383",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2709383/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2878076",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2878076/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31391893",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31391893/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38781921",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38781921/"
     },
     {
       "database": "reaxys",
@@ -193,6 +378,19 @@
       ]
     },
     {
+      "name": "IDS-NA-014",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "N-(1-(2-(4-Ethyl-5-oxo-2-tetrazolin-1-yl)ethyl)-4-(methoxymethyl)-4-piperidyl)propionanilide",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -219,6 +417,19 @@
       ]
     },
     {
+      "name": "R-39209-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "alfentanil",
       "scope": "hasRelatedSynonym",
       "type": "INN",
@@ -226,6 +437,19 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "alfentanilo",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

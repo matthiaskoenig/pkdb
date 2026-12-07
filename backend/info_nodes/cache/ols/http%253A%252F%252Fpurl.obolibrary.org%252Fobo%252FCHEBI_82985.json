@@ -7,12 +7,17 @@
   "synonyms": [
     "(3R,5R)-7-[(1S,2S,6R,8S,8aR)-2,6-dimethyl-8-{[(2S)-2-methylbutanoyl]oxy}-1,2,6,7,8,8a-hexahydronaphthalen-1-yl]-3,5-dihydroxyheptanoic acid",
     "(3R,5R)-7-[(1S,2S,6R,8S,8aR)-2,6-dimethyl-8-{[(2S)-2-methylbutanoyl]oxy}-1,2,6,7,8,8a-hexahydronaphthalen-1-yl]-3,5-dihydroxyheptanoic acid",
+    "Hydroxyacid lovastatin",
     "L 154819",
     "L-154819",
     "Lovastatin acid",
     "MK 819",
+    "MK-819",
     "MSD 803 acid",
-    "Monacolinic K acid"
+    "MSD-803 ACID",
+    "Mevinolinic acid",
+    "Monacolinic K acid",
+    "lovastatin acid"
   ],
   "annotation": {
     "charge": [
@@ -25,12 +30,14 @@
       "pubmed:12369143",
       "pubmed:12434405",
       "pubmed:12927388",
+      "pubmed:15616150",
       "pubmed:19530726",
       "pubmed:22995742",
       "pubmed:23227093",
       "pubmed:23352857",
       "pubmed:24534845",
       "pubmed:24990555",
+      "pubmed:36566630",
       "pubmed:3988710",
       "pubmed:6665743",
       "pubmed:9050262",
@@ -116,6 +123,12 @@
     },
     {
       "database": "pubmed",
+      "id": "15616150",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15616150/"
+    },
+    {
+      "database": "pubmed",
       "id": "19530726",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19530726/"
@@ -149,6 +162,12 @@
       "id": "24990555",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24990555/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36566630",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36566630/"
     },
     {
       "database": "pubmed",
@@ -209,6 +228,19 @@
       ]
     },
     {
+      "name": "Hydroxyacid lovastatin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "L 154819",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -261,6 +293,19 @@
       ]
     },
     {
+      "name": "MK-819",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "MSD 803 acid",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -274,6 +319,32 @@
       ]
     },
     {
+      "name": "MSD-803 ACID",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mevinolinic acid",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Monacolinic K acid",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -281,6 +352,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "lovastatin acid",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

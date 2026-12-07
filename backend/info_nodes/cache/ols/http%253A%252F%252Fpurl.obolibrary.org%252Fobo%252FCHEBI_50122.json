@@ -6,7 +6,16 @@
     "5-((4-(2-(methyl-2-pyridinylamino)ethoxy)phenyl)methyl)-2,4-thiazolidinedione",
     "5-(4-{2-[methyl(pyridin-2-yl)amino]ethoxy}benzyl)-1,3-thiazolidine-2,4-dione",
     "5-(4-{2-[methyl(pyridin-2-yl)amino]ethoxy}benzyl)-1,3-thiazolidine-2,4-dione",
+    "Avandamet",
+    "Avandaryl",
     "BRL-49653",
+    "Gaudil",
+    "NSC-758698",
+    "Nyracta",
+    "Rezult",
+    "Rosvel",
+    "TDZ-01",
+    "Venvia",
     "rosiglitazona",
     "rosiglitazone",
     "rosiglitazonum"
@@ -23,12 +32,62 @@
       "lincs.smallmolecule:LSM-1949",
       "patent:EP306228",
       "patent:US5002953",
+      "pubmed:10411477",
+      "pubmed:10612594",
+      "pubmed:10691680",
+      "pubmed:10956213",
+      "pubmed:11405642",
+      "pubmed:11472221",
+      "pubmed:11720854",
+      "pubmed:11831892",
+      "pubmed:12482434",
+      "pubmed:12617924",
+      "pubmed:12657263",
+      "pubmed:12672231",
+      "pubmed:12729668",
+      "pubmed:12824034",
+      "pubmed:12873517",
+      "pubmed:12954061",
+      "pubmed:14505644",
+      "pubmed:14505666",
+      "pubmed:14584939",
+      "pubmed:14695833",
+      "pubmed:14977862",
+      "pubmed:15163205",
+      "pubmed:15177462",
+      "pubmed:15293980",
+      "pubmed:15582409",
+      "pubmed:15603954",
+      "pubmed:15646539",
+      "pubmed:15686904",
+      "pubmed:15713415",
+      "pubmed:15745794",
+      "pubmed:15771468",
+      "pubmed:15801817",
+      "pubmed:15863293",
+      "pubmed:15953723",
+      "pubmed:15974597",
+      "pubmed:16107150",
+      "pubmed:16137885",
+      "pubmed:16153845",
+      "pubmed:16300944",
+      "pubmed:16366601",
+      "pubmed:16451087",
+      "pubmed:16931002",
+      "pubmed:16973358",
+      "pubmed:17005394",
+      "pubmed:17010604",
+      "pubmed:17034149",
       "pubmed:17259370",
       "pubmed:30225267",
       "pubmed:31936729",
       "pubmed:32234642",
       "pubmed:33650786",
       "pubmed:33746608",
+      "pubmed:7966158",
+      "pubmed:8576907",
+      "pubmed:9572887",
+      "pubmed:9836620",
       "wikipedia.en:Rosiglitazone"
     ],
     "generalized_empirical_formula": [
@@ -116,6 +175,282 @@
     },
     {
       "database": "pubmed",
+      "id": "10411477",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10411477/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10612594",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10612594/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10691680",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10691680/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10956213",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10956213/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11405642",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11405642/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11472221",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11472221/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11720854",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11720854/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11831892",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11831892/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12482434",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12482434/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12617924",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12617924/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12657263",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12657263/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12672231",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12672231/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12729668",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12729668/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12824034",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12824034/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12873517",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12873517/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12954061",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12954061/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14505644",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14505644/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14505666",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14505666/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14584939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14584939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14695833",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14695833/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14977862",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14977862/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15163205",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15163205/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15177462",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15177462/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15293980",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15293980/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15582409",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15582409/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15603954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15603954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15686904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15686904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15713415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15713415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15745794",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15745794/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15771468",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15771468/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15801817",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15801817/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15863293",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15863293/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15953723",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15953723/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15974597",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15974597/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16107150",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16107150/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16137885",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16137885/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16153845",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16153845/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16300944",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16300944/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16366601",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16366601/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16451087",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16451087/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16931002",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16931002/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16973358",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16973358/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17005394",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17005394/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17010604",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17010604/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17034149",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17034149/"
+    },
+    {
+      "database": "pubmed",
       "id": "17259370",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17259370/"
@@ -149,6 +484,30 @@
       "id": "33746608",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33746608/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7966158",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7966158/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8576907",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8576907/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9572887",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9572887/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9836620",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9836620/"
     },
     {
       "database": "wikipedia.en",
@@ -198,6 +557,32 @@
       ]
     },
     {
+      "name": "Avandamet",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Avandaryl",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "BRL-49653",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -205,6 +590,97 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Gaudil",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-758698",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nyracta",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rezult",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rosvel",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "TDZ-01",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Venvia",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

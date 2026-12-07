@@ -16,6 +16,7 @@
     "N-[imino(phosphonoamino)methyl]-N-methylglycine",
     "N-phosphocreatine",
     "Phosphocreatine",
+    "fosfocreatine",
     "phosphorylcreatine",
     "{[imino(phosphonoamino)methyl](methyl)amino}acetic acid"
   ],
@@ -34,6 +35,7 @@
       "pubmed:13772879",
       "pubmed:13881337",
       "pubmed:14421251",
+      "pubmed:24373842",
       "pubmed:5879486",
       "reaxys:1797096",
       "wikipedia.en:Phosphocreatine"
@@ -144,6 +146,12 @@
       "id": "14421251",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14421251/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24373842",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24373842/"
     },
     {
       "database": "pubmed",
@@ -303,6 +311,19 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "fosfocreatine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

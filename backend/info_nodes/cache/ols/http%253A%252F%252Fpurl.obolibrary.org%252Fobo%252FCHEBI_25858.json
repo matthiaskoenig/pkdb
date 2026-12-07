@@ -10,8 +10,11 @@
     "1,7-dimethyl-3,7-dihydro-1H-purine-2,6-dione",
     "1,7-dimethylxanthine",
     "3,7-Dihydro-1,7-dimethyl-1H-purine-2,6-dione",
+    "NSC-400018",
     "Paraxanthine",
-    "p-Xanthine"
+    "Paraxanthine(72%)",
+    "p-Xanthine",
+    "paraxanthine"
   ],
   "annotation": {
     "charge": [
@@ -31,6 +34,7 @@
       "pubmed:1128545",
       "pubmed:12110375",
       "pubmed:16870158",
+      "pubmed:17417631",
       "pubmed:17655324",
       "pubmed:18621927",
       "pubmed:20004571",
@@ -38,11 +42,13 @@
       "pubmed:20853468",
       "pubmed:21380987",
       "pubmed:22770225",
+      "pubmed:23571415",
       "pubmed:2882985",
       "pubmed:3371146",
       "pubmed:3798364",
       "pubmed:7920690",
       "pubmed:7977734",
+      "pubmed:8230124",
       "pubmed:8529334",
       "pubmed:9920286",
       "reaxys:197907",
@@ -172,6 +178,12 @@
     },
     {
       "database": "pubmed",
+      "id": "17417631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17417631/"
+    },
+    {
+      "database": "pubmed",
       "id": "17655324",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17655324/"
@@ -214,6 +226,12 @@
     },
     {
       "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
       "id": "2882985",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/2882985/"
@@ -241,6 +259,12 @@
       "id": "7977734",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7977734/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8230124",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8230124/"
     },
     {
       "database": "pubmed",
@@ -334,6 +358,19 @@
       ]
     },
     {
+      "name": "NSC-400018",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Paraxanthine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -347,6 +384,19 @@
       ]
     },
     {
+      "name": "Paraxanthine(72%)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "p-Xanthine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -354,6 +404,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "paraxanthine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

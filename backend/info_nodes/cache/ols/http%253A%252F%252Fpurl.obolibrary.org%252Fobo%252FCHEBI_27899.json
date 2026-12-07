@@ -11,15 +11,23 @@
     "(SP-4-2)-diamminedichloroplatinum",
     "Briplatin",
     "CDDP",
+    "CISPLATIN COMPONENT OF INT-230-6",
+    "CISPLATIN COMPONENT OF INT230-6",
+    "Cis-diamminedichloroplatinum ii",
+    "Cis-platinum ii",
     "Cismaplat",
     "Cisplatin",
+    "Fauldiscipla",
     "Lederplatin",
+    "Liplacis",
+    "NSC-119875",
     "Neoplatin",
     "Peyrone's chloride",
     "Peyrone's salt",
     "Platamine",
     "Platinex",
     "Platinol",
+    "Platinol-aq",
     "Randa",
     "[PtCl2(NH3)2]",
     "cis-DDP",
@@ -57,13 +65,63 @@
       "pubmed:12537968",
       "pubmed:12831510",
       "pubmed:12935404",
+      "pubmed:1335074",
+      "pubmed:1501223",
+      "pubmed:1527784",
       "pubmed:16327988",
       "pubmed:18472761",
       "pubmed:1855275",
+      "pubmed:1992134",
+      "pubmed:1992142",
+      "pubmed:1995911",
+      "pubmed:2002471",
+      "pubmed:2066987",
+      "pubmed:2231598",
+      "pubmed:2296007",
+      "pubmed:2329559",
       "pubmed:23554447",
       "pubmed:23604226",
       "pubmed:23651576",
+      "pubmed:2374143",
+      "pubmed:2374144",
+      "pubmed:2391694",
+      "pubmed:2671371",
+      "pubmed:2704024",
+      "pubmed:2754720",
+      "pubmed:2795596",
       "pubmed:28494534",
+      "pubmed:2909724",
+      "pubmed:2909734",
+      "pubmed:3336035",
+      "pubmed:3560163",
+      "pubmed:3612684",
+      "pubmed:3701784",
+      "pubmed:6330359",
+      "pubmed:6481764",
+      "pubmed:6538600",
+      "pubmed:6685770",
+      "pubmed:6699880",
+      "pubmed:6991694",
+      "pubmed:7241508",
+      "pubmed:7562909",
+      "pubmed:7636864",
+      "pubmed:7783142",
+      "pubmed:8064793",
+      "pubmed:8182706",
+      "pubmed:8254608",
+      "pubmed:8258835",
+      "pubmed:8474104",
+      "pubmed:8544183",
+      "pubmed:8831755",
+      "pubmed:8978849",
+      "pubmed:9016335",
+      "pubmed:9046342",
+      "pubmed:9089330",
+      "pubmed:9357517",
+      "pubmed:9554873",
+      "pubmed:9822542",
+      "pubmed:9873620",
+      "pubmed:9873694",
       "reaxys:11324567",
       "wikipedia.en:Cisplatin"
     ],
@@ -198,6 +256,24 @@
     },
     {
       "database": "pubmed",
+      "id": "1335074",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1335074/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1501223",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1501223/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1527784",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1527784/"
+    },
+    {
+      "database": "pubmed",
       "id": "16327988",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16327988/"
@@ -213,6 +289,54 @@
       "id": "1855275",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/1855275/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1992134",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1992134/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1992142",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1992142/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1995911",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1995911/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2002471",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2002471/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2066987",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2066987/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2231598",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2231598/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2296007",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2296007/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2329559",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2329559/"
     },
     {
       "database": "pubmed",
@@ -234,9 +358,243 @@
     },
     {
       "database": "pubmed",
+      "id": "2374143",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2374143/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2374144",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2374144/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2391694",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2391694/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2671371",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2671371/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2704024",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2704024/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2754720",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2754720/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2795596",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2795596/"
+    },
+    {
+      "database": "pubmed",
       "id": "28494534",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/28494534/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2909724",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2909724/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2909734",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2909734/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3336035",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3336035/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3560163",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3560163/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3612684",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3612684/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3701784",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3701784/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6330359",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6330359/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6481764",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6481764/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6538600",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6538600/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6685770",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6685770/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6699880",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6699880/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6991694",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6991694/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7241508",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7241508/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7562909",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7562909/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7636864",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7636864/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7783142",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7783142/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8064793",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8064793/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8182706",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8182706/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8254608",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8254608/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8258835",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8258835/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8474104",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8474104/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8544183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8544183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8831755",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8831755/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8978849",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8978849/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9016335",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9016335/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9046342",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9046342/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9089330",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9089330/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9357517",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9357517/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9554873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9554873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9822542",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9822542/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873620",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873620/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873694",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873694/"
     },
     {
       "database": "reaxys",
@@ -357,6 +715,58 @@
       ]
     },
     {
+      "name": "CISPLATIN COMPONENT OF INT-230-6",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "CISPLATIN COMPONENT OF INT230-6",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cis-diamminedichloroplatinum ii",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cis-platinum ii",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Cismaplat",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -383,6 +793,19 @@
       ]
     },
     {
+      "name": "Fauldiscipla",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Lederplatin",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -390,6 +813,32 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Liplacis",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-119875",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -468,6 +917,19 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Platinol-aq",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

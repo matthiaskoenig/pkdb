@@ -2,13 +2,14 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_3001",
   "lang": "en",
   "description": [
-    "A 17α-hydroxy steroid that is prednisolone in which the hydrogens at the 9α and 16β positions are substituted by a chlorine and a methyl group, respectively."
+    "A 17\u03b1-hydroxy steroid that is prednisolone in which the hydrogens at the 9\u03b1 and 16\u03b2 positions are substituted by a chlorine and a methyl group, respectively."
   ],
   "synonyms": [
     "(11beta,16beta)-9-chloro-11,17,21-trihydroxy-16-methylpregna-1,4-diene-3,20-dione",
     "(11beta,16beta)-9-chloro-11,17,21-trihydroxy-16-methylpregna-1,4-diene-3,20-dione",
     "9-chloro-11beta,17,21-trihydroxy-16beta-methylpregna-1,4-diene-3,20-dione",
     "9alpha-chloro-16beta-methylprednisolone",
+    "Beclometason",
     "Beclomethasone",
     "beclometasona",
     "beclometasone",
@@ -24,6 +25,17 @@
       "kegg.compound:C06842",
       "kegg.drug:D07495",
       "patent:GB912378",
+      "pubmed:15646539",
+      "pubmed:16472241",
+      "pubmed:17417631",
+      "pubmed:18834112",
+      "pubmed:19734910",
+      "pubmed:20185316",
+      "pubmed:22194678",
+      "pubmed:22931300",
+      "pubmed:22961681",
+      "pubmed:24799086",
+      "pubmed:37468498",
       "reaxys:5640546"
     ],
     "generalized_empirical_formula": [
@@ -98,6 +110,72 @@
       "url": "https://www.google.com/patents/GB912378"
     },
     {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17417631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17417631/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19734910",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19734910/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22931300",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22931300/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24799086",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24799086/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
       "database": "reaxys",
       "id": "5640546",
       "description": "reaxys",
@@ -152,6 +230,19 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Beclometason",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

@@ -9,6 +9,9 @@
     "(2,1-beta-D-fructosyl)n",
     "(2->1)-beta-D-fructofuranan",
     "(2->1)-beta-D-fructofuranan",
+    "Chicory root inulin",
+    "Inulin and sodium chloride",
+    "Inulin component of iqp-ae-103",
     "Inulin"
   ],
   "annotation": {
@@ -157,6 +160,45 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Chicory root inulin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Inulin and sodium chloride",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Inulin component of iqp-ae-103",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

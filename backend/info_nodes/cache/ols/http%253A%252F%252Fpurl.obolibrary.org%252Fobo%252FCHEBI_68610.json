@@ -8,9 +8,22 @@
     "(R)-8-(3-aminopiperidin-1-yl)-7-but-2-ynyl-3-methyl-1-(4-methylquinazolin-2-ylmethyl)-3,7-dihydro-purine-2,6-dione",
     "8-[(3R)-3-aminopiperidin-1-yl]-7-(but-2-yn-1-yl)-3-methyl-1-[(4-methylquinazolin-2-yl)methyl]-3,7-dihydro-1H-purine-2,6-dione",
     "8-[(3R)-3-aminopiperidin-1-yl]-7-(but-2-yn-1-yl)-3-methyl-1-[(4-methylquinazolin-2-yl)methyl]-3,7-dihydro-1H-purine-2,6-dione",
+    "BI 1356 BS",
     "BI 1356",
+    "BI-1356-BS",
+    "BI-1356BS",
+    "BI1356",
+    "BS 1356 BS",
+    "BS-1356-BS",
+    "Linagliptin component of glyxambi",
+    "Linagliptin component of jentadueto",
+    "Linagliptin component of trijardy xr",
     "Tradjenta",
-    "linagliptin"
+    "Trajenta",
+    "Trazenta",
+    "linagliptin",
+    "linagliptina",
+    "linagliptine"
   ],
   "annotation": {
     "charge": [
@@ -28,6 +41,8 @@
       "patent:WO2009022008",
       "patent:WO2010072776",
       "pdb-ccd:356",
+      "pubmed:18052023",
+      "pubmed:18485703",
       "pubmed:19476474",
       "pubmed:19552619",
       "pubmed:19732457",
@@ -62,6 +77,7 @@
       "pubmed:21752782",
       "pubmed:21781152",
       "pubmed:21803422",
+      "pubmed:21865048",
       "pubmed:21883034",
       "pubmed:21913883",
       "pubmed:21916836",
@@ -97,11 +113,30 @@
       "pubmed:22879795",
       "pubmed:22913735",
       "pubmed:22926098",
+      "pubmed:22938786",
       "pubmed:22939034",
       "pubmed:22974280",
       "pubmed:22986920",
       "pubmed:22997980",
       "pubmed:23033241",
+      "pubmed:23073734",
+      "pubmed:23623674",
+      "pubmed:24099035",
+      "pubmed:24617858",
+      "pubmed:24900696",
+      "pubmed:27190600",
+      "pubmed:27438064",
+      "pubmed:28826083",
+      "pubmed:29609120",
+      "pubmed:30074791",
+      "pubmed:31812034",
+      "pubmed:31926470",
+      "pubmed:33243532",
+      "pubmed:34428715",
+      "pubmed:36209967",
+      "pubmed:37468498",
+      "pubmed:37647598",
+      "pubmed:38704940",
       "reaxys:11300181",
       "wikipedia.en:Linagliptin"
     ],
@@ -211,6 +246,18 @@
       "id": "356",
       "description": "pdb-ccd",
       "url": null
+    },
+    {
+      "database": "pubmed",
+      "id": "18052023",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18052023/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18485703",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18485703/"
     },
     {
       "database": "pubmed",
@@ -415,6 +462,12 @@
       "id": "21803422",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21803422/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21865048",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21865048/"
     },
     {
       "database": "pubmed",
@@ -628,6 +681,12 @@
     },
     {
       "database": "pubmed",
+      "id": "22938786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22938786/"
+    },
+    {
+      "database": "pubmed",
       "id": "22939034",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22939034/"
@@ -655,6 +714,114 @@
       "id": "23033241",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23033241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23073734",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23073734/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23623674",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23623674/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24099035",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24099035/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24617858",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24617858/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24900696",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24900696/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27190600",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27190600/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27438064",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27438064/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28826083",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28826083/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29609120",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29609120/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30074791",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30074791/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31812034",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31812034/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31926470",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31926470/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33243532",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33243532/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34428715",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34428715/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36209967",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36209967/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37647598",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37647598/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38704940",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38704940/"
     },
     {
       "database": "reaxys",
@@ -710,6 +877,19 @@
       ]
     },
     {
+      "name": "BI 1356 BS",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "BI 1356",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -717,6 +897,110 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BI-1356-BS",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BI-1356BS",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BI1356",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BS 1356 BS",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BS-1356-BS",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Linagliptin component of glyxambi",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Linagliptin component of jentadueto",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Linagliptin component of trijardy xr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -736,6 +1020,32 @@
       ]
     },
     {
+      "name": "Trajenta",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Trazenta",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "linagliptin",
       "scope": "hasRelatedSynonym",
       "type": "INN",
@@ -743,6 +1053,32 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "linagliptina",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "linagliptine",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

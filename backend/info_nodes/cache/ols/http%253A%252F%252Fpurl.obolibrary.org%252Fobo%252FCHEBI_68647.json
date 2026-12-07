@@ -7,7 +7,13 @@
   "synonyms": [
     "4-[4-({[4-chloro-3-(trifluoromethyl)phenyl]carbamoyl}amino)-3-fluorophenoxy]-N-methylpyridine-2-carboxamide",
     "4-[4-({[4-chloro-3-(trifluoromethyl)phenyl]carbamoyl}amino)-3-fluorophenoxy]-N-methylpyridine-2-carboxamide",
+    "BAY 73-4506 monohydrate",
     "BAY 73-4506",
+    "BAY-73-4506 MONOHYDRATE",
+    "BAY-73-4506",
+    "BAY-734506 MONOHYDRATE",
+    "BAY-734506",
+    "Regorafenib anhydrous",
     "Regorafenibum",
     "regorafenib",
     "regorafenibum"
@@ -36,6 +42,7 @@
       "pubmed:21170960",
       "pubmed:21419931",
       "pubmed:21752724",
+      "pubmed:22222036",
       "pubmed:22421192",
       "pubmed:22568966",
       "pubmed:22577890",
@@ -45,6 +52,39 @@
       "pubmed:22777740",
       "pubmed:22785409",
       "pubmed:22959186",
+      "pubmed:23726028",
+      "pubmed:25790278",
+      "pubmed:26254279",
+      "pubmed:27010810",
+      "pubmed:28991465",
+      "pubmed:29191878",
+      "pubmed:30204441",
+      "pubmed:30774864",
+      "pubmed:30826508",
+      "pubmed:31158755",
+      "pubmed:31191862",
+      "pubmed:31284081",
+      "pubmed:31306818",
+      "pubmed:31364850",
+      "pubmed:31721578",
+      "pubmed:31931338",
+      "pubmed:32731184",
+      "pubmed:33539089",
+      "pubmed:34060847",
+      "pubmed:34402300",
+      "pubmed:35305461",
+      "pubmed:35434624",
+      "pubmed:35483322",
+      "pubmed:35763868",
+      "pubmed:36728508",
+      "pubmed:37285684",
+      "pubmed:37429211",
+      "pubmed:37468498",
+      "pubmed:37657268",
+      "pubmed:37857324",
+      "pubmed:37944387",
+      "pubmed:38157838",
+      "pubmed:39026631",
       "reaxys:14359949",
       "wikipedia.en:Regorafenib"
     ],
@@ -205,6 +245,12 @@
     },
     {
       "database": "pubmed",
+      "id": "22222036",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22222036/"
+    },
+    {
+      "database": "pubmed",
       "id": "22421192",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22421192/"
@@ -258,6 +304,204 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/22959186/"
     },
     {
+      "database": "pubmed",
+      "id": "23726028",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23726028/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25790278",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25790278/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26254279",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26254279/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27010810",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27010810/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28991465",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28991465/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29191878",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29191878/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30204441",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30204441/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30774864",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30774864/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30826508",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30826508/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31158755",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31158755/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31191862",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31191862/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31284081",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31284081/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31306818",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31306818/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31364850",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31364850/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31721578",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31721578/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31931338",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31931338/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32731184",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32731184/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33539089",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33539089/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34060847",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34060847/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34402300",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34402300/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35305461",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35305461/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35434624",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35434624/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35483322",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35483322/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35763868",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35763868/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36728508",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36728508/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37285684",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37285684/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37429211",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37429211/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37657268",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37657268/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37857324",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37857324/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37944387",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37944387/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38157838",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38157838/"
+    },
+    {
+      "database": "pubmed",
+      "id": "39026631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39026631/"
+    },
+    {
       "database": "reaxys",
       "id": "14359949",
       "description": "reaxys",
@@ -298,6 +542,19 @@
       ]
     },
     {
+      "name": "BAY 73-4506 monohydrate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "BAY 73-4506",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -305,6 +562,71 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BAY-73-4506 MONOHYDRATE",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BAY-73-4506",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BAY-734506 MONOHYDRATE",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BAY-734506",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Regorafenib anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

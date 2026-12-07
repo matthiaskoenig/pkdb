@@ -8,6 +8,8 @@
     "5-ethyl-3-methyl-5-phenylimidazolidine-2,4-dione",
     "5-ethyl-3-methyl-5-phenylimidazolidine-2,4-dione",
     "DL-Mephenytoin",
+    "Mesantoin",
+    "NSC-34652",
     "mefenitoina",
     "mephenytoin",
     "mephenytoine",
@@ -25,9 +27,29 @@
       "kegg.drug:D00375",
       "lincs.smallmolecule:LSM-1852",
       "pubmed:11422005",
+      "pubmed:12873507",
       "pubmed:15282764",
+      "pubmed:18834112",
+      "pubmed:20014752",
+      "pubmed:20185316",
+      "pubmed:2061925",
+      "pubmed:22194678",
+      "pubmed:22541068",
+      "pubmed:2296016",
+      "pubmed:22961681",
+      "pubmed:23033255",
       "pubmed:25797720",
+      "pubmed:26948801",
       "pubmed:29438107",
+      "pubmed:32453591",
+      "pubmed:35679690",
+      "pubmed:35797898",
+      "pubmed:36442370",
+      "pubmed:36577220",
+      "pubmed:37468498",
+      "pubmed:38318365",
+      "pubmed:38996652",
+      "pubmed:3989820",
       "reaxys:17282",
       "wikipedia.en:Mephenytoin"
     ],
@@ -107,9 +129,69 @@
     },
     {
       "database": "pubmed",
+      "id": "12873507",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12873507/"
+    },
+    {
+      "database": "pubmed",
       "id": "15282764",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15282764/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2061925",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2061925/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22541068",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22541068/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2296016",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2296016/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23033255",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23033255/"
     },
     {
       "database": "pubmed",
@@ -119,9 +201,69 @@
     },
     {
       "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
       "id": "29438107",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29438107/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32453591",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32453591/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35679690",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35679690/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35797898",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35797898/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36442370",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36442370/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36577220",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36577220/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38996652",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38996652/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3989820",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3989820/"
     },
     {
       "database": "reaxys",
@@ -171,6 +313,32 @@
         {
           "database": null,
           "id": "drugcentral",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mesantoin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-34652",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

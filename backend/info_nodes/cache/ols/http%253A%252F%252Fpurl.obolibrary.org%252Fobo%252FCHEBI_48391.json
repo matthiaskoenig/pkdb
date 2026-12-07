@@ -5,10 +5,16 @@
     "A hydrochloride derived from equimolar amounts of cinacalcet and hydrogen chloride."
   ],
   "synonyms": [
+    "AMG-073 HCL",
+    "AMG073 HCL",
+    "AMG073 HYDROCHLORIDE",
     "CNC-HCl",
+    "Cinacalcet accordpharma",
+    "Cinacalcet mylan",
     "Mimpara",
     "N-[(1R)-1-(1-naphthyl)ethyl]-3-[3-(trifluoromethyl)phenyl]propan-1-amine hydrochloride",
     "N-[(1R)-1-(1-naphthyl)ethyl]-3-[3-(trifluoromethyl)phenyl]propan-1-amine hydrochloride",
+    "Parareg",
     "SENSIPAR(TM)",
     "Sensipar"
   ],
@@ -26,6 +32,8 @@
       "pubmed:16680561",
       "pubmed:17652181",
       "pubmed:20555319",
+      "pubmed:20727747",
+      "pubmed:29724589",
       "reaxys:10219584"
     ],
     "generalized_empirical_formula": [
@@ -124,6 +132,18 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/20555319/"
     },
     {
+      "database": "pubmed",
+      "id": "20727747",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20727747/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29724589",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29724589/"
+    },
+    {
       "database": "reaxys",
       "id": "10219584",
       "description": "reaxys",
@@ -145,6 +165,45 @@
       ]
     },
     {
+      "name": "AMG-073 HCL",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "AMG073 HCL",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "AMG073 HYDROCHLORIDE",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "CNC-HCl",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -152,6 +211,32 @@
         {
           "database": null,
           "id": "patent",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cinacalcet accordpharma",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cinacalcet mylan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -178,6 +263,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Parareg",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

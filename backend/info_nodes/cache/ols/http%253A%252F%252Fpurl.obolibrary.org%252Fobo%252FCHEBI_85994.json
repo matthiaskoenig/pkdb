@@ -10,6 +10,7 @@
     "4-{3-chloro-4-[(cyclopropylcarbamoyl)amino]phenoxy}-7-methoxyquinoline-6-carboxamide",
     "E 7080",
     "E7080",
+    "Kisplyx",
     "UNII-EE083865G2",
     "lenvatinib"
   ],
@@ -22,6 +23,8 @@
       "drugcentral:4942",
       "kegg.drug:D09919",
       "pdb-ccd:LEV",
+      "pubmed:20869793",
+      "pubmed:23098265",
       "pubmed:25240824",
       "pubmed:25458359",
       "pubmed:25589937",
@@ -36,6 +39,22 @@
       "pubmed:25974026",
       "pubmed:26008987",
       "pubmed:26026266",
+      "pubmed:29189002",
+      "pubmed:29191878",
+      "pubmed:31096155",
+      "pubmed:31306818",
+      "pubmed:31387062",
+      "pubmed:33429247",
+      "pubmed:34351741",
+      "pubmed:37335602",
+      "pubmed:37429211",
+      "pubmed:37468498",
+      "pubmed:38157838",
+      "pubmed:38484122",
+      "pubmed:38870832",
+      "pubmed:38919032",
+      "pubmed:39026631",
+      "pubmed:39136667",
       "reaxys:12096874",
       "wikipedia.en:Lenvatinib"
     ],
@@ -103,6 +122,18 @@
       "id": "LEV",
       "description": "pdb-ccd",
       "url": null
+    },
+    {
+      "database": "pubmed",
+      "id": "20869793",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20869793/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23098265",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23098265/"
     },
     {
       "database": "pubmed",
@@ -189,6 +220,102 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/26026266/"
     },
     {
+      "database": "pubmed",
+      "id": "29189002",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29189002/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29191878",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29191878/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31096155",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31096155/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31306818",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31306818/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31387062",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31387062/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33429247",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33429247/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34351741",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34351741/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37335602",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37335602/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37429211",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37429211/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38157838",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38157838/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38484122",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38484122/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38870832",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38870832/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38919032",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38919032/"
+    },
+    {
+      "database": "pubmed",
+      "id": "39026631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39026631/"
+    },
+    {
+      "database": "pubmed",
+      "id": "39136667",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39136667/"
+    },
+    {
       "database": "reaxys",
       "id": "12096874",
       "description": "reaxys",
@@ -262,6 +389,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kisplyx",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

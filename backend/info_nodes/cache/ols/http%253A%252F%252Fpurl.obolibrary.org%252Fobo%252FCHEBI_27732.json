@@ -15,10 +15,44 @@
     "3,7-Dihydro-1,3,7-trimethyl-1H-purin-2,6-dion",
     "7-methyltheophylline",
     "CAFFEINE",
+    "Caffeine anhydrous",
+    "Caffeine component of anoquan",
+    "Caffeine component of cafergot",
+    "Caffeine component of darvon compound",
+    "Caffeine component of dhc plus",
+    "Caffeine component of esgic",
+    "Caffeine component of excedrin",
+    "Caffeine component of femcet",
+    "Caffeine component of fioricet",
+    "Caffeine component of fiorinal",
+    "Caffeine component of invagesic forte",
+    "Caffeine component of invagesic",
+    "Caffeine component of lanorinal",
+    "Caffeine component of medigesic plus",
+    "Caffeine component of migergot",
+    "Caffeine component of norgesic",
+    "Caffeine component of orphengesic forte",
+    "Caffeine component of orphengesic",
+    "Caffeine component of synalgos-dc",
+    "Caffeine component of synalgos-dc-a",
+    "Caffeine component of trezix",
+    "Caffeine component of triad",
+    "Caffeine component of wigraine",
+    "Caffeine melting point standard",
     "Caffeine",
+    "Caffeinum",
     "Coffein",
+    "Coffeinum",
+    "FEMA NO. 2224",
     "Koffein",
+    "NSC-5036",
+    "Nodoz",
+    "Pro-plus",
+    "Synalgos",
     "Thein",
+    "Vivarin",
+    "Yeast-vite",
+    "Zanthine",
     "anhydrous caffeine",
     "cafeina",
     "cafeine",
@@ -45,12 +79,20 @@
       "lincs.smallmolecule:LSM-2026",
       "metacyc.compound:1-3-7-TRIMETHYLXANTHINE",
       "pdb-ccd:CFF",
+      "pubmed:10213372",
+      "pubmed:10411473",
       "pubmed:10510174",
+      "pubmed:10602692",
+      "pubmed:10757709",
       "pubmed:10796597",
       "pubmed:10803761",
       "pubmed:10822912",
+      "pubmed:10841799",
+      "pubmed:10866370",
       "pubmed:10884512",
+      "pubmed:10891117",
       "pubmed:10924888",
+      "pubmed:10956200",
       "pubmed:10983026",
       "pubmed:11014293",
       "pubmed:11022879",
@@ -58,21 +100,38 @@
       "pubmed:11312039",
       "pubmed:11410911",
       "pubmed:11431501",
+      "pubmed:11448232",
+      "pubmed:11728183",
+      "pubmed:11754587",
       "pubmed:11815511",
       "pubmed:11949272",
+      "pubmed:12014951",
+      "pubmed:12061889",
+      "pubmed:12139454",
       "pubmed:12397877",
+      "pubmed:12398547",
+      "pubmed:12444669",
       "pubmed:12457274",
       "pubmed:12574990",
+      "pubmed:1271403",
       "pubmed:12915014",
       "pubmed:12943586",
+      "pubmed:12954186",
       "pubmed:14521986",
+      "pubmed:14575433",
+      "pubmed:14592511",
       "pubmed:14607010",
+      "pubmed:14971904",
+      "pubmed:1501234",
       "pubmed:15257305",
       "pubmed:15280431",
+      "pubmed:1548682",
       "pubmed:15681408",
       "pubmed:15718055",
       "pubmed:15840517",
+      "pubmed:1613758",
       "pubmed:16143823",
+      "pubmed:16169219",
       "pubmed:16391865",
       "pubmed:16528931",
       "pubmed:16644114",
@@ -80,6 +139,7 @@
       "pubmed:16805851",
       "pubmed:16856769",
       "pubmed:17132260",
+      "pubmed:1738138",
       "pubmed:17387608",
       "pubmed:17508167",
       "pubmed:17724925",
@@ -97,21 +157,45 @@
       "pubmed:19088793",
       "pubmed:19418355",
       "pubmed:19879252",
+      "pubmed:1992150",
       "pubmed:20164568",
       "pubmed:20470411",
       "pubmed:22114686",
+      "pubmed:2213834",
       "pubmed:22770225",
       "pubmed:23551936",
+      "pubmed:2374150",
       "pubmed:24039592",
+      "pubmed:2579237",
+      "pubmed:2724296",
+      "pubmed:2795597",
+      "pubmed:2984420",
+      "pubmed:3806581",
+      "pubmed:3965711",
+      "pubmed:6090665",
+      "pubmed:6279840",
+      "pubmed:6716406",
+      "pubmed:7265121",
       "pubmed:7441110",
       "pubmed:7689104",
+      "pubmed:7932565",
+      "pubmed:8071944",
+      "pubmed:8158169",
+      "pubmed:8182711",
       "pubmed:8332255",
       "pubmed:8347173",
+      "pubmed:8355252",
+      "pubmed:8410976",
       "pubmed:8679661",
+      "pubmed:8691461",
+      "pubmed:8941388",
+      "pubmed:894678",
       "pubmed:9063686",
       "pubmed:9067318",
       "pubmed:9132918",
       "pubmed:9218278",
+      "pubmed:9435909",
+      "pubmed:9514015",
       "reaxys:17705",
       "wikipedia.en:Caffeine"
     ],
@@ -229,9 +313,33 @@
     },
     {
       "database": "pubmed",
+      "id": "10213372",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10213372/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10411473",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10411473/"
+    },
+    {
+      "database": "pubmed",
       "id": "10510174",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/10510174/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10602692",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10602692/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10757709",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10757709/"
     },
     {
       "database": "pubmed",
@@ -253,15 +361,39 @@
     },
     {
       "database": "pubmed",
+      "id": "10841799",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841799/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10866370",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10866370/"
+    },
+    {
+      "database": "pubmed",
       "id": "10884512",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/10884512/"
     },
     {
       "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
       "id": "10924888",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/10924888/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10956200",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10956200/"
     },
     {
       "database": "pubmed",
@@ -307,6 +439,24 @@
     },
     {
       "database": "pubmed",
+      "id": "11448232",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11448232/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11754587",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11754587/"
+    },
+    {
+      "database": "pubmed",
       "id": "11815511",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11815511/"
@@ -319,9 +469,39 @@
     },
     {
       "database": "pubmed",
+      "id": "12014951",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12014951/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12061889",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12061889/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12139454",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12139454/"
+    },
+    {
+      "database": "pubmed",
       "id": "12397877",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12397877/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12398547",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12398547/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12444669",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12444669/"
     },
     {
       "database": "pubmed",
@@ -337,6 +517,12 @@
     },
     {
       "database": "pubmed",
+      "id": "1271403",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1271403/"
+    },
+    {
+      "database": "pubmed",
       "id": "12915014",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12915014/"
@@ -349,15 +535,45 @@
     },
     {
       "database": "pubmed",
+      "id": "12954186",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12954186/"
+    },
+    {
+      "database": "pubmed",
       "id": "14521986",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14521986/"
     },
     {
       "database": "pubmed",
+      "id": "14575433",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14575433/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14592511",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14592511/"
+    },
+    {
+      "database": "pubmed",
       "id": "14607010",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14607010/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1501234",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1501234/"
     },
     {
       "database": "pubmed",
@@ -370,6 +586,12 @@
       "id": "15280431",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15280431/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1548682",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1548682/"
     },
     {
       "database": "pubmed",
@@ -391,9 +613,21 @@
     },
     {
       "database": "pubmed",
+      "id": "1613758",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1613758/"
+    },
+    {
+      "database": "pubmed",
       "id": "16143823",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16143823/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16169219",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16169219/"
     },
     {
       "database": "pubmed",
@@ -436,6 +670,12 @@
       "id": "17132260",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17132260/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1738138",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1738138/"
     },
     {
       "database": "pubmed",
@@ -541,6 +781,12 @@
     },
     {
       "database": "pubmed",
+      "id": "1992150",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1992150/"
+    },
+    {
+      "database": "pubmed",
       "id": "20164568",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/20164568/"
@@ -559,6 +805,12 @@
     },
     {
       "database": "pubmed",
+      "id": "2213834",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2213834/"
+    },
+    {
+      "database": "pubmed",
       "id": "22770225",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22770225/"
@@ -571,9 +823,75 @@
     },
     {
       "database": "pubmed",
+      "id": "2374150",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2374150/"
+    },
+    {
+      "database": "pubmed",
       "id": "24039592",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24039592/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2579237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2579237/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2724296",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2724296/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2795597",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2795597/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2984420",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2984420/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3806581",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3806581/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3965711",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3965711/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6090665",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6090665/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6279840",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6279840/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6716406",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6716406/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7265121",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7265121/"
     },
     {
       "database": "pubmed",
@@ -589,6 +907,30 @@
     },
     {
       "database": "pubmed",
+      "id": "7932565",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7932565/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8071944",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8071944/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8158169",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8158169/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8182711",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8182711/"
+    },
+    {
+      "database": "pubmed",
       "id": "8332255",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/8332255/"
@@ -601,9 +943,39 @@
     },
     {
       "database": "pubmed",
+      "id": "8355252",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8355252/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8410976",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8410976/"
+    },
+    {
+      "database": "pubmed",
       "id": "8679661",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/8679661/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8691461",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8691461/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8941388",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8941388/"
+    },
+    {
+      "database": "pubmed",
+      "id": "894678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/894678/"
     },
     {
       "database": "pubmed",
@@ -628,6 +1000,18 @@
       "id": "9218278",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/9218278/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9435909",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9435909/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9514015",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9514015/"
     },
     {
       "database": "reaxys",
@@ -774,6 +1158,318 @@
       ]
     },
     {
+      "name": "Caffeine anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of anoquan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of cafergot",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of darvon compound",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of dhc plus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of esgic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of excedrin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of femcet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of fioricet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of fiorinal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of invagesic forte",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of invagesic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of lanorinal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of medigesic plus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of migergot",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of norgesic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of orphengesic forte",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of orphengesic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of synalgos-dc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of synalgos-dc-a",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of trezix",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of triad",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine component of wigraine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeine melting point standard",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Caffeine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -781,6 +1477,19 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caffeinum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -800,6 +1509,32 @@
       ]
     },
     {
+      "name": "Coffeinum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "FEMA NO. 2224",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Koffein",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -813,6 +1548,58 @@
       ]
     },
     {
+      "name": "NSC-5036",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nodoz",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pro-plus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Synalgos",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Thein",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -820,6 +1607,45 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vivarin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Yeast-vite",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zanthine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

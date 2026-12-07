@@ -9,16 +9,105 @@
     "4-(Acetylamino)phenol",
     "4-acetamidophenol",
     "APAP",
+    "Abdine",
     "Acenol",
     "Acetaminofen",
+    "Acetaminophen component of allay",
+    "Acetaminophen component of anexsia",
+    "Acetaminophen component of anoquan",
+    "Acetaminophen component of apadaz",
+    "Acetaminophen component of bancap hc",
+    "Acetaminophen component of bancap",
+    "Acetaminophen component of bucet",
+    "Acetaminophen component of butapap",
+    "Acetaminophen component of co-gesic",
+    "Acetaminophen component of codrix",
+    "Acetaminophen component of combogesic iv",
+    "Acetaminophen component of combogesic",
+    "Acetaminophen component of darvocet",
+    "Acetaminophen component of dhc plus",
+    "Acetaminophen component of dolene ap-65",
+    "Acetaminophen component of drixoral plus",
+    "Acetaminophen component of duradyne dhc",
+    "Acetaminophen component of esgic",
+    "Acetaminophen component of excedrin",
+    "Acetaminophen component of femcet",
+    "Acetaminophen component of fioricet",
+    "Acetaminophen component of hy-phen",
+    "Acetaminophen component of lorcet-hd",
+    "Acetaminophen component of lortab",
+    "Acetaminophen component of medigesic plus",
+    "Acetaminophen component of norcet",
+    "Acetaminophen component of norco",
+    "Acetaminophen component of oxycet",
+    "Acetaminophen component of percocet",
+    "Acetaminophen component of phrenilin",
+    "Acetaminophen component of roxicet",
+    "Acetaminophen component of roxilox",
+    "Acetaminophen component of sedapap",
+    "Acetaminophen component of synalgos-dc-a",
+    "Acetaminophen component of talacen",
+    "Acetaminophen component of tencon",
+    "Acetaminophen component of trezix",
+    "Acetaminophen component of triad",
+    "Acetaminophen component of triaprin",
+    "Acetaminophen component of tycolet",
+    "Acetaminophen component of tylox",
+    "Acetaminophen component of ultracet",
+    "Acetaminophen component of vicodin",
+    "Acetaminophen component of wygesic",
+    "Acetaminophen component of xartemis",
+    "Acetaminophen component of zydone",
     "Acetaminophen",
+    "Angiers",
+    "Calpol six plus fastmelts",
+    "Calpol six plus",
+    "Child lemsip",
+    "Cupanol",
+    "Dafalgan",
+    "Disprol infant",
+    "Disprol jnr",
+    "Disprol paed",
+    "Efferalgan",
+    "Fennings",
+    "Galpamol",
+    "Junior parapaed",
+    "Mandanol",
+    "Medinol for children",
+    "Medinol over 6",
+    "Medinol under 6",
+    "Medinol",
+    "Medised plain",
+    "Miradol",
     "N-(4-hydroxyphenyl)acetamide",
     "N-(4-hydroxyphenyl)acetamide",
     "N-acetyl-p-aminophenol",
+    "NSC-109028",
+    "NSC-3991",
+    "Ofirmev",
+    "P-hydroxy-acetanilid",
+    "Panadol actifast solb",
+    "Panadol actifast",
+    "Panadol advan",
+    "Panadol jnr",
+    "Panadol oa",
     "Panadol",
+    "Panaleve 6 plus",
     "Paracetamol",
+    "Paramin",
+    "Parapaed jnr",
+    "Parapaed six plus",
+    "Paravict",
+    "Perfalgan",
+    "Placidex",
+    "Rimadol",
+    "Tixymol",
+    "Tramil 500",
+    "Tylenol (caplet)",
+    "Tylenol (geltab)",
     "Tylenol",
     "acetaminofen",
+    "acetaminophen",
     "acetaminophene",
     "p-Acetylaminophenol",
     "p-acetamidophenol",
@@ -44,10 +133,50 @@
       "lincs.smallmolecule:LSM-5533",
       "metacyc.compound:CPD-7669",
       "pdb-ccd:TYL",
+      "pubmed:10220563",
+      "pubmed:10479322",
+      "pubmed:10836148",
+      "pubmed:10866370",
+      "pubmed:10891117",
+      "pubmed:10956200",
       "pubmed:11084378",
       "pubmed:11304127",
+      "pubmed:11448232",
+      "pubmed:11728183",
+      "pubmed:11743742",
+      "pubmed:12061889",
+      "pubmed:12459019",
+      "pubmed:12954186",
+      "pubmed:14971904",
+      "pubmed:15646539",
+      "pubmed:15781124",
+      "pubmed:16183274",
+      "pubmed:16279782",
+      "pubmed:16455248",
+      "pubmed:16472241",
+      "pubmed:16616488",
       "pubmed:16716555",
+      "pubmed:16919959",
+      "pubmed:17202677",
+      "pubmed:17418579",
+      "pubmed:17428028",
+      "pubmed:17768049",
+      "pubmed:17827020",
+      "pubmed:17870541",
+      "pubmed:18260613",
+      "pubmed:18426954",
+      "pubmed:18459759",
+      "pubmed:18482840",
+      "pubmed:18501600",
+      "pubmed:18579385",
+      "pubmed:18666772",
+      "pubmed:18722128",
+      "pubmed:18788725",
+      "pubmed:18834112",
       "pubmed:18953082",
+      "pubmed:19053765",
+      "pubmed:19646868",
+      "pubmed:20020916",
       "pubmed:21108564",
       "pubmed:22114686",
       "pubmed:22770225",
@@ -56,7 +185,17 @@
       "pubmed:27320817",
       "pubmed:28734939",
       "pubmed:29398597",
+      "pubmed:3100804",
+      "pubmed:3656363",
+      "pubmed:3746820",
+      "pubmed:7002186",
+      "pubmed:7086831",
+      "pubmed:7120276",
+      "pubmed:7328601",
+      "pubmed:7365746",
+      "pubmed:7452663",
       "pubmed:7602118",
+      "pubmed:8145237",
       "reaxys:2208089",
       "wikipedia.en:Acetaminophen"
     ],
@@ -121,7 +260,7 @@
       "database": "chemspider",
       "id": "1906",
       "description": "chemspider",
-      "url": "http://www.chemspider.com/Chemical-Structure.1906.html"
+      "url": "https://www.chemspider.com/1906"
     },
     {
       "database": "drugbank",
@@ -173,6 +312,42 @@
     },
     {
       "database": "pubmed",
+      "id": "10220563",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10220563/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10479322",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10479322/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10836148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836148/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10866370",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10866370/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10956200",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10956200/"
+    },
+    {
+      "database": "pubmed",
       "id": "11084378",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11084378/"
@@ -185,15 +360,219 @@
     },
     {
       "database": "pubmed",
+      "id": "11448232",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11448232/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11743742",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11743742/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12061889",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12061889/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12459019",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12459019/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12954186",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12954186/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15781124",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15781124/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16183274",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16183274/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16279782",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16279782/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16455248",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16455248/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16616488",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16616488/"
+    },
+    {
+      "database": "pubmed",
       "id": "16716555",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16716555/"
     },
     {
       "database": "pubmed",
+      "id": "16919959",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16919959/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17202677",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17202677/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17418579",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17418579/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17428028",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17428028/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17768049",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17768049/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17827020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17827020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18260613",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18260613/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18459759",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18459759/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18482840",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18482840/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18501600",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18501600/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18579385",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18579385/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18666772",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18666772/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18722128",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18722128/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18788725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18788725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
       "id": "18953082",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18953082/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19053765",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19053765/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19646868",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19646868/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
     },
     {
       "database": "pubmed",
@@ -245,9 +624,69 @@
     },
     {
       "database": "pubmed",
+      "id": "3100804",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3100804/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3656363",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3656363/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3746820",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3746820/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7002186",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7002186/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7086831",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7086831/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7120276",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7120276/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7328601",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7328601/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7365746",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7365746/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7452663",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7452663/"
+    },
+    {
+      "database": "pubmed",
       "id": "7602118",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7602118/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8145237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8145237/"
     },
     {
       "database": "reaxys",
@@ -329,6 +768,19 @@
       ]
     },
     {
+      "name": "Abdine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Acenol",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -355,6 +807,604 @@
       ]
     },
     {
+      "name": "Acetaminophen component of allay",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of anexsia",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of anoquan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of apadaz",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of bancap hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of bancap",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of bucet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of butapap",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of co-gesic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of codrix",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of combogesic iv",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of combogesic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of darvocet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of dhc plus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of dolene ap-65",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of drixoral plus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of duradyne dhc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of esgic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of excedrin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of femcet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of fioricet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of hy-phen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of lorcet-hd",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of lortab",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of medigesic plus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of norcet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of norco",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of oxycet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of percocet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of phrenilin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of roxicet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of roxilox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of sedapap",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of synalgos-dc-a",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of talacen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of tencon",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of trezix",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of triad",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of triaprin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of tycolet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of tylox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of ultracet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of vicodin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of wygesic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of xartemis",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Acetaminophen component of zydone",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Acetaminophen",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -362,6 +1412,266 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Angiers",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Calpol six plus fastmelts",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Calpol six plus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Child lemsip",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cupanol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dafalgan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Disprol infant",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Disprol jnr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Disprol paed",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Efferalgan",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fennings",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Galpamol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Junior parapaed",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mandanol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Medinol for children",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Medinol over 6",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Medinol under 6",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Medinol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Medised plain",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Miradol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -394,6 +1704,123 @@
       ]
     },
     {
+      "name": "NSC-109028",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-3991",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ofirmev",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "P-hydroxy-acetanilid",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Panadol actifast solb",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Panadol actifast",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Panadol advan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Panadol jnr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Panadol oa",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Panadol",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -407,6 +1834,19 @@
       ]
     },
     {
+      "name": "Panaleve 6 plus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Paracetamol",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -414,6 +1854,149 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Paramin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Parapaed jnr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Parapaed six plus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Paravict",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Perfalgan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Placidex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rimadol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tixymol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tramil 500",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tylenol (caplet)",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tylenol (geltab)",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -440,6 +2023,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "acetaminophen",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

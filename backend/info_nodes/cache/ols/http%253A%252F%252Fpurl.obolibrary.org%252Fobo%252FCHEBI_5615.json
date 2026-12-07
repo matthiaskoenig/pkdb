@@ -11,12 +11,17 @@
     "2,2,2-trifluoro-1-chloro-1-bromoethane",
     "2-bromo-2-chloro-1,1,1-trifluoroethane",
     "2-bromo-2-chloro-1,1,1-trifluoroethane",
+    "FREON 123B1",
     "Fluothane",
     "Halothane",
+    "Halothanum",
+    "NSC-143490",
     "Narcotane",
     "Phthorothanum",
+    "Rhidialothan",
     "Rhodialothan",
-    "bromochlorotrifluoroethane"
+    "bromochlorotrifluoroethane",
+    "halotano"
   ],
   "annotation": {
     "charge": [
@@ -30,7 +35,21 @@
       "gmelin:793752",
       "kegg.compound:C07515",
       "kegg.drug:D00542",
+      "pubmed:11960499",
+      "pubmed:15646539",
+      "pubmed:16248836",
+      "pubmed:16472241",
+      "pubmed:17544548",
+      "pubmed:18834112",
+      "pubmed:20014752",
+      "pubmed:22194678",
+      "pubmed:22761000",
+      "pubmed:31260312",
+      "pubmed:32182061",
+      "pubmed:3882967",
+      "pubmed:7108906",
       "pubmed:7519986",
+      "pubmed:8941388",
       "vsdb:1806",
       "wikipedia.en:Halothane"
     ],
@@ -119,9 +138,93 @@
     },
     {
       "database": "pubmed",
+      "id": "11960499",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11960499/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16248836",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16248836/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17544548",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17544548/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22761000",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22761000/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31260312",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31260312/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32182061",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32182061/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3882967",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3882967/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7108906",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7108906/"
+    },
+    {
+      "database": "pubmed",
       "id": "7519986",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7519986/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8941388",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8941388/"
     },
     {
       "database": "vsdb",
@@ -229,6 +332,19 @@
       ]
     },
     {
+      "name": "FREON 123B1",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Fluothane",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -249,6 +365,32 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Halothanum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-143490",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -281,6 +423,19 @@
       ]
     },
     {
+      "name": "Rhidialothan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Rhodialothan",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -301,6 +456,19 @@
         {
           "database": null,
           "id": "nist",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "halotano",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

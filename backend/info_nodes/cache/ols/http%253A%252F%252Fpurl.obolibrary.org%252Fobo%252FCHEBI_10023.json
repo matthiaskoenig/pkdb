@@ -9,8 +9,12 @@
     "(2R,3S)-2-(2,4-difluorophenyl)-3-(5-fluoropyrimidin-4-yl)-1-(1H-1,2,4-triazol-1-yl)butan-2-ol",
     "(R-(R*,S*))-alpha-(2,4-difluorophenyl)-5-fluoro-beta-methyl-alpha-(1H-1,2,4-triazol-1-ylmethyl)-4-pyrimidineethanol",
     "(alphaR,betaS)-alpha-(2,4-difluorophenyl)-5-fluoro-beta-methyl-alpha(1H-1,2,4-triazol-1-ylmethyl)-4-pyrimidineethanol",
+    "NSC-759888",
+    "UK-109,496",
     "VCZ",
     "Vfend",
+    "Voriconazole accord",
+    "Voriconazole hikma (previously voriconazole hospira)",
     "voriconazol",
     "voriconazole",
     "voriconazolum"
@@ -29,12 +33,62 @@
       "lincs.smallmolecule:LSM-5244",
       "patent:EP440372",
       "patent:US5278175",
+      "pubmed:11133080",
       "pubmed:12940129",
+      "pubmed:14971904",
+      "pubmed:15646539",
+      "pubmed:16378378",
+      "pubmed:17049255",
+      "pubmed:17088483",
+      "pubmed:17101671",
+      "pubmed:17116665",
+      "pubmed:17158937",
+      "pubmed:17178797",
+      "pubmed:17194821",
+      "pubmed:17261632",
+      "pubmed:17307977",
+      "pubmed:17325226",
+      "pubmed:17335940",
+      "pubmed:17371828",
+      "pubmed:17387150",
+      "pubmed:17433670",
+      "pubmed:17438046",
+      "pubmed:17438048",
+      "pubmed:17452481",
+      "pubmed:17452487",
+      "pubmed:17517840",
+      "pubmed:17548494",
+      "pubmed:17562365",
+      "pubmed:17562797",
+      "pubmed:17576826",
+      "pubmed:17576838",
+      "pubmed:17576839",
+      "pubmed:17606672",
+      "pubmed:17606679",
+      "pubmed:17620378",
+      "pubmed:17646413",
+      "pubmed:17664325",
+      "pubmed:17923488",
+      "pubmed:17981473",
+      "pubmed:18039919",
+      "pubmed:18180345",
+      "pubmed:18212095",
+      "pubmed:18285486",
+      "pubmed:18347112",
+      "pubmed:18378714",
+      "pubmed:18391027",
+      "pubmed:18443107",
+      "pubmed:18519716",
+      "pubmed:18529046",
+      "pubmed:18606840",
+      "pubmed:18794386",
       "pubmed:22718362",
       "pubmed:23392902",
       "pubmed:23527908",
       "pubmed:23766489",
       "pubmed:24102553",
+      "pubmed:9599236",
+      "pubmed:9599237",
       "wikipedia.en:Voriconazole"
     ],
     "generalized_empirical_formula": [
@@ -137,9 +191,297 @@
     },
     {
       "database": "pubmed",
+      "id": "11133080",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11133080/"
+    },
+    {
+      "database": "pubmed",
       "id": "12940129",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12940129/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16378378",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16378378/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17049255",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17049255/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17088483",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17088483/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17101671",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17101671/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17116665",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17116665/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17158937",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17158937/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17178797",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17178797/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17194821",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17194821/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17261632",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17261632/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17307977",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17307977/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17325226",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17325226/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17335940",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17335940/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17371828",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17371828/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17387150",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17387150/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17433670",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17433670/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17438046",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17438046/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17438048",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17438048/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17452481",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17452481/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17452487",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17452487/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17517840",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17517840/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17548494",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17548494/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17562365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17562365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17562797",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17562797/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17576826",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17576826/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17576838",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17576838/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17576839",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17576839/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17606672",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17606672/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17606679",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17606679/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17620378",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17620378/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17646413",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17646413/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17664325",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17664325/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17923488",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17923488/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17981473",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17981473/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18039919",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18039919/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18180345",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18180345/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18212095",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18212095/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18285486",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18285486/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18347112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18347112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18378714",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18378714/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18391027",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18391027/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18443107",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18443107/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18519716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18519716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18529046",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18529046/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18606840",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18606840/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18794386",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18794386/"
     },
     {
       "database": "pubmed",
@@ -170,6 +512,18 @@
       "id": "24102553",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24102553/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9599236",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9599236/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9599237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9599237/"
     },
     {
       "database": "wikipedia.en",
@@ -232,6 +586,32 @@
       ]
     },
     {
+      "name": "NSC-759888",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "UK-109,496",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "VCZ",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -252,6 +632,32 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Voriconazole accord",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Voriconazole hikma (previously voriconazole hospira)",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

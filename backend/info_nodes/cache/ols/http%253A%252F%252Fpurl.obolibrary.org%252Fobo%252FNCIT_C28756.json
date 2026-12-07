@@ -1,0 +1,215 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/NCIT_C28756",
+  "lang": "en",
+  "description": [
+    "C-X-C motif chemokine 10 (98 aa, ~11 kDa) is encoded by the human CXCL10 gene. This protein is involved in chemotaxis of monocytes and T-lymphocytes."
+  ],
+  "synonyms": [
+    "10 kDa Interferon Gamma-Induced Protein",
+    "C-X-C Motif Chemokine 10",
+    "C-X-C Motif Chemokine Ligand 10",
+    "CXCL10",
+    "Chemokine (C-X-C Motif) Ligand 10",
+    "Gamma IP10",
+    "Gamma-IP10",
+    "IFN-Gamma-Inducible Protein-10",
+    "IP-10",
+    "IP10",
+    "Interferon Gamma-Induced Factor",
+    "Interferon-Gamma Induced Protein",
+    "Interferon-Gamma-Induced Factor",
+    "Interferon-Gamma-Inducible Protein 10",
+    "Interferon-Inducible Cytokine IP-10",
+    "Interferon-alpha Inducible Protein 10",
+    "Small Inducible Cytokine B10",
+    "Small-Inducible Cytokine B10"
+  ],
+  "annotation": {
+    "Contributing_Source": [
+      "CTRP"
+    ],
+    "DesignNote": [
+      "C-X-C motif chemokine 10 is cleaved C-terminally to form CXCL10(1-73). This processed form inhibits chemotaxis."
+    ],
+    "Display_Name": [
+      "C-X-C Motif Chemokine 10"
+    ],
+    "Legacy Concept Name": [
+      "Small_Inducible_Cytokine-B10"
+    ],
+    "OMIM_Number": [
+      "147310"
+    ],
+    "Preferred_Name": [
+      "C-X-C Motif Chemokine 10"
+    ],
+    "Semantic_Type": [
+      "Amino Acid, Peptide, or Protein",
+      "Immunologic Factor"
+    ],
+    "Swiss_Prot": [
+      "P02778"
+    ],
+    "UMLS_CUI": [
+      "C1308752"
+    ],
+    "code": [
+      "C28756"
+    ]
+  },
+  "label": "C-X-C Motif Chemokine 10",
+  "ontology_name": "ncit",
+  "ontology_prefix": "NCIT",
+  "ontology_iri": "http://purl.obolibrary.org/obo/ncit.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": false,
+  "is_root": false,
+  "short_form": "NCIT_C28756",
+  "obo_id": "NCIT:C28756",
+  "in_subset": [
+    "NCIT_C116977",
+    "NCIT_C142799",
+    "NCIT_C142800",
+    "NCIT_C213303"
+  ],
+  "obo_definition_citation": null,
+  "obo_xref": null,
+  "obo_synonym": [
+    {
+      "name": "10 kDa Interferon Gamma-Induced Protein",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "C-X-C Motif Chemokine 10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "C-X-C Motif Chemokine Ligand 10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "CXCL10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Chemokine (C-X-C Motif) Ligand 10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Gamma IP10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Gamma-IP10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "IFN-Gamma-Inducible Protein-10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "IP-10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "IP10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Interferon Gamma-Induced Factor",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Interferon-Gamma Induced Protein",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Interferon-Gamma-Induced Factor",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Interferon-Gamma-Inducible Protein 10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Interferon-Inducible Cytokine IP-10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Interferon-alpha Inducible Protein 10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Small Inducible Cytokine B10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Small-Inducible Cytokine B10",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    }
+  ],
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28756?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28756/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28756/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28756/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28756/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28756/jstree"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28756/graph"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

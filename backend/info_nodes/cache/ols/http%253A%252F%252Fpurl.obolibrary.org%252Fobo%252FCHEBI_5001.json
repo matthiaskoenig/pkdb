@@ -6,17 +6,31 @@
   ],
   "synonyms": [
     "2-(4-(4-Chlorobenzoyl)phenoxy)-2-methylpropanoic acid 1-methylethyl ester",
+    "Antara (micronized)",
     "Antara",
     "FNF",
+    "Fenofibrate (micronized)",
+    "Fenofibrate delayed release",
+    "Fenofibrate micronized",
     "Fenofibrate",
+    "Fenogal",
+    "Fenoglide",
     "Finofibrate",
     "Isopropyl (4'-(p-chlorobenzoyl)-2-phenoxy-2-methyl)propionate",
     "Isopropyl 2-(4-(4-chlorobenzoyl)phenoxy)-2-methylpropionate",
+    "Lipantil micro 200",
+    "Lipantil micro 267",
+    "Lipantil micro 67",
     "Lipantil",
+    "Lipidil",
     "Lipofen",
+    "NSC-281319",
     "Procetofen",
+    "Supralip 160",
+    "Tricor (micronized)",
     "Tricor",
     "Triglide",
+    "fenofibrato",
     "propan-2-yl 2-[4-(4-chlorobenzoyl)phenoxy]-2-methylpropanoate",
     "propan-2-yl 2-[4-(4-chlorobenzoyl)phenoxy]-2-methylpropanoate"
   ],
@@ -35,13 +49,63 @@
       "lincs.smallmolecule:LSM-3107",
       "patent:DE2250327",
       "patent:US4058552",
+      "pubmed:10691680",
+      "pubmed:12443780",
+      "pubmed:12482434",
+      "pubmed:12852963",
+      "pubmed:12904063",
+      "pubmed:14613314",
+      "pubmed:15163205",
+      "pubmed:15293980",
+      "pubmed:15537362",
+      "pubmed:15646539",
+      "pubmed:15950464",
+      "pubmed:15974597",
+      "pubmed:16107159",
+      "pubmed:16384704",
+      "pubmed:16680159",
+      "pubmed:17197179",
+      "pubmed:17243659",
+      "pubmed:17274610",
+      "pubmed:17284452",
+      "pubmed:17417631",
+      "pubmed:17428028",
       "pubmed:17449930",
+      "pubmed:17553678",
+      "pubmed:18029176",
+      "pubmed:18083521",
       "pubmed:18212815",
+      "pubmed:18280733",
+      "pubmed:18457386",
+      "pubmed:18533710",
+      "pubmed:18788725",
+      "pubmed:18826205",
+      "pubmed:18952419",
+      "pubmed:19121550",
+      "pubmed:19507861",
+      "pubmed:19515563",
+      "pubmed:19530681",
+      "pubmed:19640715",
+      "pubmed:19663428",
+      "pubmed:19734910",
+      "pubmed:19807106",
+      "pubmed:19850474",
+      "pubmed:20014752",
+      "pubmed:20218621",
+      "pubmed:20416984",
+      "pubmed:20426472",
+      "pubmed:20553011",
+      "pubmed:20799726",
+      "pubmed:20829430",
+      "pubmed:20843939",
       "pubmed:23603800",
       "pubmed:32675219",
       "pubmed:33704429",
       "pubmed:34244236",
       "pubmed:34515330",
+      "pubmed:3612689",
+      "pubmed:3950919",
+      "pubmed:6148419",
       "reaxys:2062462",
       "wikipedia.en:Fenofibrate"
     ],
@@ -96,7 +160,7 @@
       "database": "chemspider",
       "id": "3222",
       "description": "chemspider",
-      "url": "http://www.chemspider.com/Chemical-Structure.3222.html"
+      "url": "https://www.chemspider.com/3222"
     },
     {
       "database": "drugbank",
@@ -148,15 +212,297 @@
     },
     {
       "database": "pubmed",
+      "id": "10691680",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10691680/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12443780",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12443780/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12482434",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12482434/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12852963",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12852963/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12904063",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12904063/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14613314",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14613314/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15163205",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15163205/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15293980",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15293980/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15537362",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15537362/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15950464",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15950464/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15974597",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15974597/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16107159",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16107159/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16384704",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16384704/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16680159",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16680159/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17197179",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17197179/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17243659",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17243659/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17274610",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17274610/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17284452",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17284452/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17417631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17417631/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17428028",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17428028/"
+    },
+    {
+      "database": "pubmed",
       "id": "17449930",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17449930/"
     },
     {
       "database": "pubmed",
+      "id": "17553678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17553678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18029176",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18029176/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18083521",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18083521/"
+    },
+    {
+      "database": "pubmed",
       "id": "18212815",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18212815/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18280733",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18280733/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18457386",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18457386/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18533710",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18533710/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18788725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18788725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18826205",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18826205/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18952419",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18952419/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19121550",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19121550/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19507861",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19507861/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19515563",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19515563/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19530681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19530681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19640715",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19640715/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19663428",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19663428/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19734910",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19734910/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19807106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19807106/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19850474",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19850474/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20218621",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20218621/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20416984",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20416984/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20426472",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20426472/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20799726",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20799726/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20829430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20829430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
     },
     {
       "database": "pubmed",
@@ -187,6 +533,24 @@
       "id": "34515330",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/34515330/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3612689",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3612689/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3950919",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3950919/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6148419",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6148419/"
     },
     {
       "database": "reaxys",
@@ -229,6 +593,19 @@
       ]
     },
     {
+      "name": "Antara (micronized)",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Antara",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -255,6 +632,45 @@
       ]
     },
     {
+      "name": "Fenofibrate (micronized)",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fenofibrate delayed release",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fenofibrate micronized",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Fenofibrate",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -262,6 +678,32 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fenogal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fenoglide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -307,6 +749,45 @@
       ]
     },
     {
+      "name": "Lipantil micro 200",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lipantil micro 267",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lipantil micro 67",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Lipantil",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -314,6 +795,19 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lipidil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -333,6 +827,19 @@
       ]
     },
     {
+      "name": "NSC-281319",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Procetofen",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -340,6 +847,32 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Supralip 160",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tricor (micronized)",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -366,6 +899,19 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "fenofibrato",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

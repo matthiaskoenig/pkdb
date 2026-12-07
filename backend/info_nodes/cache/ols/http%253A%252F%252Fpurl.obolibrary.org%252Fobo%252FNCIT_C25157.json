@@ -7,7 +7,7 @@
   "synonyms": [
     "BSA",
     "Body Surface Area",
-    "Vital Signs – BSA",
+    "Vital Signs \u2013 BSA",
     "body surface area",
     "body_surface_area"
   ],
@@ -88,7 +88,7 @@
       "xrefs": []
     },
     {
-      "name": "Vital Signs – BSA",
+      "name": "Vital Signs \u2013 BSA",
       "scope": "hasExactSynonym",
       "type": null,
       "xrefs": []

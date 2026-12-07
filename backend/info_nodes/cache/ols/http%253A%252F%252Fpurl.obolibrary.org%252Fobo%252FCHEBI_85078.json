@@ -2,7 +2,7 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_85078",
   "lang": "en",
   "description": [
-    "A <em>C</em>-glycosyl comprising β-<small>D</small>-glucose in which the anomeric hydroxy group is replaced by a 4-chloro-3-(4-ethoxybenzyl)phenyl group. Used (in the form of its propanediol monohydrate) to improve glycemic control, along with diet and exercise, in adults with type 2 diabetes."
+    "A <em>C</em>-glycosyl comprising \u03b2-<small>D</small>-glucose in which the anomeric hydroxy group is replaced by a 4-chloro-3-(4-ethoxybenzyl)phenyl group. Used (in the form of its propanediol monohydrate) to improve glycemic control, along with diet and exercise, in adults with type 2 diabetes."
   ],
   "synonyms": [
     "(1S)-1,5-anhydro-1-[4-chloro-3-(4-ethoxybenzyl)phenyl]-D-glucitol",
@@ -10,7 +10,16 @@
     "(2S,3R,4R,5S,6R)-2-(4-Chloro-3-(4-ethoxybenzyl)phenyl)-6- (hydroxymethyl)tetrahydro-2H-pyran-3,4,5-triol",
     "BMS 512148",
     "BMS-512148",
-    "dapagliflozin"
+    "Dapagliflozin component of br1019",
+    "Dapagliflozin component of qtern",
+    "Dapagliflozin component of qternmet  dapaglifozin",
+    "Dapagliflozin component of qternmet xr",
+    "Dapagliflozin component of qternmet",
+    "Dapagliflozin viatris",
+    "LYN-045",
+    "dapagliflozin",
+    "dapagliflozina",
+    "dapagliflozine"
   ],
   "annotation": {
     "charge": [
@@ -22,9 +31,38 @@
       "drugcentral:4304",
       "kegg.drug:D08897",
       "pmc:PMC10706647",
+      "pubmed:18260618",
+      "pubmed:19243175",
+      "pubmed:19700318",
+      "pubmed:19785435",
+      "pubmed:19896374",
+      "pubmed:20149653",
+      "pubmed:20181486",
+      "pubmed:20302302",
+      "pubmed:20434909",
       "pubmed:20509715",
+      "pubmed:20576578",
+      "pubmed:20637636",
+      "pubmed:20952196",
+      "pubmed:21128592",
+      "pubmed:21193308",
+      "pubmed:21398124",
+      "pubmed:21514014",
+      "pubmed:21565497",
+      "pubmed:21592794",
+      "pubmed:21737266",
+      "pubmed:21868239",
+      "pubmed:21906953",
+      "pubmed:22079028",
+      "pubmed:22652255",
+      "pubmed:22818040",
+      "pubmed:22889351",
       "pubmed:23724409",
+      "pubmed:24456245",
+      "pubmed:24556379",
       "pubmed:24840612",
+      "pubmed:24842618",
+      "pubmed:24900297",
       "pubmed:25200570",
       "pubmed:25351341",
       "pubmed:25418019",
@@ -36,18 +74,34 @@
       "pubmed:25592197",
       "pubmed:25609661",
       "pubmed:25648671",
+      "pubmed:25650254",
       "pubmed:25671589",
       "pubmed:25678954",
       "pubmed:25688892",
       "pubmed:25688893",
       "pubmed:25694411",
       "pubmed:25710563",
+      "pubmed:26974378",
+      "pubmed:28098449",
+      "pubmed:28447791",
+      "pubmed:29216560",
+      "pubmed:29764742",
+      "pubmed:29954682",
       "pubmed:30000030",
+      "pubmed:31325786",
+      "pubmed:31630053",
+      "pubmed:31930920",
       "pubmed:32454718",
+      "pubmed:33626870",
       "pubmed:33859839",
+      "pubmed:34010555",
+      "pubmed:34213340",
+      "pubmed:34813882",
       "pubmed:35272683",
       "pubmed:37113469",
+      "pubmed:37468498",
       "pubmed:37549309",
+      "pubmed:37608596",
       "pubmed:37664712",
       "pubmed:37758208",
       "pubmed:37895841",
@@ -145,9 +199,159 @@
     },
     {
       "database": "pubmed",
+      "id": "18260618",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18260618/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19243175",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19243175/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19700318",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19700318/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19785435",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19785435/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19896374",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19896374/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20149653",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20149653/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20181486",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20181486/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20302302",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20302302/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20434909",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20434909/"
+    },
+    {
+      "database": "pubmed",
       "id": "20509715",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/20509715/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20576578",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20576578/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20637636",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20637636/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20952196",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20952196/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21128592",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21128592/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21193308",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21193308/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21398124",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21398124/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21514014",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21514014/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21565497",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21565497/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21592794",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21592794/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21737266",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21737266/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21868239",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21868239/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21906953",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21906953/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22079028",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22079028/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22652255",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22652255/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22818040",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22818040/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22889351",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22889351/"
     },
     {
       "database": "pubmed",
@@ -157,9 +361,33 @@
     },
     {
       "database": "pubmed",
+      "id": "24456245",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24456245/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24556379",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24556379/"
+    },
+    {
+      "database": "pubmed",
       "id": "24840612",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24840612/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24842618",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24842618/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24900297",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24900297/"
     },
     {
       "database": "pubmed",
@@ -229,6 +457,12 @@
     },
     {
       "database": "pubmed",
+      "id": "25650254",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25650254/"
+    },
+    {
+      "database": "pubmed",
       "id": "25671589",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25671589/"
@@ -265,9 +499,63 @@
     },
     {
       "database": "pubmed",
+      "id": "26974378",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26974378/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28098449",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28098449/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28447791",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28447791/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29216560",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29216560/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29764742",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29764742/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29954682",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29954682/"
+    },
+    {
+      "database": "pubmed",
       "id": "30000030",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/30000030/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31325786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31325786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31630053",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31630053/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31930920",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31930920/"
     },
     {
       "database": "pubmed",
@@ -277,9 +565,33 @@
     },
     {
       "database": "pubmed",
+      "id": "33626870",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33626870/"
+    },
+    {
+      "database": "pubmed",
       "id": "33859839",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33859839/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34010555",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34010555/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34213340",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34213340/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34813882",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34813882/"
     },
     {
       "database": "pubmed",
@@ -295,9 +607,21 @@
     },
     {
       "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
       "id": "37549309",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/37549309/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37608596",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37608596/"
     },
     {
       "database": "pubmed",
@@ -505,6 +829,97 @@
       ]
     },
     {
+      "name": "Dapagliflozin component of br1019",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dapagliflozin component of qtern",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dapagliflozin component of qternmet  dapaglifozin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dapagliflozin component of qternmet xr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dapagliflozin component of qternmet",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dapagliflozin viatris",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "LYN-045",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "dapagliflozin",
       "scope": "hasRelatedSynonym",
       "type": "INN",
@@ -512,6 +927,32 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "dapagliflozina",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "dapagliflozine",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

@@ -9,9 +9,43 @@
     "4alpha,10beta-bis(acetyloxy)-13alpha-[(2S,3S)-3-benzamido-2-hydroxy-3-phenylpropanoyloxy]-1,7beta-dihydroxy-9-oxo-5beta,20-epoxytax-11-en-2alpha-yl benzoate",
     "4alpha,10beta-bis(acetyloxy)-13alpha-[(2S,3S)-3-benzamido-2-hydroxy-3-phenylpropanoyloxy]-1,7beta-dihydroxy-9-oxo-5beta,20-epoxytax-11-en-2alpha-yl benzoate",
     "5beta,20-Epoxy-1,2-alpha,4,7beta,10beta,13alpha-hexahydroxytax-11-en-9-one 4,10-diacetate 2-benzoate 13-ester with (2R,3S)-N-benzoyl-3-phenylisoserine",
+    "Apealea",
+    "Apexelsin",
+    "BMS 181339-01",
+    "BMS-181339-01",
+    "DHP 107",
+    "DHP-107",
+    "Empac",
+    "Endotag 1",
+    "Genexol-pm",
+    "Lep-etu",
+    "MBT 0206",
+    "MBT-0206",
+    "NK 105",
+    "NK-105",
+    "NSC-125973",
+    "Naveruclif",
+    "Oncogel",
+    "Onxal",
+    "PACLITAXEL COMPONENT OF ABI-007",
+    "Pacitaxel",
+    "Pacliex",
+    "Paclitaxel (taxus canadensis)",
+    "Paclitaxel component of abi 007",
+    "Paclitaxel component of abraxane",
+    "Paclitaxel component of nab-",
+    "Paclitaxel component of oraxol",
     "Paclitaxel",
+    "Paclitaxol",
+    "Pazenir",
+    "QW-8184",
     "TAXOL",
+    "Taxol 100",
     "Taxol A",
+    "Taxus liberte",
+    "Taxus stent",
+    "Taxus",
+    "Zisu",
     "paclitaxel"
   ],
   "annotation": {
@@ -26,6 +60,56 @@
       "kegg.drug:D00491",
       "knapsack:C00002365",
       "pdb-ccd:TA1",
+      "pubmed:10096861",
+      "pubmed:10328311",
+      "pubmed:10406652",
+      "pubmed:10514301",
+      "pubmed:10579854",
+      "pubmed:10617084",
+      "pubmed:10843209",
+      "pubmed:1346275",
+      "pubmed:1359143",
+      "pubmed:1672157",
+      "pubmed:1672159",
+      "pubmed:1710653",
+      "pubmed:1955887",
+      "pubmed:2878063",
+      "pubmed:2898009",
+      "pubmed:7130986",
+      "pubmed:7130988",
+      "pubmed:7264680",
+      "pubmed:7561894",
+      "pubmed:7562913",
+      "pubmed:7650695",
+      "pubmed:7739007",
+      "pubmed:7783160",
+      "pubmed:7901340",
+      "pubmed:7907372",
+      "pubmed:7908950",
+      "pubmed:7910216",
+      "pubmed:7915328",
+      "pubmed:7932561",
+      "pubmed:7990125",
+      "pubmed:8182698",
+      "pubmed:8778244",
+      "pubmed:8831755",
+      "pubmed:8988604",
+      "pubmed:9003522",
+      "pubmed:9022793",
+      "pubmed:9022794",
+      "pubmed:9050899",
+      "pubmed:9134747",
+      "pubmed:9188796",
+      "pubmed:9288161",
+      "pubmed:9379451",
+      "pubmed:9461653",
+      "pubmed:9531522",
+      "pubmed:9871652",
+      "pubmed:9871668",
+      "pubmed:9871773",
+      "pubmed:9873389",
+      "pubmed:9873597",
+      "pubmed:9925441",
       "wikipedia.en:Paclitaxel"
     ],
     "generalized_empirical_formula": [
@@ -116,6 +200,306 @@
       "url": null
     },
     {
+      "database": "pubmed",
+      "id": "10096861",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10096861/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10328311",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10328311/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10406652",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10406652/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10514301",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10514301/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10579854",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10579854/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10617084",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10617084/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10843209",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10843209/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1346275",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1346275/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1359143",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1359143/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1672157",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1672157/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1672159",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1672159/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1710653",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1710653/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1955887",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1955887/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2878063",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2878063/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2898009",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2898009/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7130986",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7130986/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7130988",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7130988/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7264680",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7264680/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7561894",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7561894/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7562913",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7562913/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7650695",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7650695/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7739007",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7739007/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7783160",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7783160/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7901340",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7901340/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7907372",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7907372/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7908950",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7908950/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7910216",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7910216/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7915328",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7915328/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7932561",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7932561/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7990125",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7990125/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8182698",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8182698/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8778244",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8778244/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8831755",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8831755/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8988604",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8988604/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9003522",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9003522/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9022793",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9022793/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9022794",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9022794/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9050899",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9050899/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9134747",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9134747/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9188796",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9188796/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9288161",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9288161/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9379451",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9379451/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9461653",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9461653/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9531522",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9531522/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9871652",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9871652/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9871668",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9871668/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9871773",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9871773/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873389",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873389/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873597",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873597/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9925441",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9925441/"
+    },
+    {
       "database": "wikipedia.en",
       "id": "Paclitaxel",
       "description": "wikipedia.en",
@@ -176,6 +560,344 @@
       ]
     },
     {
+      "name": "Apealea",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Apexelsin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BMS 181339-01",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BMS-181339-01",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "DHP 107",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "DHP-107",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Empac",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Endotag 1",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Genexol-pm",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lep-etu",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "MBT 0206",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "MBT-0206",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NK 105",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NK-105",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-125973",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Naveruclif",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Oncogel",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Onxal",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "PACLITAXEL COMPONENT OF ABI-007",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pacitaxel",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pacliex",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Paclitaxel (taxus canadensis)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Paclitaxel component of abi 007",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Paclitaxel component of abraxane",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Paclitaxel component of nab-",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Paclitaxel component of oraxol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Paclitaxel",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -183,6 +905,45 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Paclitaxol",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pazenir",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "QW-8184",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -202,6 +963,19 @@
       ]
     },
     {
+      "name": "Taxol 100",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Taxol A",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -209,6 +983,58 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Taxus liberte",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Taxus stent",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Taxus",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zisu",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

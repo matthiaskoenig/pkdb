@@ -11,6 +11,7 @@
     "(R)-1-(1-phenylethyl)-1H-imidazole-5-carboxylic acid ethyl ester",
     "3-((R)-1-Phenyl-ethyl)-3H-imidazole-4-carboxylic acid ethyl ester",
     "Etomidate",
+    "NSC-759160",
     "R-(+)-ethyl 1-(1-phenylethyl)-1H-imidazole-5-carboxylate",
     "ethyl 1-[(1R)-1-phenylethyl]-1H-imidazole-5-carboxylate",
     "ethyl 1-[(1R)-1-phenylethyl]-1H-imidazole-5-carboxylate",
@@ -32,7 +33,29 @@
       "patent:DE2609573",
       "patent:US3991072",
       "pubmed:12646036",
-      "pubmed:18348518"
+      "pubmed:15646539",
+      "pubmed:15801854",
+      "pubmed:16472241",
+      "pubmed:16884293",
+      "pubmed:17311911",
+      "pubmed:18027916",
+      "pubmed:18348518",
+      "pubmed:18426954",
+      "pubmed:19497738",
+      "pubmed:20014752",
+      "pubmed:20020916",
+      "pubmed:20121113",
+      "pubmed:20704351",
+      "pubmed:22194678",
+      "pubmed:22197392",
+      "pubmed:22961681",
+      "pubmed:24422519",
+      "pubmed:24900247",
+      "pubmed:24900349",
+      "pubmed:26948801",
+      "pubmed:32247113",
+      "pubmed:37468498",
+      "pubmed:7452689"
     ],
     "generalized_empirical_formula": [
       "C14H16N2O2"
@@ -134,9 +157,141 @@
     },
     {
       "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15801854",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15801854/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16884293",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16884293/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17311911",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17311911/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18027916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18027916/"
+    },
+    {
+      "database": "pubmed",
       "id": "18348518",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18348518/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19497738",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19497738/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20121113",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20121113/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20704351",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20704351/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22197392",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22197392/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24422519",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24422519/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24900247",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24900247/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24900349",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24900349/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32247113",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32247113/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7452689",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7452689/"
     }
   ],
   "obo_synonym": [
@@ -226,6 +381,19 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-759160",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

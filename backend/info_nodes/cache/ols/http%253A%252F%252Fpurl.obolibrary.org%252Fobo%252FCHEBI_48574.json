@@ -10,9 +10,47 @@
     "4-butyl-1,2-diphenylpyrazolidine-3,5-dione",
     "4-butyl-1,2-diphenylpyrazolidine-3,5-dione",
     "4-n-Butyl-1,2-diphenyl-3,5-pyrazolidinedione",
+    "Ambene",
+    "Antadol",
+    "Artrizin",
+    "Azolid",
+    "Bizolin",
+    "Butacote",
+    "Butadion",
+    "Butadiona",
+    "Butaject",
+    "Butapirazol",
+    "Butatron",
+    "Butazolidin",
+    "Butoz",
+    "Buzon",
+    "Diphebuzol",
+    "Ecobutazone",
+    "Elmedal",
+    "Equipalazone",
+    "Equiphar",
+    "Exrheudon n",
+    "Fenibutazona",
+    "Fenibutol",
+    "Fenylbutazon",
+    "Flexazone",
+    "G-13871",
+    "Intrabutazone",
+    "Intrazone",
+    "Mepha-butazon",
+    "NSC-25134",
+    "Phebuzine",
     "Phenbutazone",
     "Phenylbutazon",
     "Phenylbutazone",
+    "Phenyzene",
+    "Pro-bute",
+    "R-3-ZON",
+    "Robizone-v",
+    "Shigrodin",
+    "Tevcodyne",
+    "Uzone",
+    "Zolaphen",
     "fenilbutazona",
     "phenylbutazone",
     "phenylbutazonum"
@@ -30,11 +68,17 @@
       "kegg.drug:D00510",
       "lincs.smallmolecule:LSM-2219",
       "pdb-ccd:P1Z",
+      "pubmed:102794",
       "pubmed:11264893",
+      "pubmed:1249810",
+      "pubmed:1255663",
       "pubmed:12692637",
       "pubmed:13010905",
       "pubmed:13048452",
+      "pubmed:13215",
       "pubmed:13747451",
+      "pubmed:140243",
+      "pubmed:1800632",
       "pubmed:19614844",
       "pubmed:20176071",
       "pubmed:21668837",
@@ -43,11 +87,55 @@
       "pubmed:22245664",
       "pubmed:23369749",
       "pubmed:23525812",
+      "pubmed:2481715",
       "pubmed:25287371",
+      "pubmed:2607349",
       "pubmed:26090772",
       "pubmed:26808199",
+      "pubmed:2724294",
+      "pubmed:309950",
+      "pubmed:3100804",
+      "pubmed:3102742",
+      "pubmed:311385",
       "pubmed:3425858",
+      "pubmed:3760886",
+      "pubmed:3875725",
+      "pubmed:423183",
+      "pubmed:423202",
+      "pubmed:490552",
+      "pubmed:536991",
+      "pubmed:536992",
+      "pubmed:6094808",
+      "pubmed:6094812",
+      "pubmed:6241941",
+      "pubmed:6502598",
+      "pubmed:6606043",
+      "pubmed:6609233",
+      "pubmed:671456",
+      "pubmed:671461",
+      "pubmed:6772786",
+      "pubmed:6972450",
+      "pubmed:7086815",
+      "pubmed:7131493",
+      "pubmed:7205872",
+      "pubmed:722733",
+      "pubmed:722756",
+      "pubmed:722757",
+      "pubmed:7241523",
+      "pubmed:7381857",
+      "pubmed:7562922",
       "pubmed:7655439",
+      "pubmed:8151626",
+      "pubmed:833819",
+      "pubmed:833830",
+      "pubmed:8377020",
+      "pubmed:850248",
+      "pubmed:874954",
+      "pubmed:926121",
+      "pubmed:9399974",
+      "pubmed:940112",
+      "pubmed:950647",
+      "pubmed:950649",
       "reaxys:290080",
       "vsdb:1775",
       "wikipedia.en:Phenylbutazone"
@@ -147,9 +235,27 @@
     },
     {
       "database": "pubmed",
+      "id": "102794",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/102794/"
+    },
+    {
+      "database": "pubmed",
       "id": "11264893",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11264893/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1249810",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1249810/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1255663",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1255663/"
     },
     {
       "database": "pubmed",
@@ -171,9 +277,27 @@
     },
     {
       "database": "pubmed",
+      "id": "13215",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/13215/"
+    },
+    {
+      "database": "pubmed",
       "id": "13747451",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/13747451/"
+    },
+    {
+      "database": "pubmed",
+      "id": "140243",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/140243/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1800632",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1800632/"
     },
     {
       "database": "pubmed",
@@ -225,9 +349,21 @@
     },
     {
       "database": "pubmed",
+      "id": "2481715",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2481715/"
+    },
+    {
+      "database": "pubmed",
       "id": "25287371",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25287371/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2607349",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2607349/"
     },
     {
       "database": "pubmed",
@@ -243,15 +379,267 @@
     },
     {
       "database": "pubmed",
+      "id": "2724294",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2724294/"
+    },
+    {
+      "database": "pubmed",
+      "id": "309950",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/309950/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3100804",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3100804/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3102742",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3102742/"
+    },
+    {
+      "database": "pubmed",
+      "id": "311385",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/311385/"
+    },
+    {
+      "database": "pubmed",
       "id": "3425858",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/3425858/"
     },
     {
       "database": "pubmed",
+      "id": "3760886",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3760886/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3875725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3875725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "423183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/423183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "423202",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/423202/"
+    },
+    {
+      "database": "pubmed",
+      "id": "490552",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/490552/"
+    },
+    {
+      "database": "pubmed",
+      "id": "536991",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/536991/"
+    },
+    {
+      "database": "pubmed",
+      "id": "536992",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/536992/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094808",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094808/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6241941",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6241941/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6502598",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6502598/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6606043",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6606043/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6609233",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6609233/"
+    },
+    {
+      "database": "pubmed",
+      "id": "671456",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/671456/"
+    },
+    {
+      "database": "pubmed",
+      "id": "671461",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/671461/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6772786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6772786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6972450",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6972450/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7086815",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7086815/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7131493",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7131493/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7205872",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7205872/"
+    },
+    {
+      "database": "pubmed",
+      "id": "722733",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/722733/"
+    },
+    {
+      "database": "pubmed",
+      "id": "722756",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/722756/"
+    },
+    {
+      "database": "pubmed",
+      "id": "722757",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/722757/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7241523",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7241523/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7381857",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7381857/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7562922",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7562922/"
+    },
+    {
+      "database": "pubmed",
       "id": "7655439",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7655439/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8151626",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8151626/"
+    },
+    {
+      "database": "pubmed",
+      "id": "833819",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/833819/"
+    },
+    {
+      "database": "pubmed",
+      "id": "833830",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/833830/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8377020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8377020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "850248",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/850248/"
+    },
+    {
+      "database": "pubmed",
+      "id": "874954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/874954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "926121",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/926121/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9399974",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9399974/"
+    },
+    {
+      "database": "pubmed",
+      "id": "940112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/940112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "950647",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/950647/"
+    },
+    {
+      "database": "pubmed",
+      "id": "950649",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/950649/"
     },
     {
       "database": "reaxys",
@@ -339,6 +727,396 @@
       ]
     },
     {
+      "name": "Ambene",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Antadol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Artrizin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Azolid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Bizolin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Butacote",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Butadion",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Butadiona",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Butaject",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Butapirazol",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Butatron",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Butazolidin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Butoz",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Buzon",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Diphebuzol",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ecobutazone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Elmedal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Equipalazone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Equiphar",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Exrheudon n",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fenibutazona",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fenibutol",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fenylbutazon",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Flexazone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "G-13871",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Intrabutazone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Intrazone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mepha-butazon",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-25134",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Phebuzine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Phenbutazone",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -372,6 +1150,110 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Phenyzene",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pro-bute",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "R-3-ZON",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Robizone-v",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Shigrodin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tevcodyne",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Uzone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zolaphen",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

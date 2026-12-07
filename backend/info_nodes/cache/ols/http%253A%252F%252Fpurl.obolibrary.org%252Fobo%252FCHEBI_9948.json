@@ -5,6 +5,12 @@
     "A racemate comprising equimolar amounts of dexverapamil and (<i>S</i>)-verapamil. An L-type calcium channel blocker of the phenylalkylamine class, it is used (particularly as the hydrochloride salt) in the treatment of hypertension, angina pectoris and cardiac arrhythmia, and as a preventive medication for migraine."
   ],
   "synonyms": [
+    "CP-16,533-1",
+    "CP-165331",
+    "D-365",
+    "Iproveratril",
+    "NSC-272306NA",
+    "Verapamil slow release",
     "Verapamil",
     "rac-2-(3,4-dimethoxyphenyl)-5-{[2-(3,4-dimethoxyphenyl)ethyl](methyl)amino}-2-(propan-2-yl)pentanenitrile",
     "rac-2-(3,4-dimethoxyphenyl)-5-{[2-(3,4-dimethoxyphenyl)ethyl](methyl)amino}-2-(propan-2-yl)pentanenitrile",
@@ -27,24 +33,74 @@
       "pubmed:11454724",
       "pubmed:11975770",
       "pubmed:12454681",
+      "pubmed:1352353",
+      "pubmed:1352973",
       "pubmed:14681337",
+      "pubmed:1527786",
+      "pubmed:1552511",
+      "pubmed:1578489",
       "pubmed:16545584",
       "pubmed:17525564",
       "pubmed:17724247",
       "pubmed:18093581",
       "pubmed:18337499",
       "pubmed:19125880",
+      "pubmed:1920352",
+      "pubmed:2002473",
+      "pubmed:2033584",
+      "pubmed:2066995",
+      "pubmed:2066998",
+      "pubmed:2362267",
+      "pubmed:2427721",
+      "pubmed:2435902",
       "pubmed:24532601",
       "pubmed:24577794",
       "pubmed:25297337",
       "pubmed:25331694",
       "pubmed:25650380",
+      "pubmed:2579237",
       "pubmed:25968157",
       "pubmed:26046259",
       "pubmed:26504804",
       "pubmed:26553277",
       "pubmed:26567612",
+      "pubmed:3184128",
+      "pubmed:3346879",
+      "pubmed:3361580",
+      "pubmed:3981541",
+      "pubmed:4067990",
+      "pubmed:6304312",
+      "pubmed:7381857",
+      "pubmed:7452671",
+      "pubmed:7473567",
+      "pubmed:7608906",
+      "pubmed:7629817",
+      "pubmed:7763306",
+      "pubmed:7945455",
+      "pubmed:8094615",
+      "pubmed:8474099",
+      "pubmed:8496910",
+      "pubmed:8544183",
+      "pubmed:8570526",
+      "pubmed:8621716",
+      "pubmed:8709127",
+      "pubmed:8786364",
+      "pubmed:8831775",
       "pubmed:8861548",
+      "pubmed:8941391",
+      "pubmed:8960059",
+      "pubmed:8984151",
+      "pubmed:9187257",
+      "pubmed:9205004",
+      "pubmed:9392886",
+      "pubmed:9395229",
+      "pubmed:9461658",
+      "pubmed:9526572",
+      "pubmed:9544199",
+      "pubmed:9655880",
+      "pubmed:9767638",
+      "pubmed:9871565",
+      "pubmed:9873389",
       "reaxys:2825000",
       "wikipedia.en:Verapamil"
     ],
@@ -142,9 +198,39 @@
     },
     {
       "database": "pubmed",
+      "id": "1352353",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1352353/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1352973",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1352973/"
+    },
+    {
+      "database": "pubmed",
       "id": "14681337",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14681337/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1527786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1527786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1552511",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1552511/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1578489",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1578489/"
     },
     {
       "database": "pubmed",
@@ -184,6 +270,54 @@
     },
     {
       "database": "pubmed",
+      "id": "1920352",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1920352/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2002473",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2002473/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2033584",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2033584/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2066995",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2066995/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2066998",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2066998/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2362267",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2362267/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2427721",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2427721/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2435902",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2435902/"
+    },
+    {
+      "database": "pubmed",
       "id": "24532601",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24532601/"
@@ -211,6 +345,12 @@
       "id": "25650380",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25650380/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2579237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2579237/"
     },
     {
       "database": "pubmed",
@@ -244,9 +384,225 @@
     },
     {
       "database": "pubmed",
+      "id": "3184128",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3184128/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3346879",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3346879/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3361580",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3361580/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3981541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3981541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "4067990",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4067990/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6304312",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6304312/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7381857",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7381857/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7452671",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7452671/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7473567",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7473567/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7608906",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7608906/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7629817",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7629817/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7763306",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7763306/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7945455",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7945455/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8094615",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8094615/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8474099",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8474099/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8496910",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8496910/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8544183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8544183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8570526",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8570526/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8621716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8621716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8709127",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8709127/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8786364",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8786364/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8831775",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8831775/"
+    },
+    {
+      "database": "pubmed",
       "id": "8861548",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/8861548/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8941391",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8941391/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8960059",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8960059/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8984151",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8984151/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9187257",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9187257/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9205004",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9205004/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9392886",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9392886/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9395229",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9395229/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9461658",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9461658/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9526572",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9526572/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9544199",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9544199/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9655880",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9655880/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9767638",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9767638/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9871565",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9871565/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873389",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873389/"
     },
     {
       "database": "reaxys",
@@ -270,6 +626,84 @@
         {
           "database": null,
           "id": "IUPAC",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "CP-16,533-1",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "CP-165331",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "D-365",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Iproveratril",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-272306NA",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Verapamil slow release",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

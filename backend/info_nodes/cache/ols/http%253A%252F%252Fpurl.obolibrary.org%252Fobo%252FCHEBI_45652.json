@@ -13,9 +13,14 @@
     "Succinocholine",
     "Succinoylcholine",
     "Succinylbischoline",
+    "Succinylcholine cation",
+    "Succinylcholine ion",
     "Succinylcholine",
     "Succinyldicholine",
+    "Suxamethonium cation",
+    "Suxamethonium ion",
     "Suxamethonium",
+    "succinic acid, diester with choline",
     "suxamethonium"
   ],
   "annotation": {
@@ -32,10 +37,16 @@
       "pubmed:11123992",
       "pubmed:13063382",
       "pubmed:17667569",
+      "pubmed:18479118",
+      "pubmed:20020916",
+      "pubmed:21624500",
+      "pubmed:22194678",
       "pubmed:23223104",
       "pubmed:23838346",
       "pubmed:24018151",
+      "pubmed:26948801",
       "pubmed:29368335",
+      "pubmed:37468498",
       "pubmed:4032432",
       "pubmed:6196640",
       "pubmed:7526642",
@@ -144,6 +155,30 @@
     },
     {
       "database": "pubmed",
+      "id": "18479118",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18479118/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21624500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21624500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
       "id": "23223104",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23223104/"
@@ -162,9 +197,21 @@
     },
     {
       "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
       "id": "29368335",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29368335/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
     },
     {
       "database": "pubmed",
@@ -303,6 +350,32 @@
       ]
     },
     {
+      "name": "Succinylcholine cation",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Succinylcholine ion",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Succinylcholine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -329,6 +402,32 @@
       ]
     },
     {
+      "name": "Suxamethonium cation",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Suxamethonium ion",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Suxamethonium",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -336,6 +435,32 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "succinic acid, diester with choline",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "suxamethonium",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

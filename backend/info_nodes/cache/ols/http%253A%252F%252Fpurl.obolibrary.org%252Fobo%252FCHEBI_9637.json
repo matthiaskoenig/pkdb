@@ -17,18 +17,26 @@
     "BM02.015",
     "BM02015",
     "Demadex",
+    "Isemid",
     "JDL 464",
     "JDL-464",
     "Luprac",
     "N-(((1-methylethyl)amino)carbonyl)-4-((3-methylphenyl)amino)-3-pyridinesulfonamide",
     "N-(isopropylcarbamoyl)-4-[(3-methylphenyl)amino]pyridine-3-sulfonamide",
     "N-[(propan-2-yl)carbamoyl]-4-[(3-methylphenyl)amino]pyridine-3-sulfonamide",
+    "Soaanz",
+    "Torasemide anhydrous",
+    "Torem 10",
+    "Torem 2.5",
+    "Torem 5",
     "Torem",
     "Torsemide",
     "Unat",
+    "Upcard",
     "torasemida",
     "torasemide",
-    "torasemidum"
+    "torasemidum",
+    "torsemide"
   ],
   "annotation": {
     "charge": [
@@ -41,13 +49,26 @@
       "hmdb:HMDB0014359",
       "kegg.drug:D00382",
       "lincs.smallmolecule:LSM-2662",
+      "pubmed:14521410",
+      "pubmed:15646539",
+      "pubmed:16472241",
+      "pubmed:17870541",
+      "pubmed:18426954",
+      "pubmed:19445515",
+      "pubmed:19947605",
+      "pubmed:20022146",
+      "pubmed:20070106",
       "pubmed:21391491",
       "pubmed:21906812",
       "pubmed:22030290",
+      "pubmed:22194678",
       "pubmed:22364690",
       "pubmed:22407343",
+      "pubmed:22931300",
+      "pubmed:22961681",
       "pubmed:23013124",
       "pubmed:23237447",
+      "pubmed:23571415",
       "pubmed:23792294",
       "pubmed:23837587",
       "pubmed:23877845",
@@ -56,6 +77,8 @@
       "pubmed:24367917",
       "pubmed:24432564",
       "pubmed:24554915",
+      "pubmed:26948801",
+      "pubmed:27839686",
       "pubmed:28891228",
       "pubmed:29488197",
       "pubmed:30649675",
@@ -67,6 +90,10 @@
       "pubmed:32098657",
       "pubmed:32302808",
       "pubmed:32411731",
+      "pubmed:34355177",
+      "pubmed:37468498",
+      "pubmed:38318365",
+      "pubmed:9703469",
       "reaxys:498515",
       "wikipedia.en:Torasemide"
     ],
@@ -149,6 +176,60 @@
     },
     {
       "database": "pubmed",
+      "id": "14521410",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14521410/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19445515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19445515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19947605",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19947605/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20022146",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20022146/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
+    },
+    {
+      "database": "pubmed",
       "id": "21391491",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21391491/"
@@ -167,6 +248,12 @@
     },
     {
       "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
       "id": "22364690",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22364690/"
@@ -179,6 +266,18 @@
     },
     {
       "database": "pubmed",
+      "id": "22931300",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22931300/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
       "id": "23013124",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23013124/"
@@ -188,6 +287,12 @@
       "id": "23237447",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23237447/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
     },
     {
       "database": "pubmed",
@@ -236,6 +341,18 @@
       "id": "24554915",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24554915/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27839686",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27839686/"
     },
     {
       "database": "pubmed",
@@ -302,6 +419,30 @@
       "id": "32411731",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/32411731/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34355177",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34355177/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9703469",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9703469/"
     },
     {
       "database": "reaxys",
@@ -474,6 +615,19 @@
       ]
     },
     {
+      "name": "Isemid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "JDL 464",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -552,6 +706,71 @@
       ]
     },
     {
+      "name": "Soaanz",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Torasemide anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Torem 10",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Torem 2.5",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Torem 5",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Torem",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -591,6 +810,19 @@
       ]
     },
     {
+      "name": "Upcard",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "torasemida",
       "scope": "hasRelatedSynonym",
       "type": "INN",
@@ -624,6 +856,19 @@
         {
           "database": null,
           "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "torsemide",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

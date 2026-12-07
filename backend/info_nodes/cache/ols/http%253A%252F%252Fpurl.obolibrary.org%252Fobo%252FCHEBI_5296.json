@@ -8,9 +8,12 @@
     "2,2-Dimethyl-5-(2,5-xylyloxy)valeric acid",
     "5-(2,5-dimethylphenoxy)-2,2-dimethylpentanoic acid",
     "5-(2,5-dimethylphenoxy)-2,2-dimethylpentanoic acid",
+    "CI-719",
+    "Emfib",
     "Gemfibrozil",
     "Gemfibrozilo",
     "Lopid",
+    "NSC-757024",
     "gemfibrozil",
     "gemfibrozilum"
   ],
@@ -28,6 +31,56 @@
       "patent:DE1925423",
       "patent:US3674836",
       "patent:US4126637",
+      "pubmed:10891117",
+      "pubmed:11859010",
+      "pubmed:12161152",
+      "pubmed:14521410",
+      "pubmed:15646539",
+      "pubmed:15664862",
+      "pubmed:16216504",
+      "pubmed:16472241",
+      "pubmed:16680159",
+      "pubmed:17428028",
+      "pubmed:17485213",
+      "pubmed:17507225",
+      "pubmed:17548493",
+      "pubmed:17562808",
+      "pubmed:18063225",
+      "pubmed:18533710",
+      "pubmed:18768239",
+      "pubmed:18819730",
+      "pubmed:18826205",
+      "pubmed:18834112",
+      "pubmed:19064319",
+      "pubmed:19121550",
+      "pubmed:19450906",
+      "pubmed:19663428",
+      "pubmed:19811915",
+      "pubmed:19817384",
+      "pubmed:19962217",
+      "pubmed:20014752",
+      "pubmed:20020916",
+      "pubmed:20399654",
+      "pubmed:20471838",
+      "pubmed:20542691",
+      "pubmed:20553011",
+      "pubmed:20799726",
+      "pubmed:20829430",
+      "pubmed:20843939",
+      "pubmed:20926620",
+      "pubmed:21282406",
+      "pubmed:21624500",
+      "pubmed:21889235",
+      "pubmed:21930379",
+      "pubmed:22194678",
+      "pubmed:22409598",
+      "pubmed:22541068",
+      "pubmed:2913302",
+      "pubmed:3163736",
+      "pubmed:3669005",
+      "pubmed:6747995",
+      "pubmed:6864730",
+      "pubmed:9526571",
       "wikipedia.en:Gemfibrozil"
     ],
     "generalized_empirical_formula": [
@@ -126,6 +179,306 @@
       "url": "https://www.google.com/patents/US4126637"
     },
     {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11859010",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11859010/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12161152",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12161152/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14521410",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14521410/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15664862",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15664862/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16216504",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16216504/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16680159",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16680159/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17428028",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17428028/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17485213",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17485213/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17507225",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17507225/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17548493",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17548493/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17562808",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17562808/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18063225",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18063225/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18533710",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18533710/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18768239",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18768239/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18819730",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18819730/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18826205",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18826205/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19064319",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19064319/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19121550",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19121550/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19450906",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19450906/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19663428",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19663428/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19811915",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19811915/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19817384",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19817384/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19962217",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19962217/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20399654",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20399654/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20471838",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20471838/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20542691",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20542691/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20799726",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20799726/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20829430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20829430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20926620",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20926620/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21282406",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21282406/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21624500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21624500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21889235",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21889235/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21930379",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21930379/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22409598",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22409598/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22541068",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22541068/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2913302",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2913302/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3163736",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3163736/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3669005",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3669005/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6747995",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6747995/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6864730",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6864730/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9526571",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9526571/"
+    },
+    {
       "database": "wikipedia.en",
       "id": "Gemfibrozil",
       "description": "wikipedia.en",
@@ -199,6 +552,32 @@
       ]
     },
     {
+      "name": "CI-719",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Emfib",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Gemfibrozil",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -232,6 +611,19 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-757024",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

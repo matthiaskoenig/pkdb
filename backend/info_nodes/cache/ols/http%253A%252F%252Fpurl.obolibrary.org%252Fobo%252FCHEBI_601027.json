@@ -8,7 +8,10 @@
     "(2S,4S,5S,7S)-5-amino-N-(3-amino-2,2-dimethyl-3-oxopropyl)-4-hydroxy-7-[4-methoxy-3-(3-methoxypropoxy)benzyl]-8-methyl-2-(propan-2-yl)nonanamide",
     "(2S,4S,5S,7S)-5-amino-N-(3-amino-2,2-dimethyl-3-oxopropyl)-4-hydroxy-7-[4-methoxy-3-(3-methoxypropoxy)benzyl]-8-methyl-2-(propan-2-yl)nonanamide",
     "SPP 100",
-    "aliskiren"
+    "SPP-100",
+    "aliskiren",
+    "aliskirene",
+    "aliskireno"
   ],
   "annotation": {
     "charge": [
@@ -24,6 +27,26 @@
       "pdb-ccd:C41",
       "pubmed:19358611",
       "pubmed:19457666",
+      "pubmed:19615901",
+      "pubmed:19959358",
+      "pubmed:20731374",
+      "pubmed:21112780",
+      "pubmed:21497958",
+      "pubmed:21708467",
+      "pubmed:22194678",
+      "pubmed:22621689",
+      "pubmed:24900262",
+      "pubmed:25728416",
+      "pubmed:26363506",
+      "pubmed:26948801",
+      "pubmed:27687967",
+      "pubmed:27774132",
+      "pubmed:28601508",
+      "pubmed:29754833",
+      "pubmed:32247750",
+      "pubmed:35939295",
+      "pubmed:35978678",
+      "pubmed:37468498",
       "wikipedia.en:Aliskiren"
     ],
     "generalized_empirical_formula": [
@@ -126,6 +149,126 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/19457666/"
     },
     {
+      "database": "pubmed",
+      "id": "19615901",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19615901/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19959358",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19959358/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20731374",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20731374/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21112780",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21112780/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21497958",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21497958/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21708467",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21708467/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22621689",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22621689/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24900262",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24900262/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25728416",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25728416/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26363506",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26363506/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27687967",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27687967/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27774132",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27774132/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28601508",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28601508/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29754833",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29754833/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32247750",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32247750/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35939295",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35939295/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35978678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35978678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
       "database": "wikipedia.en",
       "id": "Aliskiren",
       "description": "wikipedia.en",
@@ -173,6 +316,19 @@
       ]
     },
     {
+      "name": "SPP-100",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "aliskiren",
       "scope": "hasRelatedSynonym",
       "type": "INN",
@@ -180,6 +336,32 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "aliskirene",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "aliskireno",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

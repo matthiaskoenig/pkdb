@@ -5,13 +5,21 @@
     "A 29-amino acid peptide hormone consisting of His, Ser, Gln, Gly, Thr, Phe, Thr, Ser, Asp, Tyr, Ser, Lys, Tyr, Leu, Asp, Ser, Arg, Arg, Ala, Gln, Asp, Phe, Val, Gln, Trp, Leu, Met, Asn and Thr residues joined in sequence."
   ],
   "synonyms": [
+    "Baqsimi",
+    "Glucagon (recombinant dna origin)",
     "Glucagon",
+    "Glucagon, human",
+    "Glucagon, pig",
+    "Glucagon, porcine",
     "Glucagone",
+    "Gvoke hypopen",
+    "Gvoke kit",
     "HSQGTFTSDYSKYLDSRRAQDFVQWLMNT",
     "His-Ser-Gln-Gly-Thr-Phe-Thr-Ser-Asp-Tyr-Ser-Lys-Tyr-Leu-Asp-Ser-Arg-Arg-Ala-Gln-Asp-Phe-Val-Gln-Trp-Leu-Met-Asn-Thr",
     "His-ser-glu(nh2)-gly-thr-phe-thr-ser-asp-tyr-ser-lys-tyr-leu-asp-ser-arg-arg-ala-glu(NH2)-asp-phe-val-glu(NH2)-trp-leu-met-asp(NH2)-thr",
     "L-histidyl-L-seryl-L-glutaminylglycyl-L-threonyl-L-phenylalanyl-L-threonyl-L-seryl-L-alpha-aspartyl-L-tyrosyl-L-seryl-L-lysyl-L-tyrosyl-L-leucyl-L-alpha-aspartyl-L-seryl-L-arginyl-L-arginyl-L-alanyl-L-glutaminyl-L-alpha-aspartyl-L-phenylalanyl-L-valyl-L-glutaminyl-L-tryptophyl-L-leucyl-L-methionyl-L-asparaginyl-L-threonine",
     "L-histidyl-L-seryl-L-glutaminylglycyl-L-threonyl-L-phenylalanyl-L-threonyl-L-seryl-L-alpha-aspartyl-L-tyrosyl-L-seryl-L-lysyl-L-tyrosyl-L-leucyl-L-alpha-aspartyl-L-seryl-L-arginyl-L-arginyl-L-alanyl-L-glutaminyl-L-alpha-aspartyl-L-phenylalanyl-L-valyl-L-glutaminyl-L-tryptophyl-L-leucyl-L-methionyl-L-asparaginyl-L-threonine",
+    "Ogluo",
     "glucagon",
     "glucagonum"
   ],
@@ -26,8 +34,13 @@
       "drugcentral:2994",
       "kegg.compound:C01501",
       "kegg.drug:D00116",
+      "pubmed:10794689",
+      "pubmed:11311060",
+      "pubmed:11543679",
+      "pubmed:19597507",
       "pubmed:21940356",
       "pubmed:22014161",
+      "pubmed:22103243",
       "pubmed:22154917",
       "pubmed:22166985",
       "pubmed:22167521",
@@ -40,6 +53,20 @@
       "pubmed:22399501",
       "pubmed:22438981",
       "pubmed:22454291",
+      "pubmed:22650618",
+      "pubmed:27509198",
+      "pubmed:28448133",
+      "pubmed:28772236",
+      "pubmed:29153547",
+      "pubmed:29879354",
+      "pubmed:3039134",
+      "pubmed:32682196",
+      "pubmed:33422984",
+      "pubmed:34506138",
+      "pubmed:35978682",
+      "pubmed:38117235",
+      "pubmed:6699876",
+      "pubmed:9258362",
       "reaxys:13191924",
       "wikipedia.en:Glucagon"
     ],
@@ -122,6 +149,30 @@
     },
     {
       "database": "pubmed",
+      "id": "10794689",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10794689/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11311060",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11311060/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11543679",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11543679/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19597507",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19597507/"
+    },
+    {
+      "database": "pubmed",
       "id": "21940356",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21940356/"
@@ -131,6 +182,12 @@
       "id": "22014161",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22014161/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22103243",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22103243/"
     },
     {
       "database": "pubmed",
@@ -205,6 +262,90 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/22454291/"
     },
     {
+      "database": "pubmed",
+      "id": "22650618",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22650618/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27509198",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27509198/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28448133",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28448133/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28772236",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28772236/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29153547",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29153547/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29879354",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29879354/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3039134",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3039134/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32682196",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32682196/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33422984",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33422984/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34506138",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34506138/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35978682",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35978682/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38117235",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38117235/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6699876",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6699876/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9258362",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9258362/"
+    },
+    {
       "database": "reaxys",
       "id": "13191924",
       "description": "reaxys",
@@ -232,6 +373,32 @@
       ]
     },
     {
+      "name": "Baqsimi",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glucagon (recombinant dna origin)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Glucagon",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -245,6 +412,45 @@
       ]
     },
     {
+      "name": "Glucagon, human",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glucagon, pig",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glucagon, porcine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Glucagone",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -252,6 +458,32 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Gvoke hypopen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Gvoke kit",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -304,6 +536,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ogluo",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

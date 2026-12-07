@@ -25,6 +25,17 @@
       "kegg.compound:C13650",
       "patent:BE629007",
       "patent:US3157573",
+      "pubmed:10213372",
+      "pubmed:12502361",
+      "pubmed:18834112",
+      "pubmed:19422230",
+      "pubmed:20020916",
+      "pubmed:20185316",
+      "pubmed:21976620",
+      "pubmed:22961681",
+      "pubmed:37284689",
+      "pubmed:37468498",
+      "pubmed:38318365",
       "wikipedia.en:Debrisoquine"
     ],
     "generalized_empirical_formula": [
@@ -109,6 +120,72 @@
       "id": "US3157573",
       "description": "patent",
       "url": "https://www.google.com/patents/US3157573"
+    },
+    {
+      "database": "pubmed",
+      "id": "10213372",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10213372/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12502361",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12502361/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19422230",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19422230/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21976620",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21976620/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37284689",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37284689/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
     },
     {
       "database": "wikipedia.en",

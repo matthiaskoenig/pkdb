@@ -7,6 +7,8 @@
     "2-chloro-2-difluoromethoxy-1,1,1-trifluoroethane",
     "2-chloro-2-difluoromethoxy-1,1,1-trifluoroethane",
     "Aerrane",
+    "COMPOUND 469",
+    "COMPOUND-469",
     "Ethane",
     "Forane",
     "Forene",
@@ -25,6 +27,14 @@
       "drugcentral:1493",
       "kegg.compound:C07518",
       "kegg.drug:D00545",
+      "pubmed:15646539",
+      "pubmed:16472241",
+      "pubmed:17544548",
+      "pubmed:20014752",
+      "pubmed:22194678",
+      "pubmed:31260312",
+      "pubmed:7108906",
+      "pubmed:8941388",
       "vsdb:1804",
       "wikipedia.en:Isoflurane"
     ],
@@ -100,6 +110,54 @@
       "url": null
     },
     {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17544548",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17544548/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31260312",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31260312/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7108906",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7108906/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8941388",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8941388/"
+    },
+    {
       "database": "vsdb",
       "id": "1804",
       "description": "vsdb",
@@ -160,6 +218,32 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "COMPOUND 469",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "COMPOUND-469",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

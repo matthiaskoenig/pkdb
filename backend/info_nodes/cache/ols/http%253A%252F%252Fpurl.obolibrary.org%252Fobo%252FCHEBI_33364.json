@@ -4,7 +4,9 @@
   "description": [],
   "synonyms": [
     "78Pt",
+    "C.i. 77795",
     "Platin",
+    "Platina l",
     "Pt",
     "platine",
     "platino",
@@ -101,6 +103,19 @@
       ]
     },
     {
+      "name": "C.i. 77795",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Platin",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -108,6 +123,19 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Platina l",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

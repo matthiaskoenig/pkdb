@@ -14,6 +14,7 @@
     "N(4)-(7-chloro-4-quinolinyl)-N(1),N(1)-diethyl-1,4-pentanediamine",
     "N(4)-(7-chloroquinolin-4-yl)-N(1),N(1)-diethylpentane-1,4-diamine",
     "N(4)-(7-chloroquinolin-4-yl)-N(1),N(1)-diethylpentane-1,4-diamine",
+    "NSC-187208",
     "Nivaquine B",
     "Resoquine",
     "Reumachlor",
@@ -38,8 +39,26 @@
       "patent:DE683692",
       "patent:US2233970",
       "pdb-ccd:CLQ",
+      "pubmed:10201823",
+      "pubmed:10406648",
+      "pubmed:10425085",
+      "pubmed:10447961",
+      "pubmed:10579825",
+      "pubmed:10649984",
+      "pubmed:10691682",
+      "pubmed:10869210",
+      "pubmed:10891117",
+      "pubmed:10893302",
+      "pubmed:10966746",
+      "pubmed:11000043",
+      "pubmed:11076547",
       "pubmed:11198399",
+      "pubmed:117107",
+      "pubmed:1294700",
+      "pubmed:137981",
+      "pubmed:1597862",
       "pubmed:17594118",
+      "pubmed:1800638",
       "pubmed:18052874",
       "pubmed:19426658",
       "pubmed:23288916",
@@ -50,6 +69,38 @@
       "pubmed:23852712",
       "pubmed:23891850",
       "pubmed:25285162",
+      "pubmed:2657065",
+      "pubmed:2838633",
+      "pubmed:3279208",
+      "pubmed:6387056",
+      "pubmed:6708048",
+      "pubmed:7528786",
+      "pubmed:7608890",
+      "pubmed:8176713",
+      "pubmed:8182707",
+      "pubmed:8229016",
+      "pubmed:8254346",
+      "pubmed:8289064",
+      "pubmed:8450319",
+      "pubmed:8544179",
+      "pubmed:8759172",
+      "pubmed:8786363",
+      "pubmed:8893847",
+      "pubmed:8984156",
+      "pubmed:9046333",
+      "pubmed:9134742",
+      "pubmed:9170288",
+      "pubmed:9249972",
+      "pubmed:9249982",
+      "pubmed:9358645",
+      "pubmed:9371235",
+      "pubmed:9526568",
+      "pubmed:9644053",
+      "pubmed:9644055",
+      "pubmed:9784111",
+      "pubmed:9836608",
+      "pubmed:9917283",
+      "pubmed:9925735",
       "reaxys:482809",
       "wikipedia.en:Chloroquine"
     ],
@@ -162,15 +213,123 @@
     },
     {
       "database": "pubmed",
+      "id": "10201823",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10201823/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10406648",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10406648/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10425085",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10425085/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10447961",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10447961/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10579825",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10579825/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10649984",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10649984/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10691682",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10691682/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10869210",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10869210/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10893302",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10893302/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10966746",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10966746/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11000043",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11000043/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11076547",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11076547/"
+    },
+    {
+      "database": "pubmed",
       "id": "11198399",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11198399/"
     },
     {
       "database": "pubmed",
+      "id": "117107",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/117107/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1294700",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1294700/"
+    },
+    {
+      "database": "pubmed",
+      "id": "137981",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/137981/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1597862",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1597862/"
+    },
+    {
+      "database": "pubmed",
       "id": "17594118",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17594118/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1800638",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1800638/"
     },
     {
       "database": "pubmed",
@@ -231,6 +390,198 @@
       "id": "25285162",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25285162/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2657065",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2657065/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2838633",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2838633/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3279208",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3279208/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6387056",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6387056/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6708048",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6708048/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7528786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7528786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7608890",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7608890/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8176713",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8176713/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8182707",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8182707/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8229016",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8229016/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8254346",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8254346/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8289064",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8289064/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8450319",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8450319/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8544179",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8544179/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8759172",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8759172/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8786363",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8786363/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8893847",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8893847/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8984156",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8984156/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9046333",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9046333/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9134742",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9134742/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9170288",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9170288/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9249972",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9249972/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9249982",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9249982/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9358645",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9358645/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9371235",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9371235/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9526568",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9526568/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9644053",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9644053/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9644055",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9644055/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9784111",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9784111/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9836608",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9836608/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9917283",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9917283/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9925735",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9925735/"
     },
     {
       "database": "reaxys",
@@ -358,6 +709,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-187208",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

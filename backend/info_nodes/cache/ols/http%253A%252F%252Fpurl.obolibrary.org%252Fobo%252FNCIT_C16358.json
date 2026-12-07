@@ -10,7 +10,7 @@
     "Body mass index (BMI) [Ratio]",
     "Body mass index",
     "Quetelet Index",
-    "Vital Signs – BMI",
+    "Vital Signs \u2013 BMI",
     "bmi",
     "body mass index"
   ],
@@ -119,7 +119,7 @@
       "xrefs": []
     },
     {
-      "name": "Vital Signs – BMI",
+      "name": "Vital Signs \u2013 BMI",
       "scope": "hasExactSynonym",
       "type": null,
       "xrefs": []

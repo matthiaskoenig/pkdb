@@ -8,16 +8,34 @@
     "(-)-delta9-trans-Tetrahydrocannabinol",
     "(6aR,10aR)-6,6,9-trimethyl-3-pentyl-6a,7,8,10a-tetrahydro-6H-benzo[c]chromen-1-ol",
     "(6aR,10aR)-6,6,9-trimethyl-3-pentyl-6a,7,8,10a-tetrahydro-6H-benzo[c]chromen-1-ol",
+    ".delta.-9-tetrahydrocannabinol",
+    ".delta.1-thc",
+    ".delta.9-tetrahydrocannabinol",
+    ".delta.9-thc",
     "1-trans-delta-9-Tetrahydrocannabinol",
     "3-Pentyl-6,6,9-trimethyl-6a,7,8,10a-tetrahydro-6H-dibenzo(b,d)pyran-1-ol",
     "6,6,9-Trimethyl-3-pentyl-6a,7,8,10a-tetrahydro-6H-benzo[c]chromen-1-ol",
+    "ABBOTT 40566",
+    "ABBOTT-40566",
     "Delta(1)-tetrahydrocannabinol",
     "Delta(9)-THC",
     "Delta(9)-tetrahydrocannabinol",
+    "Delta-9-tetrahydrocannabinol",
+    "Delta-9-thc",
+    "Dronabinol component of ad-313",
+    "Dronabinol component of ad313",
+    "Dronabinol component of sci-110",
     "Dronabinol",
     "Dronabinolum",
+    "J882F",
+    "NSC-134454",
+    "QCD 84924",
+    "QCD-84924",
+    "SP 104",
+    "SP-104",
     "Syndros",
     "Tetrahydrocannabinol",
+    "Tetrahydrocannabinols (-)-trans-.delta.9-form",
     "delta9-Tetrahydrocannabinol",
     "dronabinol"
   ],
@@ -35,9 +53,37 @@
       "knapsack:C00002675",
       "metacyc.compound:CPD-7172",
       "pdb-ccd:TCI",
+      "pubmed:10882356",
+      "pubmed:10891117",
+      "pubmed:11020293",
+      "pubmed:12061889",
+      "pubmed:1317925",
+      "pubmed:14505654",
+      "pubmed:14971904",
+      "pubmed:1507202",
       "pubmed:15190053",
+      "pubmed:16005223",
+      "pubmed:16078824",
+      "pubmed:16408004",
+      "pubmed:16420041",
+      "pubmed:16472241",
       "pubmed:16511162",
+      "pubmed:1659638",
+      "pubmed:17257842",
+      "pubmed:17531479",
+      "pubmed:17870541",
+      "pubmed:17919913",
+      "pubmed:18426954",
+      "pubmed:18522867",
+      "pubmed:18681481",
+      "pubmed:20079638",
+      "pubmed:20356305",
+      "pubmed:20621488",
+      "pubmed:20943404",
+      "pubmed:21055935",
       "pubmed:21310551",
+      "pubmed:2155318",
+      "pubmed:2158563",
       "pubmed:21590520",
       "pubmed:21671456",
       "pubmed:21803011",
@@ -49,6 +95,28 @@
       "pubmed:22680341",
       "pubmed:22722508",
       "pubmed:22807156",
+      "pubmed:2738895",
+      "pubmed:2989518",
+      "pubmed:448688",
+      "pubmed:556775",
+      "pubmed:6296389",
+      "pubmed:6681843",
+      "pubmed:6690685",
+      "pubmed:6827538",
+      "pubmed:691006",
+      "pubmed:7086846",
+      "pubmed:722729",
+      "pubmed:7420350",
+      "pubmed:7636873",
+      "pubmed:8057304",
+      "pubmed:817021",
+      "pubmed:8809166",
+      "pubmed:8831752",
+      "pubmed:915915",
+      "pubmed:9357528",
+      "pubmed:9379442",
+      "pubmed:966252",
+      "pubmed:9784115",
       "reaxys:4354308",
       "wikipedia.en:Tetrahydrocannabinol"
     ],
@@ -152,9 +220,87 @@
     },
     {
       "database": "pubmed",
+      "id": "10882356",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10882356/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11020293",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11020293/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12061889",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12061889/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1317925",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1317925/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14505654",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14505654/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1507202",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1507202/"
+    },
+    {
+      "database": "pubmed",
       "id": "15190053",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15190053/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16005223",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16005223/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16078824",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16078824/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16408004",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16408004/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16420041",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16420041/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
     },
     {
       "database": "pubmed",
@@ -164,9 +310,99 @@
     },
     {
       "database": "pubmed",
+      "id": "1659638",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1659638/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17257842",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17257842/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17531479",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17531479/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17919913",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17919913/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18522867",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18522867/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18681481",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18681481/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20079638",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20079638/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20356305",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20356305/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20621488",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20621488/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20943404",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20943404/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21055935",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21055935/"
+    },
+    {
+      "database": "pubmed",
       "id": "21310551",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21310551/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2155318",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2155318/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2158563",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2158563/"
     },
     {
       "database": "pubmed",
@@ -235,6 +471,138 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/22807156/"
     },
     {
+      "database": "pubmed",
+      "id": "2738895",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2738895/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2989518",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2989518/"
+    },
+    {
+      "database": "pubmed",
+      "id": "448688",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/448688/"
+    },
+    {
+      "database": "pubmed",
+      "id": "556775",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/556775/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6296389",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6296389/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6681843",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6681843/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6690685",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6690685/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6827538",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6827538/"
+    },
+    {
+      "database": "pubmed",
+      "id": "691006",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/691006/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7086846",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7086846/"
+    },
+    {
+      "database": "pubmed",
+      "id": "722729",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/722729/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7420350",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7420350/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7636873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7636873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8057304",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8057304/"
+    },
+    {
+      "database": "pubmed",
+      "id": "817021",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/817021/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8809166",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8809166/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8831752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8831752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "915915",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/915915/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9357528",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9357528/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9379442",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9379442/"
+    },
+    {
+      "database": "pubmed",
+      "id": "966252",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/966252/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9784115",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9784115/"
+    },
+    {
       "database": "reaxys",
       "id": "4354308",
       "description": "reaxys",
@@ -288,6 +656,58 @@
       ]
     },
     {
+      "name": ".delta.-9-tetrahydrocannabinol",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": ".delta.1-thc",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": ".delta.9-tetrahydrocannabinol",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": ".delta.9-thc",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "1-trans-delta-9-Tetrahydrocannabinol",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -321,6 +741,32 @@
         {
           "database": null,
           "id": "nist",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ABBOTT 40566",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ABBOTT-40566",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -366,6 +812,71 @@
       ]
     },
     {
+      "name": "Delta-9-tetrahydrocannabinol",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Delta-9-thc",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dronabinol component of ad-313",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dronabinol component of ad313",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dronabinol component of sci-110",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Dronabinol",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -386,6 +897,84 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "J882F",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-134454",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "QCD 84924",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "QCD-84924",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SP 104",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "SP-104",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -418,6 +1007,19 @@
       ]
     },
     {
+      "name": "Tetrahydrocannabinols (-)-trans-.delta.9-form",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "delta9-Tetrahydrocannabinol",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -425,6 +1027,19 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "dronabinol",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

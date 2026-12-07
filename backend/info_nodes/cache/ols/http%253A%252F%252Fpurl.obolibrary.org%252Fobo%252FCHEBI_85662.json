@@ -7,6 +7,8 @@
   "synonyms": [
     "AQVE-10010",
     "AVE 0010",
+    "AVE 010",
+    "AVE-010",
     "AVE0010",
     "Adlyxin",
     "DesPro38Exendin-4(1-39)-Lys6-NH2",
@@ -15,8 +17,10 @@
     "H-L-His-Gly-L-Glu-Gly-L-Thr-L-Phe-L-Thr-L-Ser-L-Asp-L-Leu-L-Ser-L-Lys-L-Gln-L-Met-L-Glu-L-Glu-L-Glu-L-Ala-L-Val-L-Arg-L-Leu-L-Phe-L-Ile-L-Glu-L-Trp-L-Leu-L-Lys-L-Asn-Gly-Gly-L-Pro-L-Ser-L-Ser-Gly-L-Ala-L-Pro-L-Pro-L-Ser-L-Lys-L-Lys-L-Lys-L-Lys-L-Lys-L-Lys-NH2",
     "L-histidylglycyl-L-alpha-glutamylglycyl-L-threonyl-L-phenylalanyl-L-threonyl-L-seryl-L-alpha-aspartyl-L-leucyl-L-seryl-L-lysyl-L-glutaminyl-L-methionyl-L-alpha-glutamyl-L-alpha-glutamyl-L-alpha-glutamyl-L-alanyl-L-valyl-L-arginyl-L-leucyl-L-phenylalanyl-L-isoleucyl-L-alpha-glutamyl-L-tryptophyl-L-leucyl-L-lysyl-L-asparaginylglycylglycyl-L-prolyl-L-seryl-L-serylglycyl-L-alanyl-L-prolyl-L-prolyl-L-seryl-L-lysyl-L-lysyl-L-lysyl-L-lysyl-L-lysyl-L-lysinamide",
     "L-histidylglycyl-L-alpha-glutamylglycyl-L-threonyl-L-phenylalanyl-L-threonyl-L-seryl-L-alpha-aspartyl-L-leucyl-L-seryl-L-lysyl-L-glutaminyl-L-methionyl-L-alpha-glutamyl-L-alpha-glutamyl-L-alpha-glutamyl-L-alanyl-L-valyl-L-arginyl-L-leucyl-L-phenylalanyl-L-isoleucyl-L-alpha-glutamyl-L-tryptophyl-L-leucyl-L-lysyl-L-asparaginylglycylglycyl-L-prolyl-L-seryl-L-serylglycyl-L-alanyl-L-prolyl-L-prolyl-L-seryl-L-lysyl-L-lysyl-L-lysyl-L-lysyl-L-lysyl-L-lysinamide",
+    "Lixisenatide component of soliqua 100/33",
     "Lyxumia",
     "ZP 10",
+    "ZP-10",
     "ZP10A peptide",
     "des-38-proline-exendine-4 (Heloderma suspectum)-(1-39)-peptidylpenta-L-lysyl-L-lysinamide",
     "lixisenatida",
@@ -80,6 +84,7 @@
       "pubmed:27311491",
       "pubmed:27319011",
       "pubmed:27341040",
+      "pubmed:38691890",
       "reaxys:23952540",
       "wikipedia.en:Lixisenatide"
     ],
@@ -437,6 +442,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/27341040/"
     },
     {
+      "database": "pubmed",
+      "id": "38691890",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38691890/"
+    },
+    {
       "database": "reaxys",
       "id": "23952540",
       "description": "reaxys",
@@ -484,6 +495,32 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "AVE 010",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "AVE-010",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -581,6 +618,19 @@
       ]
     },
     {
+      "name": "Lixisenatide component of soliqua 100/33",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Lyxumia",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -601,6 +651,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ZP-10",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

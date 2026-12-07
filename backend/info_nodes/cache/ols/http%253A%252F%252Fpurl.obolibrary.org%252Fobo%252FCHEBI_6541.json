@@ -9,7 +9,18 @@
     "(2-butyl-4-chloro-1-{[2'-(1H-tetrazol-5-yl)[1,1'-biphenyl]-4-yl]methyl}-1H-imidazol-5-yl)methanol",
     "(2-butyl-4-chloro-1-{[2'-(1H-tetrazol-5-yl)biphenyl-4-yl]methyl}-1H-imidazol-5-yl)methanol",
     "2-n-butyl-4-chloro-5-hydroxymethyl-1-[(2'-(1H-tetrazol-5-yl)biphenyl-4-yl)methyl]imidazole",
+    "Angizaar",
+    "Dup-89",
+    "E-3174",
+    "EXP3174",
+    "Exp-3174",
+    "HGP-1405",
+    "HGP1405",
+    "Losartan carboxylic acid",
     "Losartan",
+    "Losartic",
+    "Lozap",
+    "NSC-758699",
     "losartan"
   ],
   "annotation": {
@@ -26,19 +37,69 @@
       "lincs.smallmolecule:LSM-3701",
       "patent:EP253310",
       "patent:US5138069",
+      "pubmed:10049739",
+      "pubmed:10579816",
+      "pubmed:10669559",
+      "pubmed:10725273",
+      "pubmed:10836148",
       "pubmed:11115412",
       "pubmed:11589260",
+      "pubmed:11895100",
+      "pubmed:12182875",
       "pubmed:12561964",
+      "pubmed:12593652",
+      "pubmed:1433184",
+      "pubmed:1469703",
+      "pubmed:15115399",
+      "pubmed:15537355",
+      "pubmed:15646539",
       "pubmed:15703421",
+      "pubmed:1635064",
+      "pubmed:1875348",
       "pubmed:18800450",
       "pubmed:18800451",
       "pubmed:18800458",
       "pubmed:18940180",
+      "pubmed:1895308",
+      "pubmed:1920360",
       "pubmed:31299855",
       "pubmed:31613648",
       "pubmed:31636311",
       "pubmed:31893179",
       "pubmed:32048541",
+      "pubmed:7473594",
+      "pubmed:7490730",
+      "pubmed:7562905",
+      "pubmed:7636853",
+      "pubmed:7799401",
+      "pubmed:7932534",
+      "pubmed:7990105",
+      "pubmed:8057285",
+      "pubmed:8064808",
+      "pubmed:8120871",
+      "pubmed:8230127",
+      "pubmed:8246227",
+      "pubmed:8246245",
+      "pubmed:8258826",
+      "pubmed:8277505",
+      "pubmed:8277506",
+      "pubmed:8340920",
+      "pubmed:8355255",
+      "pubmed:8360871",
+      "pubmed:8360879",
+      "pubmed:8410980",
+      "pubmed:8421274",
+      "pubmed:8487261",
+      "pubmed:8496939",
+      "pubmed:8510101",
+      "pubmed:8568823",
+      "pubmed:8576904",
+      "pubmed:8621716",
+      "pubmed:8667363",
+      "pubmed:8978851",
+      "pubmed:9046346",
+      "pubmed:9083479",
+      "pubmed:9871607",
       "reaxys:4770867",
       "wikipedia.en:Losartan"
     ],
@@ -139,6 +200,36 @@
     },
     {
       "database": "pubmed",
+      "id": "10049739",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10049739/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10579816",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10579816/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10669559",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10669559/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10725273",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10725273/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10836148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836148/"
+    },
+    {
+      "database": "pubmed",
       "id": "11115412",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11115412/"
@@ -151,15 +242,75 @@
     },
     {
       "database": "pubmed",
+      "id": "11895100",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11895100/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12182875",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12182875/"
+    },
+    {
+      "database": "pubmed",
       "id": "12561964",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12561964/"
     },
     {
       "database": "pubmed",
+      "id": "12593652",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12593652/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1433184",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1433184/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1469703",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1469703/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15115399",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15115399/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15537355",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15537355/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
       "id": "15703421",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15703421/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1635064",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1635064/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1875348",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1875348/"
     },
     {
       "database": "pubmed",
@@ -184,6 +335,18 @@
       "id": "18940180",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18940180/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1895308",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1895308/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1920360",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1920360/"
     },
     {
       "database": "pubmed",
@@ -214,6 +377,204 @@
       "id": "32048541",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/32048541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7473594",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7473594/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7490730",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7490730/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7562905",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7562905/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7636853",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7636853/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7799401",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7799401/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7932534",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7932534/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7990105",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7990105/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8057285",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8057285/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8064808",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8064808/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8120871",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8120871/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8230127",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8230127/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8246227",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8246227/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8246245",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8246245/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8258826",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8258826/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8277505",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8277505/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8277506",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8277506/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8340920",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8340920/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8355255",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8355255/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8360871",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8360871/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8360879",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8360879/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8410980",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8410980/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8421274",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8421274/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8487261",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8487261/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8496939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8496939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8510101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8510101/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8568823",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8568823/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8576904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8576904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8621716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8621716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8667363",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8667363/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8978851",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8978851/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9046346",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9046346/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9083479",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9083479/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9871607",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9871607/"
     },
     {
       "database": "reaxys",
@@ -282,6 +643,110 @@
       ]
     },
     {
+      "name": "Angizaar",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dup-89",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "E-3174",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "EXP3174",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Exp-3174",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "HGP-1405",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "HGP1405",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Losartan carboxylic acid",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Losartan",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -289,6 +754,45 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Losartic",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lozap",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-758699",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

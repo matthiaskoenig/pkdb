@@ -5,6 +5,7 @@
   "synonyms": [
     "(R-(E))-1-(((1-(3-(2-(7-Chloro-2-quinolinyl)ethenyl)phenyl)-3-(2-(1-hydroxy-1-methylethyl)phenyl)propyl)thio)methyl)cyclopropaneacetic acid",
     "1-[[[(1 R)-1-[3-[(1E)-2-(7-chloro-2-quinolinyl)ethenyl] phenyl]-3-[2-(1-hydroxy-1-methylethyl)phenyl]propyl]sulfanyl]methyl]cyclopropaneacetic acid",
+    "Brondilat",
     "MONTELUKAST",
     "Montelukast",
     "montelukast",
@@ -24,6 +25,42 @@
       "kegg.drug:D08229",
       "patent:EP1886997",
       "pdb-ccd:MTK",
+      "pubmed:10669566",
+      "pubmed:15646539",
+      "pubmed:17870541",
+      "pubmed:18426954",
+      "pubmed:18768239",
+      "pubmed:19445515",
+      "pubmed:19505824",
+      "pubmed:20014752",
+      "pubmed:20070106",
+      "pubmed:20553011",
+      "pubmed:20621485",
+      "pubmed:20843939",
+      "pubmed:21289076",
+      "pubmed:21624500",
+      "pubmed:22194678",
+      "pubmed:22931300",
+      "pubmed:23454828",
+      "pubmed:24630693",
+      "pubmed:24900835",
+      "pubmed:26200813",
+      "pubmed:26948801",
+      "pubmed:27299736",
+      "pubmed:27397500",
+      "pubmed:29243920",
+      "pubmed:31415176",
+      "pubmed:32985885",
+      "pubmed:34797052",
+      "pubmed:35609303",
+      "pubmed:35933838",
+      "pubmed:37468498",
+      "pubmed:37683361",
+      "pubmed:38318365",
+      "pubmed:38967785",
+      "pubmed:8709092",
+      "pubmed:9554877",
+      "pubmed:9871597",
       "wikipedia.en:Montelukast"
     ],
     "generalized_empirical_formula": [
@@ -120,6 +157,222 @@
       "url": null
     },
     {
+      "database": "pubmed",
+      "id": "10669566",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10669566/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18768239",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18768239/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19445515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19445515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19505824",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19505824/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20621485",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20621485/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21289076",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21289076/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21624500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21624500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22931300",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22931300/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23454828",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23454828/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24630693",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24630693/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24900835",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24900835/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26200813",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26200813/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27299736",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27299736/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27397500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27397500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29243920",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29243920/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31415176",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31415176/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32985885",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32985885/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34797052",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34797052/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35609303",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35609303/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35933838",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35933838/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37683361",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37683361/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38967785",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38967785/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8709092",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8709092/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9554877",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9554877/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9871597",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9871597/"
+    },
+    {
       "database": "wikipedia.en",
       "id": "Montelukast",
       "description": "wikipedia.en",
@@ -161,6 +414,19 @@
         {
           "database": null,
           "id": "patent",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Brondilat",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

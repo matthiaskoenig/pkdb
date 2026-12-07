@@ -6,9 +6,39 @@
   ],
   "synonyms": [
     "4-pyridinecarbohydrazide",
+    "Armazide",
+    "Atcotibine",
+    "Cedin",
+    "Cotinazin",
+    "Dianicotyl",
+    "Dow-isoniazid",
+    "Eralon",
+    "Ertuban",
+    "Hidrasonil",
+    "Hydrazid",
+    "Hyzyd",
+    "Inh",
+    "Ipcazide",
+    "Iscotin",
+    "Isidrina",
+    "Isobicina",
+    "Isoniazid component of rifamate",
+    "Isoniazid component of rifater",
     "Isoniazid",
+    "Isoniazidum",
+    "Isonicotan",
     "Isonicotinsaeurehydrazid",
+    "Laniazid",
+    "Mybasan",
+    "NSC-9659",
+    "Neumandin",
+    "Nicotibine",
+    "Nydrazid",
+    "Rimifon",
+    "Stanozide",
+    "Teebaconin",
     "isoniazid",
+    "isoniazida",
     "isonicotinic acid hydrazide",
     "isonicotinic hydrazide",
     "isonicotinohydrazide",
@@ -30,10 +60,60 @@
       "kegg.drug:D00346",
       "lincs.smallmolecule:LSM-6682",
       "metacyc.compound:ISONIAZIDE",
+      "pubmed:10571160",
+      "pubmed:10762047",
+      "pubmed:10843212",
+      "pubmed:10879539",
+      "pubmed:10891117",
+      "pubmed:10966749",
+      "pubmed:11212096",
+      "pubmed:11277765",
+      "pubmed:11334565",
+      "pubmed:11520217",
+      "pubmed:11678665",
+      "pubmed:12065443",
+      "pubmed:12139444",
+      "pubmed:12350163",
+      "pubmed:12392731",
+      "pubmed:12444676",
+      "pubmed:1263204",
+      "pubmed:12657257",
+      "pubmed:12713411",
+      "pubmed:12729658",
+      "pubmed:12762815",
+      "pubmed:12773043",
+      "pubmed:12828479",
+      "pubmed:14611838",
+      "pubmed:14611839",
+      "pubmed:15006398",
       "pubmed:15013786",
+      "pubmed:15043440",
+      "pubmed:15189042",
+      "pubmed:15217275",
+      "pubmed:15225698",
+      "pubmed:15239654",
+      "pubmed:15456272",
+      "pubmed:15497961",
+      "pubmed:15620264",
+      "pubmed:15646539",
       "pubmed:18220565",
       "pubmed:19183459",
+      "pubmed:2509708",
+      "pubmed:2985785",
+      "pubmed:3127589",
+      "pubmed:3934384",
       "pubmed:445303",
+      "pubmed:4851320",
+      "pubmed:650670",
+      "pubmed:7310807",
+      "pubmed:817022",
+      "pubmed:8576910",
+      "pubmed:9392889",
+      "pubmed:9428161",
+      "pubmed:9632376",
+      "pubmed:9871552",
+      "pubmed:9873376",
+      "pubmed:9873650",
       "reaxys:119374",
       "wikipedia.en:Isoniazid"
     ],
@@ -128,9 +208,219 @@
     },
     {
       "database": "pubmed",
+      "id": "10571160",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10571160/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10762047",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10762047/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10843212",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10843212/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10879539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10879539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10966749",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10966749/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11212096",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11212096/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11277765",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11277765/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11334565",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11334565/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11520217",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11520217/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11678665",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11678665/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12065443",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12065443/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12139444",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12139444/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12350163",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12350163/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12392731",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12392731/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12444676",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12444676/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1263204",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1263204/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12657257",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12657257/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12713411",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12713411/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12729658",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12729658/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12762815",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12762815/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12773043",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12773043/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12828479",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12828479/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14611838",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14611838/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14611839",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14611839/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15006398",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15006398/"
+    },
+    {
+      "database": "pubmed",
       "id": "15013786",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15013786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15043440",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15043440/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15189042",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15189042/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15217275",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15217275/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15225698",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15225698/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15239654",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15239654/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15456272",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15456272/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15497961",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15497961/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15620264",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15620264/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
     },
     {
       "database": "pubmed",
@@ -146,9 +436,99 @@
     },
     {
       "database": "pubmed",
+      "id": "2509708",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2509708/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2985785",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2985785/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3127589",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3127589/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3934384",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3934384/"
+    },
+    {
+      "database": "pubmed",
       "id": "445303",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/445303/"
+    },
+    {
+      "database": "pubmed",
+      "id": "4851320",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4851320/"
+    },
+    {
+      "database": "pubmed",
+      "id": "650670",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/650670/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7310807",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7310807/"
+    },
+    {
+      "database": "pubmed",
+      "id": "817022",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/817022/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8576910",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8576910/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9392889",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9392889/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9428161",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9428161/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9632376",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9632376/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9871552",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9871552/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873376",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873376/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873650",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873650/"
     },
     {
       "database": "reaxys",
@@ -191,6 +571,240 @@
       ]
     },
     {
+      "name": "Armazide",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Atcotibine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cedin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cotinazin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dianicotyl",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dow-isoniazid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Eralon",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ertuban",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hidrasonil",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrazid",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hyzyd",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Inh",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ipcazide",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Iscotin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isidrina",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isobicina",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isoniazid component of rifamate",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isoniazid component of rifater",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Isoniazid",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -198,6 +812,32 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isoniazidum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isonicotan",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -217,6 +857,136 @@
       ]
     },
     {
+      "name": "Laniazid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mybasan",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-9659",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Neumandin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nicotibine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nydrazid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rimifon",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Stanozide",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Teebaconin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "isoniazid",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "isoniazid",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -224,6 +994,19 @@
         {
           "database": null,
           "id": "uniprot_ft",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "isoniazida",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

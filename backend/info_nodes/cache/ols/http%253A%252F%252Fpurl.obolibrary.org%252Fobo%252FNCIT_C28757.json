@@ -1,0 +1,190 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/NCIT_C28757",
+  "lang": "en",
+  "description": [
+    "C-X-C motif chemokine 11 (94 aa, ~10 kDa) is encoded by the human CXCL11 gene. This protein plays a role in chemoattraction for interleukin-activated T-cells."
+  ],
+  "synonyms": [
+    "Beta-R1",
+    "C-X-C Motif Chemokine 11",
+    "CXCL11",
+    "Chemokine (C-X-C Motif) Ligand 11",
+    "H174",
+    "I-TAC",
+    "IP-9",
+    "Interferon Gamma-Inducible Protein 9",
+    "Interferon-Gamma-Inducible Protein 9",
+    "Interferon-Gamma-Inducible Protein-9",
+    "Interferon-Inducible T-Cell Alpha Chemoattractant",
+    "Small Inducible Cytokine B11",
+    "Small Inducible Cytokine Subfamily B (Cys-X-Cys), Member 11",
+    "Small Inducible Cytokine Subfamily B (Cys-X-Cys), Member 9B",
+    "Small-Inducible Cytokine B11"
+  ],
+  "annotation": {
+    "Contributing_Source": [
+      "CTRP"
+    ],
+    "Display_Name": [
+      "C-X-C Motif Chemokine 11"
+    ],
+    "Legacy Concept Name": [
+      "Small_Inducible_Cytokine-B11"
+    ],
+    "OMIM_Number": [
+      "604852"
+    ],
+    "Preferred_Name": [
+      "C-X-C Motif Chemokine 11"
+    ],
+    "Semantic_Type": [
+      "Amino Acid, Peptide, or Protein",
+      "Immunologic Factor"
+    ],
+    "Swiss_Prot": [
+      "O14625"
+    ],
+    "UMLS_CUI": [
+      "C1335987"
+    ],
+    "code": [
+      "C28757"
+    ]
+  },
+  "label": "C-X-C Motif Chemokine 11",
+  "ontology_name": "ncit",
+  "ontology_prefix": "NCIT",
+  "ontology_iri": "http://purl.obolibrary.org/obo/ncit.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": false,
+  "is_root": false,
+  "short_form": "NCIT_C28757",
+  "obo_id": "NCIT:C28757",
+  "in_subset": [
+    "NCIT_C116977",
+    "NCIT_C142799",
+    "NCIT_C142800"
+  ],
+  "obo_definition_citation": null,
+  "obo_xref": null,
+  "obo_synonym": [
+    {
+      "name": "Beta-R1",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "C-X-C Motif Chemokine 11",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "CXCL11",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Chemokine (C-X-C Motif) Ligand 11",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "H174",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "I-TAC",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "IP-9",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Interferon Gamma-Inducible Protein 9",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Interferon-Gamma-Inducible Protein 9",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Interferon-Gamma-Inducible Protein-9",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Interferon-Inducible T-Cell Alpha Chemoattractant",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Small Inducible Cytokine B11",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Small Inducible Cytokine Subfamily B (Cys-X-Cys), Member 11",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Small Inducible Cytokine Subfamily B (Cys-X-Cys), Member 9B",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Small-Inducible Cytokine B11",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    }
+  ],
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28757?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28757/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28757/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28757/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28757/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28757/jstree"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28757/graph"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

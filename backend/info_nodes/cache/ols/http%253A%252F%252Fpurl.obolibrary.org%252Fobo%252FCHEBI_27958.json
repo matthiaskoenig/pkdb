@@ -8,14 +8,18 @@
     "(-)-cocaine",
     "(1R,2R,3S,5S)-2-(methoxycarbonyl)tropan-3-yl benzoate",
     "(1R,2R,3S,5S)-2-(methoxycarbonyl)tropan-3-yl benzoate",
+    "(r)-(-)-cocaine",
     "2-methyl-3beta-hydroxy-1alphaH,5alphaH-tropane-2beta-carboxylate benzoate (ester)",
     "Benzoylmethylecgonine",
     "COCAINE",
     "Cocain",
     "Cocaina",
     "Cocaine",
+    "IDS-NC-004",
     "Kokain",
     "Neurocaine",
+    "RX-0041",
+    "RX0041",
     "[1R-(exo,exo)]-3-(benzoyloxy)-8-methyl-8-azabicyclo[3.2.1]octane-2-carboxylic acid, methyl ester",
     "beta-Cocain",
     "cocainum",
@@ -43,11 +47,59 @@
       "pdb-ccd:COC",
       "pubmed:11416615",
       "pubmed:11853120",
+      "pubmed:1469704",
       "pubmed:14962054",
+      "pubmed:1552510",
+      "pubmed:1588560",
+      "pubmed:16133",
+      "pubmed:1613745",
+      "pubmed:1732520",
       "pubmed:17551070",
+      "pubmed:1920365",
       "pubmed:19536276",
+      "pubmed:1995895",
+      "pubmed:2002468",
+      "pubmed:2033595",
       "pubmed:21150772",
+      "pubmed:2362282",
       "pubmed:25303034",
+      "pubmed:2565400",
+      "pubmed:2579237",
+      "pubmed:31482",
+      "pubmed:448684",
+      "pubmed:6716406",
+      "pubmed:7562926",
+      "pubmed:7658431",
+      "pubmed:7830281",
+      "pubmed:7932572",
+      "pubmed:7966147",
+      "pubmed:8035432",
+      "pubmed:8057273",
+      "pubmed:8098066",
+      "pubmed:8164265",
+      "pubmed:8182712",
+      "pubmed:8201589",
+      "pubmed:8246225",
+      "pubmed:8254627",
+      "pubmed:8258830",
+      "pubmed:8464040",
+      "pubmed:8558525",
+      "pubmed:8632426",
+      "pubmed:8691489",
+      "pubmed:8831768",
+      "pubmed:8863789",
+      "pubmed:8941383",
+      "pubmed:8941387",
+      "pubmed:9083473",
+      "pubmed:9083474",
+      "pubmed:9111298",
+      "pubmed:9258354",
+      "pubmed:9397165",
+      "pubmed:9435910",
+      "pubmed:9599245",
+      "pubmed:9632371",
+      "pubmed:9632375",
+      "pubmed:9836615",
       "reaxys:5291037",
       "reaxys:91034",
       "wikipedia.en:Cocaine"
@@ -172,9 +224,45 @@
     },
     {
       "database": "pubmed",
+      "id": "1469704",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1469704/"
+    },
+    {
+      "database": "pubmed",
       "id": "14962054",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14962054/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1552510",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1552510/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1588560",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1588560/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16133",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16133/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1613745",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1613745/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1732520",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1732520/"
     },
     {
       "database": "pubmed",
@@ -184,9 +272,33 @@
     },
     {
       "database": "pubmed",
+      "id": "1920365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1920365/"
+    },
+    {
+      "database": "pubmed",
       "id": "19536276",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19536276/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1995895",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1995895/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2002468",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2002468/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2033595",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2033595/"
     },
     {
       "database": "pubmed",
@@ -196,9 +308,237 @@
     },
     {
       "database": "pubmed",
+      "id": "2362282",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2362282/"
+    },
+    {
+      "database": "pubmed",
       "id": "25303034",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25303034/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2565400",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2565400/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2579237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2579237/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31482",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31482/"
+    },
+    {
+      "database": "pubmed",
+      "id": "448684",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/448684/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6716406",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6716406/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7562926",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7562926/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7658431",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7658431/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7830281",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7830281/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7932572",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7932572/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7966147",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7966147/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8035432",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8035432/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8057273",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8057273/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8098066",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8098066/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8164265",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8164265/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8182712",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8182712/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8201589",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8201589/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8246225",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8246225/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8254627",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8254627/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8258830",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8258830/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8464040",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8464040/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8558525",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8558525/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8632426",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8632426/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8691489",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8691489/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8831768",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8831768/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8863789",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8863789/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8941383",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8941383/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8941387",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8941387/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9083473",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9083473/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9083474",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9083474/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9111298",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9111298/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9258354",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9258354/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9397165",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9397165/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9435910",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9435910/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9599245",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9599245/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9632371",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9632371/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9632375",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9632375/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9836615",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9836615/"
     },
     {
       "database": "reaxys",
@@ -267,6 +607,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "(r)-(-)-cocaine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -351,6 +704,19 @@
       ]
     },
     {
+      "name": "IDS-NC-004",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Kokain",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -384,6 +750,32 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "RX-0041",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "RX0041",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

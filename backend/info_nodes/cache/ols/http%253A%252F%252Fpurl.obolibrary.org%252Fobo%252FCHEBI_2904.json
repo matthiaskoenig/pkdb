@@ -10,6 +10,24 @@
     "2-(4-{2-hydroxy-3-[(propan-2-yl)amino]propoxy}phenyl)acetamide",
     "2-(p-(2-Hydroxy-3-(isopropylamino)propoxy)phenyl)acetamide",
     "4-(2-Hydroxy-3-((1-methylethyl)amino)propoxy)benzeneacetamide",
+    "Atenamin",
+    "Atenix-100",
+    "Atenix-25",
+    "Atenix-50",
+    "Atenolol component of polycap",
+    "Atenolol component of tenoretic",
+    "C07AB03",
+    "ICI 66,082",
+    "ICI 66082",
+    "ICI-66082",
+    "Kentol",
+    "NSC-757832",
+    "Novaten",
+    "Tenormin 25",
+    "Tenormin l.s.",
+    "Totamol",
+    "Urosin",
+    "Vasaten",
     "atenolol",
     "atenololum"
   ],
@@ -28,8 +46,58 @@
       "patent:DE2007751",
       "patent:US3663607",
       "patent:US3836671",
+      "pubmed:10346926",
+      "pubmed:10841786",
+      "pubmed:10841799",
+      "pubmed:10891117",
+      "pubmed:11020286",
+      "pubmed:11300874",
+      "pubmed:11384238",
+      "pubmed:11728183",
+      "pubmed:11895100",
+      "pubmed:12873507",
+      "pubmed:12948010",
+      "pubmed:1361581",
+      "pubmed:14971904",
+      "pubmed:15646539",
+      "pubmed:15658873",
+      "pubmed:15857133",
+      "pubmed:16250647",
+      "pubmed:16472241",
+      "pubmed:16570918",
+      "pubmed:17300161",
+      "pubmed:17417631",
+      "pubmed:17827020",
+      "pubmed:17973471",
+      "pubmed:18220330",
+      "pubmed:18426954",
+      "pubmed:18442904",
+      "pubmed:18457949",
+      "pubmed:18487044",
+      "pubmed:18533710",
+      "pubmed:18554907",
+      "pubmed:18588282",
+      "pubmed:18662878",
+      "pubmed:18666772",
+      "pubmed:18722768",
+      "pubmed:18788725",
+      "pubmed:18796353",
+      "pubmed:18834112",
+      "pubmed:18855374",
+      "pubmed:18983139",
       "pubmed:23581644",
+      "pubmed:2872332",
+      "pubmed:2892933",
+      "pubmed:2903243",
+      "pubmed:31474",
+      "pubmed:6134834",
+      "pubmed:6138435",
+      "pubmed:6142955",
+      "pubmed:8568799",
+      "pubmed:9544199",
       "pubmed:9813739",
+      "pubmed:9836611",
+      "pubmed:9876108",
       "reaxys:2739235",
       "vsdb:2965",
       "wikipedia.en:Atenolol"
@@ -137,15 +205,315 @@
     },
     {
       "database": "pubmed",
+      "id": "10346926",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10346926/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841799",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841799/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11020286",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11020286/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11300874",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11300874/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11384238",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11384238/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11895100",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11895100/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12873507",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12873507/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12948010",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12948010/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1361581",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1361581/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15658873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15658873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15857133",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15857133/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16250647",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16250647/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16570918",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16570918/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17300161",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17300161/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17417631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17417631/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17827020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17827020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17973471",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17973471/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18220330",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18220330/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18442904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18442904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18457949",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18457949/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18487044",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18487044/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18533710",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18533710/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18554907",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18554907/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18588282",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18588282/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18662878",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18662878/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18666772",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18666772/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18722768",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18722768/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18788725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18788725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18796353",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18796353/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18855374",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18855374/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18983139",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18983139/"
+    },
+    {
+      "database": "pubmed",
       "id": "23581644",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23581644/"
     },
     {
       "database": "pubmed",
+      "id": "2872332",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2872332/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2892933",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2892933/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2903243",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2903243/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31474",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31474/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6134834",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6134834/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6138435",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6138435/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6142955",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6142955/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8568799",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8568799/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9544199",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9544199/"
+    },
+    {
+      "database": "pubmed",
       "id": "9813739",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/9813739/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9836611",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9836611/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9876108",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9876108/"
     },
     {
       "database": "reaxys",
@@ -227,6 +595,240 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Atenamin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Atenix-100",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Atenix-25",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Atenix-50",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Atenolol component of polycap",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Atenolol component of tenoretic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "C07AB03",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ICI 66,082",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ICI 66082",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ICI-66082",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kentol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-757832",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Novaten",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tenormin 25",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tenormin l.s.",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Totamol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Urosin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vasaten",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

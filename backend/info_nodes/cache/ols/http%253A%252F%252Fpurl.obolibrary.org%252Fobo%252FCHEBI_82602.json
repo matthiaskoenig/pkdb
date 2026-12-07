@@ -17,6 +17,7 @@
     ],
     "database_cross_reference": [
       "cas:75176-37-3",
+      "pubmed:10891117",
       "pubmed:11145066",
       "pubmed:1462853",
       "pubmed:1475237",
@@ -28,6 +29,7 @@
       "pubmed:23868084",
       "pubmed:23965518",
       "pubmed:2561143",
+      "pubmed:2836590",
       "reaxys:6486825",
       "wikipedia.en:Zofenoprilat"
     ],
@@ -77,6 +79,12 @@
       "id": "75176-37-3",
       "description": "cas",
       "url": "https://commonchemistry.cas.org/detail?cas_rn=75176-37-3"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
     },
     {
       "database": "pubmed",
@@ -143,6 +151,12 @@
       "id": "2561143",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/2561143/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2836590",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2836590/"
     },
     {
       "database": "reaxys",

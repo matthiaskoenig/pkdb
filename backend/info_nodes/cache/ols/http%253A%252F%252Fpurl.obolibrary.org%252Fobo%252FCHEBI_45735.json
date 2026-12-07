@@ -7,7 +7,11 @@
   "synonyms": [
     "(3R,5R,6S,7R,8R,11R,12S,13R,14S,15S)-12-[(4-O-acetyl-2,6-dideoxy-3-O-methyl-alpha-L-arabino-hexopyranosyl)oxy]-14-{[2-O-acetyl-3,4,6-trideoxy-3-(dimethylamino)-beta-D-xylo-hexopyranosyl]oxy}-5,7,8,11,13,15-hexamethyl-4,10-dioxo-1,9-dioxaspiro[2.13]hexadecan-6-yl acetate",
     "(3R,5R,6S,7R,8R,11R,12S,13R,14S,15S)-12-[(4-O-acetyl-2,6-dideoxy-3-O-methyl-alpha-L-arabino-hexopyranosyl)oxy]-14-{[2-O-acetyl-3,4,6-trideoxy-3-(dimethylamino)-beta-D-xylo-hexopyranosyl]oxy}-5,7,8,11,13,15-hexamethyl-4,10-dioxo-1,9-dioxaspiro[2.13]hexadecan-6-yl acetate",
+    "Acetyloleandomycin",
+    "NSC-108166",
     "Oleandocetine",
+    "Oleandomycin (as troleandomycin)",
+    "Oleandomycin triacetate ester",
     "Oleandomycin triacetate",
     "Oleandomycin triacetyl ester",
     "Triacetyloleandomycin",
@@ -33,12 +37,32 @@
       "lincs.smallmolecule:LSM-5510",
       "lipidmaps:LMPK04000042",
       "pdb-ccd:TAO",
+      "pubmed:11716514",
+      "pubmed:11961113",
+      "pubmed:12235267",
+      "pubmed:12930139",
+      "pubmed:15646539",
+      "pubmed:16248836",
+      "pubmed:19128860",
+      "pubmed:19739647",
+      "pubmed:20014752",
+      "pubmed:20553011",
+      "pubmed:20843939",
+      "pubmed:21149541",
+      "pubmed:22194678",
+      "pubmed:22931300",
+      "pubmed:23033255",
+      "pubmed:23062825",
+      "pubmed:23571415",
       "pubmed:24335510",
       "pubmed:24479850",
       "pubmed:24889073",
       "pubmed:24985121",
       "pubmed:25392348",
       "pubmed:25870103",
+      "pubmed:37468498",
+      "pubmed:38318365",
+      "pubmed:8632764",
       "reaxys:77547",
       "wikipedia.en:Troleandomycin"
     ],
@@ -142,6 +166,108 @@
     },
     {
       "database": "pubmed",
+      "id": "11716514",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11716514/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11961113",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11961113/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12235267",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12235267/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12930139",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12930139/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16248836",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16248836/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19128860",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19128860/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19739647",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19739647/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21149541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21149541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22931300",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22931300/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23033255",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23033255/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23062825",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23062825/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
       "id": "24335510",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24335510/"
@@ -175,6 +301,24 @@
       "id": "25870103",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25870103/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8632764",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8632764/"
     },
     {
       "database": "reaxys",
@@ -217,6 +361,32 @@
       ]
     },
     {
+      "name": "Acetyloleandomycin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-108166",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Oleandocetine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -224,6 +394,32 @@
         {
           "database": null,
           "id": "hmdb",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Oleandomycin (as troleandomycin)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Oleandomycin triacetate ester",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

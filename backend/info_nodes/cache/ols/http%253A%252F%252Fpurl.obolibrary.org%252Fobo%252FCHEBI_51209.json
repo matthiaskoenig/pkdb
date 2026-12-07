@@ -15,9 +15,12 @@
     "(1S,2S)-2-(methylamino)-1-phenylpropan-1-ol",
     "(1S,2S)-Pseudoephedrine",
     "2-(Methylamino)-1-phenyl-1-propanol",
+    "Acunaso",
     "Isoephedrine",
+    "Isoephedrine, d-",
     "L(+)-psi-Ephedrine",
     "L-(+)-Pseudoephedrine",
+    "Neodurasina",
     "Pseudoephedrine D-form",
     "Pseudoephedrine",
     "Psi-ephedrin",
@@ -54,11 +57,21 @@
       "pubmed:16965375",
       "pubmed:17230461",
       "pubmed:17316256",
+      "pubmed:18834112",
+      "pubmed:19397318",
+      "pubmed:19586686",
+      "pubmed:20020916",
+      "pubmed:20185316",
+      "pubmed:20810286",
+      "pubmed:26453006",
       "pubmed:26708626",
       "pubmed:26762956",
       "pubmed:26888635",
+      "pubmed:26948801",
       "pubmed:27168748",
       "pubmed:27179610",
+      "pubmed:37468498",
+      "pubmed:38318365",
       "reaxys:2414132",
       "wikipedia.en:Pseudoephedrine"
     ],
@@ -210,6 +223,48 @@
     },
     {
       "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19397318",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19397318/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19586686",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19586686/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20810286",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20810286/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26453006",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26453006/"
+    },
+    {
+      "database": "pubmed",
       "id": "26708626",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/26708626/"
@@ -228,6 +283,12 @@
     },
     {
       "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
       "id": "27168748",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/27168748/"
@@ -237,6 +298,18 @@
       "id": "27179610",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/27179610/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
     },
     {
       "database": "reaxys",
@@ -383,6 +456,19 @@
       ]
     },
     {
+      "name": "Acunaso",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Isoephedrine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -390,6 +476,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isoephedrine, d-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -416,6 +515,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Neodurasina",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

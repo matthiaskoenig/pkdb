@@ -2,13 +2,26 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_4551",
   "lang": "en",
   "description": [
-    "A  cardenolide glycoside that is digitoxin β-hydroxylated at C-12. A cardiac glycoside extracted from the foxglove plant, <em>Digitalis lanata</em>, it is used to control ventricular rate in atrial fibrillation and in the management of congestive heart failure with atrial fibrillation, but the margin between toxic and therapeutic doses is small."
+    "A  cardenolide glycoside that is digitoxin \u03b2-hydroxylated at C-12. A cardiac glycoside extracted from the foxglove plant, <em>Digitalis lanata</em>, it is used to control ventricular rate in atrial fibrillation and in the management of congestive heart failure with atrial fibrillation, but the margin between toxic and therapeutic doses is small."
   ],
   "synonyms": [
     "(3beta,5beta,12beta)-3-{[2,6-dideoxy-beta-D-ribo-hexopyranosyl-(1->4)-2,6-dideoxy-beta-D-ribo-hexopyranosyl-(1->4)-2,6-dideoxy-beta-D-ribo-hexopyranosyl]oxy}-12,14-dihydroxycard-20(22)-enolide",
     "(3beta,5beta,12beta)-3-{[2,6-dideoxy-beta-D-ribo-hexopyranosyl-(1->4)-2,6-dideoxy-beta-D-ribo-hexopyranosyl-(1->4)-2,6-dideoxy-beta-D-ribo-hexopyranosyl]oxy}-12,14-dihydroxycard-20(22)-enolide",
     "12beta-hydroxydigitoxin",
-    "digoxin"
+    "Digamex",
+    "Digoxinum",
+    "Fargoxin",
+    "Lanocardin",
+    "Lanoxin pediatric",
+    "Lanoxin-125",
+    "Lanoxin-pg",
+    "Mapluxin",
+    "NSC-95100",
+    "Natigoxin",
+    "Stillacor-",
+    "Toloxin",
+    "digoxin",
+    "digoxina"
   ],
   "annotation": {
     "charge": [
@@ -23,10 +36,59 @@
       "knapsack:C00003618",
       "pdb-ccd:DGX",
       "pdb:1IGJ",
+      "pubmed:10101033",
+      "pubmed:10224140",
+      "pubmed:10227700",
       "pubmed:10438974",
+      "pubmed:10600646",
+      "pubmed:10617675",
+      "pubmed:10746169",
+      "pubmed:10838093",
+      "pubmed:10882359",
+      "pubmed:10973807",
+      "pubmed:11159893",
+      "pubmed:11181899",
+      "pubmed:11408557",
+      "pubmed:11713643",
+      "pubmed:11754584",
+      "pubmed:11754591",
+      "pubmed:11785684",
+      "pubmed:11792694",
+      "pubmed:11883641",
+      "pubmed:11890691",
+      "pubmed:11981753",
+      "pubmed:12101011",
+      "pubmed:12109909",
+      "pubmed:12351693",
+      "pubmed:12699389",
+      "pubmed:12719432",
+      "pubmed:12788075",
+      "pubmed:12904068",
+      "pubmed:12948010",
+      "pubmed:12948019",
+      "pubmed:1359120",
+      "pubmed:14698039",
+      "pubmed:14706813",
+      "pubmed:15027870",
+      "pubmed:15032316",
+      "pubmed:15180340",
+      "pubmed:15646539",
+      "pubmed:15658873",
+      "pubmed:16309315",
       "pubmed:16970134",
+      "pubmed:17870541",
+      "pubmed:18954038",
+      "pubmed:3950906",
+      "pubmed:7143360",
+      "pubmed:7560060",
       "pubmed:7739045",
       "pubmed:8234291",
+      "pubmed:8254345",
+      "pubmed:8922756",
+      "pubmed:9108099",
+      "pubmed:9294213",
+      "pubmed:9341924",
+      "pubmed:9927403",
       "reaxys:77011",
       "wikipedia.en:Digoxin"
     ],
@@ -126,15 +188,273 @@
     },
     {
       "database": "pubmed",
+      "id": "10101033",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10101033/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10224140",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10224140/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10227700",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10227700/"
+    },
+    {
+      "database": "pubmed",
       "id": "10438974",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/10438974/"
     },
     {
       "database": "pubmed",
+      "id": "10600646",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10600646/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10617675",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10617675/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10746169",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10746169/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10838093",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10838093/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10882359",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10882359/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10973807",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10973807/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11159893",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11159893/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11181899",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11181899/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11408557",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11408557/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11713643",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11713643/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11754584",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11754584/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11754591",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11754591/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11785684",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11785684/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11792694",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11792694/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11883641",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11883641/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11890691",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11890691/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11981753",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11981753/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12101011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12101011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12109909",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12109909/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12351693",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12351693/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12699389",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12699389/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12719432",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12719432/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12788075",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12788075/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12904068",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12904068/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12948010",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12948010/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12948019",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12948019/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1359120",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1359120/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14698039",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14698039/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14706813",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14706813/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15027870",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15027870/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15032316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15032316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15180340",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15180340/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15658873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15658873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16309315",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16309315/"
+    },
+    {
+      "database": "pubmed",
       "id": "16970134",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16970134/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18954038",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18954038/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3950906",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3950906/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7143360",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7143360/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7560060",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7560060/"
     },
     {
       "database": "pubmed",
@@ -147,6 +467,42 @@
       "id": "8234291",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/8234291/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8254345",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8254345/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8922756",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8922756/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9108099",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9108099/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9294213",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9294213/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9341924",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9341924/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9927403",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9927403/"
     },
     {
       "database": "reaxys",
@@ -202,6 +558,162 @@
       ]
     },
     {
+      "name": "Digamex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Digoxinum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fargoxin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lanocardin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lanoxin pediatric",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lanoxin-125",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lanoxin-pg",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mapluxin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-95100",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Natigoxin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Stillacor-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Toloxin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "digoxin",
       "scope": "hasRelatedSynonym",
       "type": "INN",
@@ -209,6 +721,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "digoxina",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

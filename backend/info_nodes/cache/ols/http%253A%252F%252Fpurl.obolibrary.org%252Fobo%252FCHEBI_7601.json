@@ -6,10 +6,16 @@
   ],
   "synonyms": [
     "Acinon",
+    "Axid ar",
     "Axid",
+    "LY 139037",
+    "LY-139037",
     "N-(4-(6-Methylamino-7-nitro-2-thia-5-aza-6-hepten-1-yl)-2-thiazolylmethyl)-N,N-dimethylamine",
     "N-{2-[({2-[(dimethylamino)methyl]-1,3-thiazol-4-yl}methyl)sulfanyl]ethyl}-N'-methyl-2-nitroethene-1,1-diamine",
     "N-{2-[({2-[(dimethylamino)methyl]-1,3-thiazol-4-yl}methyl)sulfanyl]ethyl}-N'-methyl-2-nitroethene-1,1-diamine",
+    "NSC-759289",
+    "Zinga 150",
+    "Zinga 300",
     "nizatidina",
     "nizatidine",
     "nizatidinum"
@@ -26,10 +32,26 @@
       "kegg.compound:C07270",
       "kegg.drug:D00440",
       "lincs.smallmolecule:LSM-3031",
+      "pubmed:10891117",
+      "pubmed:11448232",
+      "pubmed:12061889",
       "pubmed:12520631",
+      "pubmed:14971904",
+      "pubmed:15646539",
+      "pubmed:16472241",
+      "pubmed:17870541",
+      "pubmed:18426954",
+      "pubmed:18457386",
+      "pubmed:19445515",
+      "pubmed:20014752",
+      "pubmed:20022146",
+      "pubmed:20070106",
       "pubmed:20435237",
+      "pubmed:20547797",
       "pubmed:20881754",
+      "pubmed:21624500",
       "pubmed:21858296",
+      "pubmed:22194678",
       "pubmed:22374468",
       "pubmed:22846371",
       "pubmed:23556039",
@@ -38,6 +60,11 @@
       "pubmed:24253609",
       "pubmed:24375669",
       "pubmed:24601855",
+      "pubmed:26469301",
+      "pubmed:26948801",
+      "pubmed:27397500",
+      "pubmed:31158845",
+      "pubmed:37468498",
       "reaxys:4846056",
       "wikipedia.en:Nizatidine"
     ],
@@ -126,9 +153,87 @@
     },
     {
       "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11448232",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11448232/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12061889",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12061889/"
+    },
+    {
+      "database": "pubmed",
       "id": "12520631",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12520631/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18457386",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18457386/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19445515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19445515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20022146",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20022146/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
     },
     {
       "database": "pubmed",
@@ -138,15 +243,33 @@
     },
     {
       "database": "pubmed",
+      "id": "20547797",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20547797/"
+    },
+    {
+      "database": "pubmed",
       "id": "20881754",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/20881754/"
     },
     {
       "database": "pubmed",
+      "id": "21624500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21624500/"
+    },
+    {
+      "database": "pubmed",
       "id": "21858296",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21858296/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
     },
     {
       "database": "pubmed",
@@ -197,6 +320,36 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/24601855/"
     },
     {
+      "database": "pubmed",
+      "id": "26469301",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26469301/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27397500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27397500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31158845",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31158845/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
       "database": "reaxys",
       "id": "4846056",
       "description": "reaxys",
@@ -237,6 +390,19 @@
       ]
     },
     {
+      "name": "Axid ar",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Axid",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -244,6 +410,32 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "LY 139037",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "LY-139037",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -270,6 +462,45 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-759289",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zinga 150",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zinga 300",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

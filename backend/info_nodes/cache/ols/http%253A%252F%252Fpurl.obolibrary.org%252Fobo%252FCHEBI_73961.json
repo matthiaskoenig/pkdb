@@ -2,7 +2,7 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_73961",
   "lang": "en",
   "description": [
-    "A β-<small>D</small>-glucosiduronic acid that is the glucuronide conjugate of salicyclic acid."
+    "A \u03b2-<small>D</small>-glucosiduronic acid that is the glucuronide conjugate of salicyclic acid."
   ],
   "synonyms": [
     "2-carboxyphenyl beta-D-glucopyranosiduronic acid",
@@ -72,7 +72,7 @@
       "database": "chemspider",
       "id": "2341148",
       "description": "chemspider",
-      "url": "http://www.chemspider.com/Chemical-Structure.2341148.html"
+      "url": "https://www.chemspider.com/2341148"
     },
     {
       "database": "foodb.food",

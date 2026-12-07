@@ -2,9 +2,13 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_70752",
   "lang": "en",
   "description": [
-    "An aromatic amide obtained by formal condensation of the carboxy group of 2-{[(4-carbamimidoylphenyl)amino]methyl}-1-methyl-1<em>H</em>-benzimidazole-5-carboxylic acid with the secondary amoino group of <em>N</em>-pyridin-2-yl-β-alanine. The active metabolite of the prodrug  dabigatran etexilate, it acts as an anticoagulant which is used for the prevention of stroke and systemic embolism."
+    "An aromatic amide obtained by formal condensation of the carboxy group of 2-{[(4-carbamimidoylphenyl)amino]methyl}-1-methyl-1<em>H</em>-benzimidazole-5-carboxylic acid with the secondary amoino group of <em>N</em>-pyridin-2-yl-\u03b2-alanine. The active metabolite of the prodrug  dabigatran etexilate, it acts as an anticoagulant which is used for the prevention of stroke and systemic embolism."
   ],
   "synonyms": [
+    "BIBR 953 ZW",
+    "BIBR-953",
+    "BIBR-953-ZW",
+    "Pradaxa (dabigatran)",
     "dabigatran"
   ],
   "annotation": {
@@ -22,10 +26,12 @@
       "patent:WO2006103206",
       "patent:WO2008009638",
       "patent:WO2008009639",
+      "pubmed:11960487",
       "pubmed:21956605",
       "pubmed:22215856",
       "pubmed:22227958",
       "pubmed:22314599",
+      "pubmed:22365562",
       "pubmed:22378612",
       "pubmed:22411291",
       "pubmed:22413715",
@@ -42,7 +48,25 @@
       "pubmed:22834159",
       "pubmed:22854367",
       "pubmed:23020832",
+      "pubmed:23043765",
+      "pubmed:23241029",
       "pubmed:23476049",
+      "pubmed:23644213",
+      "pubmed:24175584",
+      "pubmed:25874337",
+      "pubmed:25882520",
+      "pubmed:26537784",
+      "pubmed:26690913",
+      "pubmed:27166573",
+      "pubmed:27187866",
+      "pubmed:27884512",
+      "pubmed:27951488",
+      "pubmed:29072911",
+      "pubmed:29407959",
+      "pubmed:33089691",
+      "pubmed:34902735",
+      "pubmed:36462436",
+      "pubmed:37468498",
       "reaxys:9168207",
       "wikipedia.en:Dabigatran"
     ],
@@ -149,6 +173,12 @@
     },
     {
       "database": "pubmed",
+      "id": "11960487",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11960487/"
+    },
+    {
+      "database": "pubmed",
       "id": "21956605",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21956605/"
@@ -170,6 +200,12 @@
       "id": "22314599",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22314599/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22365562",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22365562/"
     },
     {
       "database": "pubmed",
@@ -269,9 +305,117 @@
     },
     {
       "database": "pubmed",
+      "id": "23043765",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23043765/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23241029",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23241029/"
+    },
+    {
+      "database": "pubmed",
       "id": "23476049",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23476049/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23644213",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23644213/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24175584",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24175584/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25874337",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25874337/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25882520",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25882520/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26537784",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26537784/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26690913",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26690913/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27166573",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27166573/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27187866",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27187866/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27884512",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27884512/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27951488",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27951488/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29072911",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29072911/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29407959",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29407959/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33089691",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33089691/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34902735",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34902735/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36462436",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36462436/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
     },
     {
       "database": "reaxys",
@@ -287,6 +431,58 @@
     }
   ],
   "obo_synonym": [
+    {
+      "name": "BIBR 953 ZW",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BIBR-953",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BIBR-953-ZW",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pradaxa (dabigatran)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
     {
       "name": "dabigatran",
       "scope": "hasRelatedSynonym",

@@ -18,6 +18,8 @@
       "cas:480449-70-5",
       "drugcentral:4897",
       "kegg.drug:D09710",
+      "pubmed:20503967",
+      "pubmed:22936313",
       "pubmed:24911450",
       "pubmed:24973057",
       "pubmed:25311731",
@@ -42,6 +44,12 @@
       "pubmed:25971288",
       "pubmed:26011596",
       "pubmed:26019695",
+      "pubmed:28512024",
+      "pubmed:30340898",
+      "pubmed:30792102",
+      "pubmed:36634753",
+      "pubmed:36758304",
+      "pubmed:38889609",
       "reaxys:11407476",
       "wikipedia.en:Edoxaban"
     ],
@@ -103,6 +111,18 @@
       "id": "D09710",
       "description": "kegg.drug",
       "url": null
+    },
+    {
+      "database": "pubmed",
+      "id": "20503967",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20503967/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22936313",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22936313/"
     },
     {
       "database": "pubmed",
@@ -247,6 +267,42 @@
       "id": "26019695",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/26019695/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28512024",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28512024/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30340898",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30340898/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30792102",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30792102/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36634753",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36634753/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36758304",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36758304/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38889609",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38889609/"
     },
     {
       "database": "reaxys",

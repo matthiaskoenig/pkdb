@@ -8,13 +8,34 @@
     "(7S,9E,11S,12R,13S,14R,15R,16R,17S,18S,19E,21Z)-2,15,17,27,29-pentahydroxy-11-methoxy-3,7,12,14,16,18,22-heptamethyl-26-{(E)-[(4-methylpiperazin-1-yl)imino]methyl}-6,23-dioxo-8,30-dioxa-24-azatetracyclo[23.3.1.1(4,7).0(5,28)]triaconta-1(28),1(29),2,4,9,19,21,25,27-nonaen-13-yl acetate",
     "(7S,9E,11S,12R,13S,14R,15R,16R,17S,18S,19E,21Z)-2,15,17,27,29-pentahydroxy-11-methoxy-3,7,12,14,16,18,22-heptamethyl-26-{(E)-[(4-methylpiperazin-1-yl)imino]methyl}-6,23-dioxo-8,30-dioxa-24-azatetracyclo[23.3.1.1(4,7).0(5,28)]triaconta-1(28),1(29),2,4,9,19,21,25,27-nonaen-13-yl acetate",
     "3-(((4-Methyl-1-piperazinyl)imino)methyl)rifamycin SV",
+    "Abrifam",
+    "BA 41166/E",
+    "BA 411661E",
+    "BA-41166/E",
+    "BA-41166E",
+    "Eremfat",
+    "L-5103 LEPETIT",
+    "L-5103",
+    "L-5103-LEPETIT",
+    "NIH-10782",
+    "NSC-113926",
     "RFP",
+    "Rifa",
     "Rifampicin",
+    "Rifampin component of rifamate",
+    "Rifampin component of rifater",
     "Rifampin",
+    "Rifamycin amp",
+    "Rifapiam",
+    "Rifoldin",
+    "Rimactan",
+    "Rimactane",
     "rifamcin",
     "rifampicin",
     "rifampicina",
-    "rifampicinum"
+    "rifampicine",
+    "rifampicinum",
+    "rifampin"
   ],
   "annotation": {
     "charge": [
@@ -29,7 +50,41 @@
       "patent:NL6509961",
       "patent:US3342810",
       "pdb-ccd:RFP",
+      "pubmed:10381771",
+      "pubmed:10408915",
+      "pubmed:10411543",
+      "pubmed:10514332",
+      "pubmed:10571160",
+      "pubmed:10648470",
+      "pubmed:10762047",
+      "pubmed:10821711",
+      "pubmed:10836148",
+      "pubmed:10843212",
+      "pubmed:10866382",
+      "pubmed:10869292",
+      "pubmed:10966749",
+      "pubmed:11073816",
+      "pubmed:11134001",
+      "pubmed:11141098",
+      "pubmed:11170663",
+      "pubmed:11212096",
+      "pubmed:11297522",
+      "pubmed:11311053",
+      "pubmed:11323161",
+      "pubmed:11356109",
+      "pubmed:11374943",
+      "pubmed:11425535",
+      "pubmed:11425542",
+      "pubmed:11473422",
+      "pubmed:11575947",
       "pubmed:11600355",
+      "pubmed:11641421",
+      "pubmed:11720535",
+      "pubmed:11720540",
+      "pubmed:11882008",
+      "pubmed:12213077",
+      "pubmed:12502314",
+      "pubmed:1433213",
       "pubmed:14665784",
       "pubmed:14670633",
       "pubmed:15331348",
@@ -42,11 +97,14 @@
       "pubmed:19386087",
       "pubmed:19458074",
       "pubmed:19723399",
+      "pubmed:2299623",
+      "pubmed:2329569",
       "pubmed:24718527",
       "pubmed:25720500",
       "pubmed:26725427",
       "pubmed:26819743",
       "pubmed:27082586",
+      "pubmed:2709374",
       "pubmed:27143080",
       "pubmed:27182275",
       "pubmed:27242224",
@@ -65,6 +123,19 @@
       "pubmed:28184157",
       "pubmed:28207542",
       "pubmed:28262820",
+      "pubmed:333113",
+      "pubmed:3934384",
+      "pubmed:4009619",
+      "pubmed:6854335",
+      "pubmed:722738",
+      "pubmed:7310806",
+      "pubmed:7763306",
+      "pubmed:8632764",
+      "pubmed:9428161",
+      "pubmed:9632365",
+      "pubmed:9650585",
+      "pubmed:9677287",
+      "pubmed:9873665",
       "reaxys:5723476",
       "wikipedia.en:Rifampicin"
     ],
@@ -164,9 +235,213 @@
     },
     {
       "database": "pubmed",
+      "id": "10381771",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10381771/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10408915",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10408915/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10411543",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10411543/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10514332",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10514332/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10571160",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10571160/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10648470",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10648470/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10762047",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10762047/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10821711",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10821711/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10836148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836148/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10843212",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10843212/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10866382",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10866382/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10869292",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10869292/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10966749",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10966749/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11073816",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11073816/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11134001",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11134001/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11141098",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11141098/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11170663",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11170663/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11212096",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11212096/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11297522",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11297522/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11311053",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11311053/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11323161",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11323161/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11356109",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11356109/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11374943",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11374943/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11425535",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11425535/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11425542",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11425542/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11473422",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11473422/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11575947",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11575947/"
+    },
+    {
+      "database": "pubmed",
       "id": "11600355",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11600355/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11641421",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11641421/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11720535",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11720535/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11720540",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11720540/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11882008",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11882008/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12213077",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12213077/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12502314",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12502314/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1433213",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1433213/"
     },
     {
       "database": "pubmed",
@@ -242,6 +517,18 @@
     },
     {
       "database": "pubmed",
+      "id": "2299623",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2299623/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2329569",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2329569/"
+    },
+    {
+      "database": "pubmed",
       "id": "24718527",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24718527/"
@@ -269,6 +556,12 @@
       "id": "27082586",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/27082586/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2709374",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2709374/"
     },
     {
       "database": "pubmed",
@@ -379,6 +672,84 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/28262820/"
     },
     {
+      "database": "pubmed",
+      "id": "333113",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/333113/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3934384",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3934384/"
+    },
+    {
+      "database": "pubmed",
+      "id": "4009619",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4009619/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6854335",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6854335/"
+    },
+    {
+      "database": "pubmed",
+      "id": "722738",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/722738/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7310806",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7310806/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7763306",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7763306/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8632764",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8632764/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9428161",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9428161/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9632365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9632365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9650585",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9650585/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9677287",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9677287/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873665",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873665/"
+    },
+    {
       "database": "reaxys",
       "id": "5723476",
       "description": "reaxys",
@@ -432,6 +803,149 @@
       ]
     },
     {
+      "name": "Abrifam",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BA 41166/E",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BA 411661E",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BA-41166/E",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BA-41166E",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Eremfat",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "L-5103 LEPETIT",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "L-5103",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "L-5103-LEPETIT",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NIH-10782",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-113926",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "RFP",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -439,6 +953,19 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rifa",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -458,6 +985,32 @@
       ]
     },
     {
+      "name": "Rifampin component of rifamate",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rifampin component of rifater",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Rifampin",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -465,6 +1018,71 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rifamycin amp",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rifapiam",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rifoldin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rimactan",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rimactane",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -510,6 +1128,19 @@
       ]
     },
     {
+      "name": "rifampicine",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "rifampicinum",
       "scope": "hasRelatedSynonym",
       "type": "INN",
@@ -517,6 +1148,19 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "rifampin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

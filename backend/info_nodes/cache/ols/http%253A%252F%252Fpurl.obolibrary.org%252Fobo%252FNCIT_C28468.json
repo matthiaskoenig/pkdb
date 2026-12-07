@@ -1,0 +1,148 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/NCIT_C28468",
+  "lang": "en",
+  "description": [
+    "C-X-C motif chemokine 9 (125 aa, ~14 kDa) is encoded by the human CXCL9 gene. This protein plays a role in chemotaxis and activation of immune cells."
+  ],
+  "synonyms": [
+    "C-X-C Motif Chemokine 9",
+    "CXCL9",
+    "Gamma-Interferon-Induced Monokine",
+    "HuMIG",
+    "MIG",
+    "Monokine Induced by Gamma Interferon",
+    "Monokine Induced by Interferon-Gamma",
+    "Small Inducible Cytokine B9",
+    "Small-Inducible Cytokine B9"
+  ],
+  "annotation": {
+    "Contributing_Source": [
+      "CTRP"
+    ],
+    "Display_Name": [
+      "C-X-C Motif Chemokine 9"
+    ],
+    "Legacy Concept Name": [
+      "Small_Inducible_Cytokine-B9"
+    ],
+    "OMIM_Number": [
+      "601704"
+    ],
+    "Preferred_Name": [
+      "C-X-C Motif Chemokine 9"
+    ],
+    "Semantic_Type": [
+      "Amino Acid, Peptide, or Protein",
+      "Immunologic Factor"
+    ],
+    "Swiss_Prot": [
+      "Q07325"
+    ],
+    "UMLS_CUI": [
+      "C0215469"
+    ],
+    "code": [
+      "C28468"
+    ]
+  },
+  "label": "C-X-C Motif Chemokine 9",
+  "ontology_name": "ncit",
+  "ontology_prefix": "NCIT",
+  "ontology_iri": "http://purl.obolibrary.org/obo/ncit.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": false,
+  "is_root": false,
+  "short_form": "NCIT_C28468",
+  "obo_id": "NCIT:C28468",
+  "in_subset": [
+    "NCIT_C116977",
+    "NCIT_C142799",
+    "NCIT_C142800"
+  ],
+  "obo_definition_citation": null,
+  "obo_xref": null,
+  "obo_synonym": [
+    {
+      "name": "C-X-C Motif Chemokine 9",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "CXCL9",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Gamma-Interferon-Induced Monokine",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "HuMIG",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "MIG",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Monokine Induced by Gamma Interferon",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Monokine Induced by Interferon-Gamma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Small Inducible Cytokine B9",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Small-Inducible Cytokine B9",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    }
+  ],
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28468?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28468/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28468/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28468/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28468/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28468/jstree"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C28468/graph"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

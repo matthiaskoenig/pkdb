@@ -8,6 +8,8 @@
     "N,N,6-Trimethyl-2-(4-methylphenyl)imidazo(1,2-a)pyridine-3-acetamide",
     "N,N-dimethyl-2-[6-methyl-2-(4-methylphenyl)imidazo[1,2-a]pyridin-3-yl]acetamide",
     "N,N-dimethyl-2-[6-methyl-2-(4-methylphenyl)imidazo[1,2-a]pyridin-3-yl]acetamide",
+    "Sanval",
+    "Zolpidem civ",
     "zolpidem",
     "zolpidemum"
   ],
@@ -25,6 +27,56 @@
       "lincs.smallmolecule:LSM-5560",
       "patent:EP50563",
       "patent:US4382938",
+      "pubmed:10633039",
+      "pubmed:11428922",
+      "pubmed:12408715",
+      "pubmed:12477354",
+      "pubmed:12519068",
+      "pubmed:15027873",
+      "pubmed:15214791",
+      "pubmed:15646539",
+      "pubmed:15743180",
+      "pubmed:15828832",
+      "pubmed:16220991",
+      "pubmed:16279764",
+      "pubmed:16472241",
+      "pubmed:16610792",
+      "pubmed:16610795",
+      "pubmed:17335185",
+      "pubmed:17626010",
+      "pubmed:17725338",
+      "pubmed:17870541",
+      "pubmed:17875639",
+      "pubmed:18426954",
+      "pubmed:18973287",
+      "pubmed:19256501",
+      "pubmed:19445515",
+      "pubmed:19469479",
+      "pubmed:19553115",
+      "pubmed:19663387",
+      "pubmed:20014752",
+      "pubmed:20070106",
+      "pubmed:20188547",
+      "pubmed:20553011",
+      "pubmed:20800486",
+      "pubmed:20843939",
+      "pubmed:20888240",
+      "pubmed:21055935",
+      "pubmed:21321060",
+      "pubmed:21831639",
+      "pubmed:22194678",
+      "pubmed:22543233",
+      "pubmed:22931300",
+      "pubmed:23571415",
+      "pubmed:25226229",
+      "pubmed:25267004",
+      "pubmed:25693785",
+      "pubmed:27598234",
+      "pubmed:7799410",
+      "pubmed:8145225",
+      "pubmed:8627617",
+      "pubmed:9301675",
+      "pubmed:9651158",
       "wikipedia.en:Zolpidem"
     ],
     "generalized_empirical_formula": [
@@ -123,6 +175,306 @@
       "url": "https://www.google.com/patents/US4382938"
     },
     {
+      "database": "pubmed",
+      "id": "10633039",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10633039/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11428922",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11428922/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12408715",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12408715/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12477354",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12477354/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12519068",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12519068/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15027873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15027873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15214791",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15214791/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15743180",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15743180/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15828832",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15828832/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16220991",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16220991/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16279764",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16279764/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16610792",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16610792/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16610795",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16610795/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17335185",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17335185/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17626010",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17626010/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17725338",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17725338/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17875639",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17875639/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18973287",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18973287/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19256501",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19256501/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19445515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19445515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19469479",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19469479/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19553115",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19553115/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19663387",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19663387/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20188547",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20188547/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20800486",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20800486/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20888240",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20888240/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21055935",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21055935/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21321060",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21321060/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21831639",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21831639/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22543233",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22543233/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22931300",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22931300/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25226229",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25226229/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25267004",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25267004/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25693785",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25693785/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27598234",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27598234/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7799410",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7799410/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8145225",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8145225/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8627617",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8627617/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9301675",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9301675/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9651158",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9651158/"
+    },
+    {
       "database": "wikipedia.en",
       "id": "Zolpidem",
       "description": "wikipedia.en",
@@ -164,6 +516,32 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sanval",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zolpidem civ",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

@@ -11,8 +11,14 @@
     "5-ethyl-5-phenyl-2,4,6(1H,3H,5H)-pyrimidinetrione",
     "5-ethyl-5-phenylpyrimidine-2,4,6(1H,3H,5H)-trione",
     "5-ethyl-5-phenylpyrimidine-2,4,6(1H,3H,5H)-trione",
+    "Gardenal",
     "Luminal",
+    "NSC-128143",
+    "NSC-128143-",
+    "NSC-9848",
+    "Noptil",
     "PHENYLETHYLMALONYLUREA",
+    "Phenobarbital civ",
     "Phenobarbital",
     "Phenobarbitol",
     "Phenobarbitone",
@@ -22,6 +28,7 @@
     "Phenylethylbarbituric Acid",
     "Phenylethylbarbitursaeure",
     "Phenylethylmalonylurea",
+    "fenobarbital",
     "phenobarbital"
   ],
   "annotation": {
@@ -37,10 +44,12 @@
       "kegg.compound:C07434",
       "kegg.drug:D00506",
       "patent:US1025872",
+      "pubmed:10712264",
       "pubmed:10866370",
       "pubmed:10891117",
       "pubmed:11311072",
       "pubmed:12361404",
+      "pubmed:1271398",
       "pubmed:12873507",
       "pubmed:1495012",
       "pubmed:15324906",
@@ -63,8 +72,11 @@
       "pubmed:2308142",
       "pubmed:2579237",
       "pubmed:2724304",
+      "pubmed:29124",
       "pubmed:3016269",
+      "pubmed:31473",
       "pubmed:3336019",
+      "pubmed:34039",
       "pubmed:3572984",
       "pubmed:3599019",
       "pubmed:3654008",
@@ -75,9 +87,12 @@
       "pubmed:3950916",
       "pubmed:3950919",
       "pubmed:4032429",
+      "pubmed:533876",
+      "pubmed:626078",
       "pubmed:6716399",
       "pubmed:6737420",
       "pubmed:6864729",
+      "pubmed:7068937",
       "pubmed:7205879",
       "pubmed:7381857",
       "pubmed:7562939",
@@ -86,9 +101,13 @@
       "pubmed:8230125",
       "pubmed:8246220",
       "pubmed:8627613",
+      "pubmed:8627614",
+      "pubmed:8632764",
       "pubmed:8691481",
       "pubmed:9016327",
       "pubmed:9544213",
+      "pubmed:9571149",
+      "pubmed:9738950",
       "reaxys:233363",
       "wikipedia.en:Phenobarbital"
     ],
@@ -186,6 +205,12 @@
     },
     {
       "database": "pubmed",
+      "id": "10712264",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10712264/"
+    },
+    {
+      "database": "pubmed",
       "id": "10866370",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/10866370/"
@@ -207,6 +232,12 @@
       "id": "12361404",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12361404/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1271398",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1271398/"
     },
     {
       "database": "pubmed",
@@ -342,15 +373,33 @@
     },
     {
       "database": "pubmed",
+      "id": "29124",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29124/"
+    },
+    {
+      "database": "pubmed",
       "id": "3016269",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/3016269/"
     },
     {
       "database": "pubmed",
+      "id": "31473",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31473/"
+    },
+    {
+      "database": "pubmed",
       "id": "3336019",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/3336019/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34039",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34039/"
     },
     {
       "database": "pubmed",
@@ -414,6 +463,18 @@
     },
     {
       "database": "pubmed",
+      "id": "533876",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/533876/"
+    },
+    {
+      "database": "pubmed",
+      "id": "626078",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/626078/"
+    },
+    {
+      "database": "pubmed",
       "id": "6716399",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/6716399/"
@@ -429,6 +490,12 @@
       "id": "6864729",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/6864729/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7068937",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7068937/"
     },
     {
       "database": "pubmed",
@@ -480,6 +547,18 @@
     },
     {
       "database": "pubmed",
+      "id": "8627614",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8627614/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8632764",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8632764/"
+    },
+    {
+      "database": "pubmed",
       "id": "8691481",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/8691481/"
@@ -495,6 +574,18 @@
       "id": "9544213",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/9544213/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9571149",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9571149/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9738950",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9738950/"
     },
     {
       "database": "reaxys",
@@ -615,6 +706,19 @@
       ]
     },
     {
+      "name": "Gardenal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Luminal",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -628,7 +732,72 @@
       ]
     },
     {
+      "name": "NSC-128143",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-128143-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-9848",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Noptil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "PHENYLETHYLMALONYLUREA",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Phenobarbital civ",
       "scope": "hasRelatedSynonym",
       "type": null,
       "xrefs": [
@@ -752,6 +921,19 @@
         {
           "database": null,
           "id": "hmdb",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "fenobarbital",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

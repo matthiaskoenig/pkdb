@@ -11,15 +11,25 @@
     "7-Chloro-5-phenyl-1,3-dihydro-2H-1,4-benzodiazepin-2-one",
     "7-chloro-5-phenyl-1,3-dihydro-2H-1,4-benzodiazepin-2-one",
     "7-chloro-5-phenyl-1,3-dihydro-2H-1,4-benzodiazepin-2-one",
+    "Calmday",
     "Chlordesmethyldiazepam",
     "Dealkylprazepam",
+    "Demadar",
     "Desmethyldiazepam",
+    "Desoxydemoxepam",
+    "Madar",
     "N-Demethyldiazepam",
     "N-Deoxydemoxepam",
     "N-Desmethyldiazepam",
     "N1-Desmethyldiazepam",
+    "NSC-46078",
+    "NSC-631619",
+    "Nordazepam civ",
     "Nordiazepam",
     "Norprazepam",
+    "RO 5-2180",
+    "Stilny",
+    "Vegesan",
     "nordazepam",
     "nordazepamum"
   ],
@@ -36,12 +46,40 @@
       "patent:DE1136709",
       "patent:US3051701",
       "patent:US3202699",
+      "pubmed:10346926",
+      "pubmed:10841799",
+      "pubmed:10891117",
+      "pubmed:11020286",
+      "pubmed:11384238",
+      "pubmed:12438524",
+      "pubmed:14971904",
+      "pubmed:15857133",
       "pubmed:16622",
+      "pubmed:17507228",
+      "pubmed:17574307",
+      "pubmed:18426954",
+      "pubmed:18524583",
       "pubmed:19604",
+      "pubmed:20022146",
+      "pubmed:21112128",
+      "pubmed:21458999",
+      "pubmed:2202830",
+      "pubmed:26550826",
+      "pubmed:31483",
+      "pubmed:32686940",
       "pubmed:360230",
       "pubmed:364005",
       "pubmed:367407",
+      "pubmed:37468498",
       "pubmed:4953859",
+      "pubmed:6330354",
+      "pubmed:6876077",
+      "pubmed:7359533",
+      "pubmed:7381845",
+      "pubmed:7861419",
+      "pubmed:8978853",
+      "pubmed:9171882",
+      "pubmed:926122",
       "reaxys:751823",
       "wikipedia.en:Desmethyldiazepam"
     ],
@@ -139,15 +177,129 @@
     },
     {
       "database": "pubmed",
+      "id": "10346926",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10346926/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841799",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841799/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11020286",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11020286/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11384238",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11384238/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12438524",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12438524/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15857133",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15857133/"
+    },
+    {
+      "database": "pubmed",
       "id": "16622",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16622/"
     },
     {
       "database": "pubmed",
+      "id": "17507228",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17507228/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17574307",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17574307/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18524583",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18524583/"
+    },
+    {
+      "database": "pubmed",
       "id": "19604",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19604/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20022146",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20022146/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21112128",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21112128/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21458999",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21458999/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2202830",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2202830/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26550826",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26550826/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31483",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31483/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32686940",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32686940/"
     },
     {
       "database": "pubmed",
@@ -169,9 +321,63 @@
     },
     {
       "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
       "id": "4953859",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/4953859/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6330354",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6330354/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6876077",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6876077/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7359533",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7359533/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7381845",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7381845/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7861419",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7861419/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8978853",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8978853/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9171882",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9171882/"
+    },
+    {
+      "database": "pubmed",
+      "id": "926122",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/926122/"
     },
     {
       "database": "reaxys",
@@ -266,6 +472,19 @@
       ]
     },
     {
+      "name": "Calmday",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Chlordesmethyldiazepam",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -305,6 +524,19 @@
       ]
     },
     {
+      "name": "Demadar",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Desmethyldiazepam",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -325,6 +557,32 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Desoxydemoxepam",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Madar",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -383,6 +641,45 @@
       ]
     },
     {
+      "name": "NSC-46078",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-631619",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nordazepam civ",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Nordiazepam",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -403,6 +700,45 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "RO 5-2180",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Stilny",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Vegesan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

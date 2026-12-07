@@ -7,14 +7,48 @@
   "synonyms": [
     "1-(p-chlorobenzoyl)-5-methoxy-2-methylindole-3-acetic acid",
     "Aconip",
+    "Artracin sr",
+    "Artracin",
+    "Berlind 75 ret",
+    "Durametacin",
+    "Flexin-25 continus",
+    "Flexin-50 continus",
+    "Flexin-75 continus",
+    "Imbrilon",
+    "Indo-lemmon",
+    "Indo-paed",
+    "Indocid ret",
+    "Indocid-r",
+    "Indocin sr",
     "Indocin",
+    "Indoderm",
+    "Indoflex",
+    "Indolar sr",
+    "Indolar",
+    "Indomax-25",
+    "Indomax-75 sr",
     "Indomethacin",
+    "Indomod",
+    "Indoptol",
+    "Indotard mr 75",
+    "Ledmecin",
+    "Maximet sr",
+    "Mobilan",
+    "NSC-757061",
+    "NSC-77541",
+    "Pardelprin mr",
+    "Reumacide",
+    "Rheumacin la",
+    "Rimacid",
+    "Slo-indo",
+    "Tivorbex",
     "[1-(4-chlorobenzoyl)-5-methoxy-2-methyl-1H-indol-3-yl]acetic acid",
     "[1-(4-chlorobenzoyl)-5-methoxy-2-methyl-1H-indol-3-yl]acetic acid",
     "indometacin",
     "indometacina",
     "indometacine",
     "indometacinum",
+    "indomethacin",
     "{1-[(4-chlorophenyl)carbonyl]-5-methoxy-2-methyl-1H-indol-3-yl}acetic acid"
   ],
   "annotation": {
@@ -36,11 +70,61 @@
       "patent:BE379378",
       "patent:US3161654",
       "pdb-ccd:IMN",
+      "pubmed:102794",
+      "pubmed:109614",
+      "pubmed:114655",
+      "pubmed:1255663",
+      "pubmed:140243",
       "pubmed:22931205",
       "pubmed:23992308",
+      "pubmed:2579237",
       "pubmed:28166217",
+      "pubmed:309946",
+      "pubmed:309947",
+      "pubmed:314983",
+      "pubmed:316462",
+      "pubmed:3930740",
+      "pubmed:3965711",
+      "pubmed:423183",
+      "pubmed:533886",
+      "pubmed:536992",
       "pubmed:5952296",
       "pubmed:6039425",
+      "pubmed:6218302",
+      "pubmed:6436487",
+      "pubmed:6481768",
+      "pubmed:6502598",
+      "pubmed:6606043",
+      "pubmed:6607354",
+      "pubmed:6607999",
+      "pubmed:6608000",
+      "pubmed:6609233",
+      "pubmed:6620298",
+      "pubmed:671462",
+      "pubmed:6802974",
+      "pubmed:6827539",
+      "pubmed:6854582",
+      "pubmed:6965727",
+      "pubmed:6972450",
+      "pubmed:6977035",
+      "pubmed:6982340",
+      "pubmed:7057427",
+      "pubmed:7086815",
+      "pubmed:7097725",
+      "pubmed:7131493",
+      "pubmed:7205873",
+      "pubmed:722756",
+      "pubmed:7332706",
+      "pubmed:7359519",
+      "pubmed:7359523",
+      "pubmed:7381857",
+      "pubmed:833828",
+      "pubmed:845879",
+      "pubmed:850248",
+      "pubmed:903922",
+      "pubmed:915913",
+      "pubmed:940112",
+      "pubmed:950647",
       "reaxys:497341",
       "wikipedia.en:Indometacin"
     ],
@@ -175,6 +259,36 @@
     },
     {
       "database": "pubmed",
+      "id": "102794",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/102794/"
+    },
+    {
+      "database": "pubmed",
+      "id": "109614",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/109614/"
+    },
+    {
+      "database": "pubmed",
+      "id": "114655",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/114655/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1255663",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1255663/"
+    },
+    {
+      "database": "pubmed",
+      "id": "140243",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/140243/"
+    },
+    {
+      "database": "pubmed",
       "id": "22931205",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22931205/"
@@ -187,9 +301,69 @@
     },
     {
       "database": "pubmed",
+      "id": "2579237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2579237/"
+    },
+    {
+      "database": "pubmed",
       "id": "28166217",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/28166217/"
+    },
+    {
+      "database": "pubmed",
+      "id": "309946",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/309946/"
+    },
+    {
+      "database": "pubmed",
+      "id": "309947",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/309947/"
+    },
+    {
+      "database": "pubmed",
+      "id": "314983",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/314983/"
+    },
+    {
+      "database": "pubmed",
+      "id": "316462",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/316462/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3930740",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3930740/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3965711",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3965711/"
+    },
+    {
+      "database": "pubmed",
+      "id": "423183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/423183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "533886",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/533886/"
+    },
+    {
+      "database": "pubmed",
+      "id": "536992",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/536992/"
     },
     {
       "database": "pubmed",
@@ -202,6 +376,216 @@
       "id": "6039425",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/6039425/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6218302",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6218302/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6436487",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6436487/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6481768",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6481768/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6502598",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6502598/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6606043",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6606043/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6607354",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6607354/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6607999",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6607999/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6608000",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6608000/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6609233",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6609233/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6620298",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6620298/"
+    },
+    {
+      "database": "pubmed",
+      "id": "671462",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/671462/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6802974",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6802974/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6827539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6827539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6854582",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6854582/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6965727",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6965727/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6972450",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6972450/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6977035",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6977035/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6982340",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6982340/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7057427",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7057427/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7086815",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7086815/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7097725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7097725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7131493",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7131493/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7205873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7205873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "722756",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/722756/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7332706",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7332706/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7359519",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7359519/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7359523",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7359523/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7381857",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7381857/"
+    },
+    {
+      "database": "pubmed",
+      "id": "833828",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/833828/"
+    },
+    {
+      "database": "pubmed",
+      "id": "845879",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/845879/"
+    },
+    {
+      "database": "pubmed",
+      "id": "850248",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/850248/"
+    },
+    {
+      "database": "pubmed",
+      "id": "903922",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/903922/"
+    },
+    {
+      "database": "pubmed",
+      "id": "915913",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/915913/"
+    },
+    {
+      "database": "pubmed",
+      "id": "940112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/940112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "950647",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/950647/"
     },
     {
       "database": "reaxys",
@@ -257,6 +641,175 @@
       ]
     },
     {
+      "name": "Artracin sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Artracin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Berlind 75 ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Durametacin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Flexin-25 continus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Flexin-50 continus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Flexin-75 continus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Imbrilon",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Indo-lemmon",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Indo-paed",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Indocid ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Indocid-r",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Indocin sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Indocin",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -283,6 +836,84 @@
       ]
     },
     {
+      "name": "Indoderm",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Indoflex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Indolar sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Indolar",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Indomax-25",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Indomax-75 sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Indomethacin",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -290,6 +921,188 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Indomod",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Indoptol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Indotard mr 75",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ledmecin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Maximet sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mobilan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-757061",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-77541",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pardelprin mr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Reumacide",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rheumacin la",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rimacid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Slo-indo",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tivorbex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -355,6 +1168,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "indomethacin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

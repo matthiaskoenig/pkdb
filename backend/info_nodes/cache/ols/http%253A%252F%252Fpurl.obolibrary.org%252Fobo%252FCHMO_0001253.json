@@ -2,7 +2,7 @@
   "iri": "http://purl.obolibrary.org/obo/CHMO_0001253",
   "lang": "en",
   "description": [
-    "Spectroscopy where the sample absorbs radiation from the ultraviolet region (190–400 nm) resulting in electronic transitions within the sample."
+    "Spectroscopy where the sample absorbs radiation from the ultraviolet region (190\u2013400 nm) resulting in electronic transitions within the sample."
   ],
   "synonyms": [
     "UV spectrophotometry",
@@ -39,7 +39,7 @@
   "in_subset": null,
   "obo_definition_citation": [
     {
-      "definition": "Spectroscopy where the sample absorbs radiation from the ultraviolet region (190–400 nm) resulting in electronic transitions within the sample.",
+      "definition": "Spectroscopy where the sample absorbs radiation from the ultraviolet region (190\u2013400 nm) resulting in electronic transitions within the sample.",
       "oboXrefs": [
         {
           "database": null,

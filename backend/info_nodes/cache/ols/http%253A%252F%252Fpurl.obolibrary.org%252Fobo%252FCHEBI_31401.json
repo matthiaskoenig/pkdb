@@ -11,6 +11,8 @@
     "6-[4-(1-Cyclohexyl-1H-tetrazol-5-yl)-butoxy]-3,4-dihydro-1H-quinolin-2-one",
     "6-[4-(1-cyclohexyl-1H-tetrazol-5-yl)butoxy]-3,4-dihydroquinolin-2(1H)-one",
     "6-[4-(1-cyclohexyl-1H-tetrazol-5-yl)butoxy]-3,4-dihydroquinolin-2(1H)-one",
+    "NSC-758936",
+    "OPC-21",
     "cilostazol",
     "cilostazolum"
   ],
@@ -27,7 +29,27 @@
       "lincs.smallmolecule:LSM-3491",
       "patent:BE878548",
       "patent:US4277479",
+      "pubmed:17417631",
       "pubmed:17500510",
+      "pubmed:19303290",
+      "pubmed:19734910",
+      "pubmed:22931300",
+      "pubmed:23425969",
+      "pubmed:23571415",
+      "pubmed:23812503",
+      "pubmed:23956101",
+      "pubmed:26948801",
+      "pubmed:28089347",
+      "pubmed:29363967",
+      "pubmed:29574203",
+      "pubmed:2985781",
+      "pubmed:32503691",
+      "pubmed:33640707",
+      "pubmed:35144038",
+      "pubmed:37077378",
+      "pubmed:37468498",
+      "pubmed:38318365",
+      "pubmed:38614063",
       "pubmed:9873372",
       "vsdb:1939",
       "wikipedia.en:Cilostazol"
@@ -126,9 +148,129 @@
     },
     {
       "database": "pubmed",
+      "id": "17417631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17417631/"
+    },
+    {
+      "database": "pubmed",
       "id": "17500510",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17500510/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19303290",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19303290/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19734910",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19734910/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22931300",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22931300/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23425969",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23425969/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23812503",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23812503/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28089347",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28089347/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29363967",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29363967/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29574203",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29574203/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2985781",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2985781/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32503691",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32503691/"
+    },
+    {
+      "database": "pubmed",
+      "id": "33640707",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33640707/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35144038",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35144038/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37077378",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37077378/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38614063",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38614063/"
     },
     {
       "database": "pubmed",
@@ -223,6 +365,32 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-758936",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "OPC-21",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

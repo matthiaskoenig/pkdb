@@ -5,16 +5,30 @@
     "A 32-membered heterodetic cyclic peptide comprising the sequence Cys-Ser-Asn-Leu-Ser-Thr-Cys-Val-Leu-Gly-Lys-Leu-Ser-Gln-Glu-Leu-His-Lys-Leu-Gln-Thr-Tyr-Pro-Arg-Thr-Asn-Thr-Gly-Ser-Gly-Thr-Pro-NH2 cyclised by a disulfide bridge between the two Cys residues at positions 1 and 7."
   ],
   "synonyms": [
+    "Calcimar",
+    "Calcitare",
+    "Calcitonin (salmon synthetic)",
     "Calcitonin",
     "Calcitonin, salmon",
+    "Calcitonin, unspecified",
+    "Calcitonin-salmon",
+    "Calsynar",
     "Cibacalcin",
+    "Forcaltonin",
+    "Miacalcic",
     "N-{[(4R,7S,10S,13S,16S,19S,22R)-22-amino-16-(2-amino-2-oxoethyl)-7-[(1R)-1-hydroxyethyl]-10,19-bis(hydroxymethyl)-13-isobutyl-6,9,12,15,18,21-hexaoxo-1,2-dithia-5,8,11,14,17,20-hexaazacyclotricosan-4-yl]carbonyl}-L-valyl-L-leucylglycyl-L-lysyl-L-leucyl-L-seryl-L-glutaminyl-L-alpha-glutamyl-L-leucyl-L-histidyl-L-lysyl-L-leucyl-L-glutaminyl-L-threonyl-L-tyrosyl-L-prolyl-L-arginyl-L-threonyl-L-asparaginyl-L-threonylglycyl-L-serylglycyl-L-threonyl-L-prolinamide",
     "N-{[(4R,7S,10S,13S,16S,19S,22R)-22-amino-16-(2-amino-2-oxoethyl)-7-[(1R)-1-hydroxyethyl]-10,19-bis(hydroxymethyl)-13-isobutyl-6,9,12,15,18,21-hexaoxo-1,2-dithia-5,8,11,14,17,20-hexaazacyclotricosan-4-yl]carbonyl}-L-valyl-L-leucylglycyl-L-lysyl-L-leucyl-L-seryl-L-glutaminyl-L-alpha-glutamyl-L-leucyl-L-histidyl-L-lysyl-L-leucyl-L-glutaminyl-L-threonyl-L-tyrosyl-L-prolyl-L-arginyl-L-threonyl-L-asparaginyl-L-threonylglycyl-L-serylglycyl-L-threonyl-L-prolinamide",
+    "Recombinant salmon calcitonin",
     "Salmon calcitonin",
     "Salmon calcitonin-(1-32)",
     "Salmotonin",
+    "Scalcitonin",
+    "Throcalcitonin",
     "Thyrocalcitonin (salmon)",
+    "calcitonin salmon",
     "calcitonin",
+    "calcitonina",
+    "calcitonine",
     "cyclo-[Cys-Ser-Asn-Leu-Ser-Thr-Cys]-Val-Leu-Gly-Lys-Leu-Ser-Gln-Glu-Leu-His-Lys-Leu-Gln-Thr-Tyr-Pro-Arg-Thr-Asn-Thr-Gly-Ser-Gly-Thr-Pro-NH2"
   ],
   "annotation": {
@@ -28,6 +42,13 @@
       "drugcentral:2989",
       "kegg.compound:C06865",
       "kegg.drug:D00249",
+      "pubmed:14980655",
+      "pubmed:15646539",
+      "pubmed:15743175",
+      "pubmed:26948801",
+      "pubmed:3397998",
+      "pubmed:34288673",
+      "pubmed:38960379",
       "reaxys:8186880",
       "wikipedia.en:Calcitonin"
     ],
@@ -109,6 +130,48 @@
       "url": null
     },
     {
+      "database": "pubmed",
+      "id": "14980655",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14980655/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15743175",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15743175/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3397998",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3397998/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34288673",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34288673/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38960379",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38960379/"
+    },
+    {
       "database": "reaxys",
       "id": "8186880",
       "description": "reaxys",
@@ -130,6 +193,45 @@
         {
           "database": null,
           "id": "IUPAC",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Calcimar",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Calcitare",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Calcitonin (salmon synthetic)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -162,6 +264,45 @@
       ]
     },
     {
+      "name": "Calcitonin, unspecified",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Calcitonin-salmon",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Calsynar",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Cibacalcin",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -175,6 +316,32 @@
       ]
     },
     {
+      "name": "Forcaltonin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Miacalcic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "N-{[(4R,7S,10S,13S,16S,19S,22R)-22-amino-16-(2-amino-2-oxoethyl)-7-[(1R)-1-hydroxyethyl]-10,19-bis(hydroxymethyl)-13-isobutyl-6,9,12,15,18,21-hexaoxo-1,2-dithia-5,8,11,14,17,20-hexaazacyclotricosan-4-yl]carbonyl}-L-valyl-L-leucylglycyl-L-lysyl-L-leucyl-L-seryl-L-glutaminyl-L-alpha-glutamyl-L-leucyl-L-histidyl-L-lysyl-L-leucyl-L-glutaminyl-L-threonyl-L-tyrosyl-L-prolyl-L-arginyl-L-threonyl-L-asparaginyl-L-threonylglycyl-L-serylglycyl-L-threonyl-L-prolinamide",
       "scope": "hasRelatedSynonym",
       "type": "IUPAC NAME",
@@ -182,6 +349,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Recombinant salmon calcitonin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -227,6 +407,32 @@
       ]
     },
     {
+      "name": "Scalcitonin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Throcalcitonin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Thyrocalcitonin (salmon)",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -240,6 +446,19 @@
       ]
     },
     {
+      "name": "calcitonin salmon",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "calcitonin",
       "scope": "hasRelatedSynonym",
       "type": "INN",
@@ -247,6 +466,32 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "calcitonina",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "calcitonine",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

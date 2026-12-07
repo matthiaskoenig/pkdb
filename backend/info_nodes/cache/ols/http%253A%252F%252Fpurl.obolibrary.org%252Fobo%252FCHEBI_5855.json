@@ -15,17 +15,42 @@
     "2-[4-(2-methylpropyl)phenyl]propanoic acid",
     "2-[4-(2-methylpropyl)phenyl]propanoic acid",
     "4-isobutylhydratropic acid",
+    "Aches-n-pain",
     "Adran",
+    "Advil liqui-gels",
+    "Advil migraine liqui-gels",
     "Advil",
     "Amibufen",
+    "Anadin joint pain",
+    "Anadin liquifast",
+    "Anadin period pain relief",
+    "Anadin ultra",
     "Anco",
     "Anflagen",
     "Apsifen",
+    "Apsifen-f",
+    "Arthrofen 200",
+    "Arthrofen 400",
+    "Arthrofen 600",
     "Bluton",
+    "Brufen ret",
     "Brufen",
     "Brufort",
     "Buburone",
+    "Burana",
     "Butylenin",
+    "Caldolor",
+    "Cap-profen",
+    "Children's advil",
+    "Children's advil-flavored",
+    "Children's elixsure",
+    "Children's ibuprofen",
+    "Children's motrin",
+    "Co-op",
+    "Codafen continus",
+    "Cuprofen for child",
+    "Cuprofen plus",
+    "Deep relief",
     "Dolgin",
     "Dolgirid",
     "Dolgit",
@@ -33,34 +58,118 @@
     "Ebufac",
     "Epobron",
     "Femadon",
+    "Femafen",
+    "Fenbid fte",
+    "Fenbid",
+    "Fenpaed",
+    "Feverfen",
+    "Fleximex",
     "Haltran",
+    "IB-100",
+    "IP-82",
     "Ibu-Attritin",
+    "Ibu-slo",
+    "Ibu-tab 200",
+    "Ibu-tab",
+    "Ibucalm",
+    "Ibuderm",
+    "Ibufac",
+    "Ibugel fte",
+    "Ibugel",
+    "Ibular",
+    "Ibuleve",
+    "Ibumed",
     "Ibumetin",
+    "Ibumousse",
+    "Ibuprin",
     "Ibuprocin",
+    "Ibuprofen component of advil allergy sinus",
+    "Ibuprofen component of advil congestion relief",
+    "Ibuprofen component of children's advil cold",
+    "Ibuprofen component of children's motrin cold",
+    "Ibuprofen component of combogesic",
+    "Ibuprofen component of combunox",
+    "Ibuprofen component of duexis",
+    "Ibuprofen component of reprexain",
+    "Ibuprofen component of sine-aid ib",
+    "Ibuprofen component of vicoprofen",
+    "Ibuprofen gen.orph",
     "Ibuprofen",
+    "Ibuprofenum",
+    "Ibuprohm",
+    "Ibuspray",
     "Ibutid",
+    "Ibutime",
     "Inabrin",
+    "Infant's advil",
     "Inoven",
+    "Isisfen",
+    "Junifen",
+    "Junior strength advil",
+    "Junior strength ibuprofen",
+    "Junior strength motrin",
     "Lamidon",
     "Lebrufen",
+    "Lidifen",
+    "Lidifen-f",
     "Liptan",
+    "Lobufen",
+    "M01AE01",
+    "Mandafen",
+    "Manorfen",
+    "Maxa-gesic",
     "Medipren",
+    "Midol liquid gels",
+    "Midol",
+    "Migrafen",
+    "Motrin ib",
+    "Motrin migraine pain",
     "Motrin",
     "Mynosedin",
+    "NSC-256857",
     "Nobfen",
     "Nobgen",
+    "Novaprin",
     "Nuprin",
+    "Nurofen 400",
+    "Nurofen back pain sr",
+    "Nurofen child",
+    "Nurofen for child",
+    "Nurofen plus",
+    "Nurofen recovery",
+    "Nurofen sinus",
+    "Nurofen solb",
     "Nurofen",
+    "Orbifen",
+    "Pacifene",
+    "Paxofen",
+    "Pedea",
     "Pediaprofen",
+    "Pediatric advil",
+    "Phensic",
+    "Phor pain",
+    "Phorpain max strgh",
+    "Phorpain",
+    "Profen",
+    "Proflex sr",
+    "Proflex",
+    "RD 13621",
+    "Relcofen",
+    "Rimafen",
     "Roidenin",
     "Rufen",
     "Seclodin",
     "Suspren",
+    "Tab-profen",
     "Tabalon",
     "Trendar",
+    "U-18,573",
+    "U-18573",
     "Urem",
     "alpha-(4-isobutylphenyl)propionic acid",
-    "alpha-(p-isobutylphenyl)propionic acid"
+    "alpha-(p-isobutylphenyl)propionic acid",
+    "ibuprofene",
+    "ibuprofeno"
   ],
   "annotation": {
     "charge": [
@@ -79,19 +188,69 @@
       "patent:US3385886",
       "patent:US5215755",
       "patent:US6727286",
+      "pubmed:10075763",
+      "pubmed:10220563",
+      "pubmed:102794",
+      "pubmed:10579873",
+      "pubmed:10660625",
+      "pubmed:10836148",
+      "pubmed:10866370",
+      "pubmed:10891117",
+      "pubmed:10956186",
+      "pubmed:10991954",
+      "pubmed:11099697",
+      "pubmed:11300874",
+      "pubmed:11306713",
       "pubmed:11433218",
+      "pubmed:11520200",
+      "pubmed:11585451",
       "pubmed:12723739",
+      "pubmed:140243",
       "pubmed:14562167",
+      "pubmed:1495016",
       "pubmed:15506544",
       "pubmed:16176022",
+      "pubmed:1624939",
       "pubmed:18335846",
       "pubmed:18697608",
+      "pubmed:1900533",
+      "pubmed:2104935",
+      "pubmed:2113951",
+      "pubmed:2115586",
       "pubmed:21368281",
       "pubmed:24168233",
       "pubmed:25521617",
       "pubmed:25708941",
       "pubmed:25915907",
       "pubmed:29756342",
+      "pubmed:300806",
+      "pubmed:309947",
+      "pubmed:309949",
+      "pubmed:3104589",
+      "pubmed:3373493",
+      "pubmed:458803",
+      "pubmed:6094812",
+      "pubmed:6218302",
+      "pubmed:6461764",
+      "pubmed:6502598",
+      "pubmed:6607354",
+      "pubmed:6608000",
+      "pubmed:6708056",
+      "pubmed:6827540",
+      "pubmed:6972450",
+      "pubmed:7562922",
+      "pubmed:7739006",
+      "pubmed:7901416",
+      "pubmed:8151626",
+      "pubmed:8568814",
+      "pubmed:9057869",
+      "pubmed:926121",
+      "pubmed:9399974",
+      "pubmed:9461646",
+      "pubmed:9544211",
+      "pubmed:9544212",
+      "pubmed:9719605",
+      "pubmed:9784154",
       "reaxys:2049713",
       "wikipedia.en:Ibuprofen"
     ],
@@ -210,9 +369,99 @@
     },
     {
       "database": "pubmed",
+      "id": "10075763",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10075763/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10220563",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10220563/"
+    },
+    {
+      "database": "pubmed",
+      "id": "102794",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/102794/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10579873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10579873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10660625",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10660625/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10836148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836148/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10866370",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10866370/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10956186",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10956186/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10991954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10991954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11099697",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11099697/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11300874",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11300874/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11306713",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11306713/"
+    },
+    {
+      "database": "pubmed",
       "id": "11433218",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11433218/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11520200",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11520200/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11585451",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11585451/"
     },
     {
       "database": "pubmed",
@@ -222,9 +471,21 @@
     },
     {
       "database": "pubmed",
+      "id": "140243",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/140243/"
+    },
+    {
+      "database": "pubmed",
       "id": "14562167",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14562167/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1495016",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1495016/"
     },
     {
       "database": "pubmed",
@@ -240,6 +501,12 @@
     },
     {
       "database": "pubmed",
+      "id": "1624939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1624939/"
+    },
+    {
+      "database": "pubmed",
       "id": "18335846",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18335846/"
@@ -249,6 +516,30 @@
       "id": "18697608",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18697608/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1900533",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1900533/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2104935",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2104935/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2113951",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2113951/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2115586",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2115586/"
     },
     {
       "database": "pubmed",
@@ -285,6 +576,174 @@
       "id": "29756342",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29756342/"
+    },
+    {
+      "database": "pubmed",
+      "id": "300806",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/300806/"
+    },
+    {
+      "database": "pubmed",
+      "id": "309947",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/309947/"
+    },
+    {
+      "database": "pubmed",
+      "id": "309949",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/309949/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3104589",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3104589/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3373493",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3373493/"
+    },
+    {
+      "database": "pubmed",
+      "id": "458803",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/458803/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6218302",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6218302/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6461764",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6461764/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6502598",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6502598/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6607354",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6607354/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6608000",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6608000/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6708056",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6708056/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6827540",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6827540/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6972450",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6972450/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7562922",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7562922/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7739006",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7739006/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7901416",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7901416/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8151626",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8151626/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8568814",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8568814/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9057869",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9057869/"
+    },
+    {
+      "database": "pubmed",
+      "id": "926121",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/926121/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9399974",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9399974/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9461646",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9461646/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9544211",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9544211/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9544212",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9544212/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9719605",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9719605/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9784154",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9784154/"
     },
     {
       "database": "reaxys",
@@ -431,6 +890,19 @@
       ]
     },
     {
+      "name": "Aches-n-pain",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Adran",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -438,6 +910,32 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Advil liqui-gels",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Advil migraine liqui-gels",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -464,6 +962,58 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Anadin joint pain",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Anadin liquifast",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Anadin period pain relief",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Anadin ultra",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -509,6 +1059,58 @@
       ]
     },
     {
+      "name": "Apsifen-f",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Arthrofen 200",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Arthrofen 400",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Arthrofen 600",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Bluton",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -516,6 +1118,19 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Brufen ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -561,6 +1176,19 @@
       ]
     },
     {
+      "name": "Burana",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Butylenin",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -568,6 +1196,162 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Caldolor",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cap-profen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Children's advil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Children's advil-flavored",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Children's elixsure",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Children's ibuprofen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Children's motrin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Co-op",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Codafen continus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cuprofen for child",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cuprofen plus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Deep relief",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -665,6 +1449,84 @@
       ]
     },
     {
+      "name": "Femafen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fenbid fte",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fenbid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fenpaed",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Feverfen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fleximex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Haltran",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -672,6 +1534,32 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "IB-100",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "IP-82",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -691,6 +1579,149 @@
       ]
     },
     {
+      "name": "Ibu-slo",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibu-tab 200",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibu-tab",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibucalm",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuderm",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibufac",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibugel fte",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibugel",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibular",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuleve",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibumed",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Ibumetin",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -698,6 +1729,32 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibumousse",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuprin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -717,6 +1774,149 @@
       ]
     },
     {
+      "name": "Ibuprofen component of advil allergy sinus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuprofen component of advil congestion relief",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuprofen component of children's advil cold",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuprofen component of children's motrin cold",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuprofen component of combogesic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuprofen component of combunox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuprofen component of duexis",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuprofen component of reprexain",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuprofen component of sine-aid ib",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuprofen component of vicoprofen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuprofen gen.orph",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Ibuprofen",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -724,6 +1924,45 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuprofenum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuprohm",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ibuspray",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -743,6 +1982,19 @@
       ]
     },
     {
+      "name": "Ibutime",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Inabrin",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -756,6 +2008,19 @@
       ]
     },
     {
+      "name": "Infant's advil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Inoven",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -763,6 +2028,71 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Isisfen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Junifen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Junior strength advil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Junior strength ibuprofen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Junior strength motrin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -795,6 +2125,32 @@
       ]
     },
     {
+      "name": "Lidifen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lidifen-f",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Liptan",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -808,6 +2164,71 @@
       ]
     },
     {
+      "name": "Lobufen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "M01AE01",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Mandafen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Manorfen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Maxa-gesic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Medipren",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -815,6 +2236,71 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Midol liquid gels",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Midol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Migrafen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Motrin ib",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Motrin migraine pain",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -860,6 +2346,19 @@
       ]
     },
     {
+      "name": "NSC-256857",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Nobfen",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -886,6 +2385,19 @@
       ]
     },
     {
+      "name": "Novaprin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Nuprin",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -893,6 +2405,110 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nurofen 400",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nurofen back pain sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nurofen child",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nurofen for child",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nurofen plus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nurofen recovery",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nurofen sinus",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nurofen solb",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -912,6 +2528,58 @@
       ]
     },
     {
+      "name": "Orbifen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pacifene",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Paxofen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pedea",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Pediaprofen",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -919,6 +2587,149 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pediatric advil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Phensic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Phor pain",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Phorpain max strgh",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Phorpain",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Profen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Proflex sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Proflex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "RD 13621",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Relcofen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Rimafen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -977,6 +2788,19 @@
       ]
     },
     {
+      "name": "Tab-profen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Tabalon",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -997,6 +2821,32 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "U-18,573",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "U-18573",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -1036,6 +2886,32 @@
         {
           "database": null,
           "id": "nist",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ibuprofene",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ibuprofeno",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

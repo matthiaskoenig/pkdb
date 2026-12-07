@@ -7,6 +7,7 @@
   "synonyms": [
     "(2R,4S,5S,7s)-9-butyl-7-{[(2S)-3-hydroxy-2-phenylpropanoyl]oxy}-9-methyl-3-oxa-9-azoniatricyclo[3.3.1.0(2,4)]nonane",
     "(2R,4S,5S,7s)-9-butyl-7-{[(2S)-3-hydroxy-2-phenylpropanoyl]oxy}-9-methyl-3-oxa-9-azoniatricyclo[3.3.1.0(2,4)]nonane",
+    "Butylscopolamine",
     "N-butylscopolamine",
     "N-butylscopolammonium cation",
     "N-butylscopolammonium ion",
@@ -32,7 +33,9 @@
       "pubmed:23869107",
       "pubmed:27033592",
       "pubmed:27557455",
-      "pubmed:30076627"
+      "pubmed:30076627",
+      "pubmed:37468498",
+      "pubmed:38318365"
     ],
     "generalized_empirical_formula": [
       "C21H30NO4"
@@ -158,6 +161,18 @@
       "id": "30076627",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/30076627/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
     }
   ],
   "obo_synonym": [
@@ -182,6 +197,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Butylscopolamine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

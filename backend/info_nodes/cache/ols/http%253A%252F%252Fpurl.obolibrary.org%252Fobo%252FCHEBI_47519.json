@@ -6,12 +6,26 @@
   ],
   "synonyms": [
     "(+-)-cis-1-acetyl-4-(p-((2-(2,4-dichlorophenyl)-2-(imidazol-1-ylmethyl)-1,3-dioxolan-4-yl)methoxy)phenyl)piperazine",
+    "Daktarin gold",
+    "Daktarin intensiv",
+    "Dandrazol",
+    "Dandrid",
+    "Extina",
     "Fungarest",
     "Fungoral",
+    "J02AB02",
+    "Ketoconazole hra",
     "Ketoderm",
     "Ketoisdin",
+    "Ketopine",
+    "Ketozole",
+    "NSC-317629",
+    "Nizoral a-d",
+    "Nizoral anti-dandruff",
     "Nizoral",
+    "Nizorelle",
     "Panfungol",
+    "R 41,400",
     "Xolegel",
     "cis-1-acetyl-4-(4-((2-(2,4-dichlorophenyl)-2-(1H-imidazol-1-ylmethyl)-1,3-dioxolan-4-yl)methoxy)phenyl)piperazine",
     "ketoconazol",
@@ -32,7 +46,57 @@
       "hmdb:HMDB0012242",
       "kegg.drug:D00351",
       "patent:DE2804096",
-      "patent:US4144346"
+      "patent:US4144346",
+      "pubmed:10421612",
+      "pubmed:10514301",
+      "pubmed:10543891",
+      "pubmed:10565843",
+      "pubmed:10782668",
+      "pubmed:10794699",
+      "pubmed:10820137",
+      "pubmed:10924162",
+      "pubmed:10969993",
+      "pubmed:10987414",
+      "pubmed:11012023",
+      "pubmed:11063622",
+      "pubmed:11087568",
+      "pubmed:11262078",
+      "pubmed:11495582",
+      "pubmed:11602674",
+      "pubmed:11716514",
+      "pubmed:11728183",
+      "pubmed:12190320",
+      "pubmed:12477351",
+      "pubmed:1479383",
+      "pubmed:1495014",
+      "pubmed:1507204",
+      "pubmed:1732516",
+      "pubmed:2231592",
+      "pubmed:2391687",
+      "pubmed:2509636",
+      "pubmed:2549244",
+      "pubmed:3172137",
+      "pubmed:3302260",
+      "pubmed:3585904",
+      "pubmed:4020834",
+      "pubmed:490531",
+      "pubmed:6298430",
+      "pubmed:6330360",
+      "pubmed:7473546",
+      "pubmed:7473549",
+      "pubmed:7562925",
+      "pubmed:7608911",
+      "pubmed:8027972",
+      "pubmed:8340915",
+      "pubmed:8340925",
+      "pubmed:8765515",
+      "pubmed:8863811",
+      "pubmed:9249968",
+      "pubmed:9379450",
+      "pubmed:9526564",
+      "pubmed:9784152",
+      "pubmed:9822896",
+      "pubmed:9873713"
     ],
     "generalized_empirical_formula": [
       "C26H28Cl2N4O4"
@@ -116,6 +180,306 @@
       "id": "US4144346",
       "description": "patent",
       "url": "https://www.google.com/patents/US4144346"
+    },
+    {
+      "database": "pubmed",
+      "id": "10421612",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10421612/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10514301",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10514301/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10543891",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10543891/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10565843",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10565843/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10782668",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10782668/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10794699",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10794699/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10820137",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10820137/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10924162",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10924162/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10969993",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10969993/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10987414",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10987414/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11012023",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11012023/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11063622",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11063622/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11087568",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11087568/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11262078",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11262078/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11495582",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11495582/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11602674",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11602674/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11716514",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11716514/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12190320",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12190320/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12477351",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12477351/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1479383",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1479383/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1495014",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1495014/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1507204",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1507204/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1732516",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1732516/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2231592",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2231592/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2391687",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2391687/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2509636",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2509636/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2549244",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2549244/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3172137",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3172137/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3302260",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3302260/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3585904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3585904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "4020834",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4020834/"
+    },
+    {
+      "database": "pubmed",
+      "id": "490531",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/490531/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6298430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6298430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6330360",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6330360/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7473546",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7473546/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7473549",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7473549/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7562925",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7562925/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7608911",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7608911/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8027972",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8027972/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8340915",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8340915/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8340925",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8340925/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8765515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8765515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8863811",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8863811/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9249968",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9249968/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9379450",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9379450/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9526564",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9526564/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9784152",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9784152/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9822896",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9822896/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873713",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873713/"
     }
   ],
   "obo_synonym": [
@@ -140,6 +504,71 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Daktarin gold",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Daktarin intensiv",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dandrazol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dandrid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Extina",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -172,6 +601,32 @@
       ]
     },
     {
+      "name": "J02AB02",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ketoconazole hra",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Ketoderm",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -198,6 +653,71 @@
       ]
     },
     {
+      "name": "Ketopine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ketozole",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-317629",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nizoral a-d",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nizoral anti-dandruff",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Nizoral",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -211,6 +731,19 @@
       ]
     },
     {
+      "name": "Nizorelle",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Panfungol",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -218,6 +751,19 @@
         {
           "database": null,
           "id": "drugbank",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "R 41,400",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

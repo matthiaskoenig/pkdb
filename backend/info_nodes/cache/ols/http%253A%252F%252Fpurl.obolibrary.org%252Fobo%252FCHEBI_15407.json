@@ -10,9 +10,15 @@
     "(1R,2S)-2-(methylamino)-1-phenylpropan-1-ol",
     "(1R,2S)-2-(methylamino)-1-phenylpropan-1-ol",
     "Ephedrine",
+    "Ephedrine, anhydrous",
+    "Ephedrinum, anhydrous",
     "L(-)-ephedrine",
     "L-Ephedrine",
     "L-erythro-2-(methylamino)-1-phenylpropan-1-ol",
+    "NSC-170951",
+    "NSC-8971",
+    "Xenadrine",
+    "ephedrine",
     "l-ephedrine"
   ],
   "annotation": {
@@ -28,12 +34,29 @@
       "kegg.compound:C01575",
       "kegg.drug:D00124",
       "knapsack:C00001409",
+      "pubmed:10866370",
+      "pubmed:1246053",
+      "pubmed:13215",
       "pubmed:13359219",
       "pubmed:13809594",
+      "pubmed:15857133",
+      "pubmed:16789751",
+      "pubmed:17300161",
+      "pubmed:17827020",
+      "pubmed:20014752",
+      "pubmed:20020916",
+      "pubmed:20810286",
       "pubmed:21465337",
+      "pubmed:24249037",
       "pubmed:25660335",
+      "pubmed:26453006",
+      "pubmed:26948801",
       "pubmed:27662264",
       "pubmed:27846433",
+      "pubmed:28244748",
+      "pubmed:37468498",
+      "pubmed:3965711",
+      "pubmed:7154001",
       "reaxys:2208730",
       "vsdb:2959",
       "wikipedia.en:Ephedrine"
@@ -95,7 +118,7 @@
       "database": "chemspider",
       "id": "4856",
       "description": "chemspider",
-      "url": "http://www.chemspider.com/Chemical-Structure.4856.html"
+      "url": "https://www.chemspider.com/4856"
     },
     {
       "database": "drugbank",
@@ -135,6 +158,24 @@
     },
     {
       "database": "pubmed",
+      "id": "10866370",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10866370/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1246053",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1246053/"
+    },
+    {
+      "database": "pubmed",
+      "id": "13215",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/13215/"
+    },
+    {
+      "database": "pubmed",
       "id": "13359219",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/13359219/"
@@ -147,15 +188,75 @@
     },
     {
       "database": "pubmed",
+      "id": "15857133",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15857133/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16789751",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16789751/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17300161",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17300161/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17827020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17827020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20810286",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20810286/"
+    },
+    {
+      "database": "pubmed",
       "id": "21465337",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21465337/"
     },
     {
       "database": "pubmed",
+      "id": "24249037",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24249037/"
+    },
+    {
+      "database": "pubmed",
       "id": "25660335",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25660335/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26453006",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26453006/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
     },
     {
       "database": "pubmed",
@@ -168,6 +269,30 @@
       "id": "27846433",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/27846433/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28244748",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28244748/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3965711",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3965711/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7154001",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7154001/"
     },
     {
       "database": "reaxys",
@@ -255,6 +380,32 @@
       ]
     },
     {
+      "name": "Ephedrine, anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ephedrinum, anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "L(-)-ephedrine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -288,6 +439,58 @@
         {
           "database": null,
           "id": "nist",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-170951",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-8971",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Xenadrine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ephedrine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

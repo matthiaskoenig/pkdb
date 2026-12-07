@@ -19,6 +19,8 @@
       "cas:12001-79-5",
       "kegg.compound:C01628",
       "metacyc.compound:CPD-11501",
+      "pubmed:20014752",
+      "pubmed:20185316",
       "pubmed:26413183",
       "pubmed:33255760",
       "pubmed:34109217",
@@ -81,6 +83,18 @@
       "id": "CPD-11501",
       "description": "metacyc.compound",
       "url": null
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
     },
     {
       "database": "pubmed",

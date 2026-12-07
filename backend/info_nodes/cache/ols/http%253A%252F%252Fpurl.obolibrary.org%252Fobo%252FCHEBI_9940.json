@@ -2,13 +2,18 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_9940",
   "lang": "en",
   "description": [
-    "The organic bromide salt of a 5α-androstane compound having 3α-acetoxy-, 17β-acetoxy-, 2β-piperidinino- and 16β-<em>N</em>-methylpiperidinium substituents."
+    "The organic bromide salt of a 5\u03b1-androstane compound having 3\u03b1-acetoxy-, 17\u03b2-acetoxy-, 2\u03b2-piperidinino- and 16\u03b2-<em>N</em>-methylpiperidinium substituents."
   ],
   "synonyms": [
     "(2beta,3alpha,5alpha,16beta,17beta)-3,17-diacetoxy-16-(1-methylpiperidinium-1-yl)-2-(piperidin-1-yl)androstane bromide",
     "(2beta,3alpha,5alpha,16beta,17beta)-3,17-diacetoxy-16-(1-methylpiperidinium-1-yl)-2-(piperidin-1-yl)androstane bromide",
     "1-(3alpha,17beta-Dihydroxy-2beta-piperidino-5alpha-androstan-16beta,5alpha-yl)-1-methylpiperidinium bromide, diacetate",
     "1-[3alpha,17beta-bis(acetoxy)-2beta-(1-piperidinyl)-5alpha-androstan-16beta-yl]-1-methylpiperidinium bromide",
+    "Musculax",
+    "NSC-759184",
+    "Norcuron",
+    "ORG-NC 45",
+    "Pancuronium bromide impurity, vecuronium bromide -",
     "bromure de vecuronium",
     "bromuro de vecuronio",
     "vecuronii bromidum",
@@ -23,9 +28,14 @@
       "drugbank:DB01339",
       "kegg.drug:D00767",
       "patent:CN101843593",
+      "pubmed:16472241",
       "pubmed:17667569",
+      "pubmed:18426954",
       "pubmed:21394728",
+      "pubmed:22910136",
+      "pubmed:23241029",
       "pubmed:23615407",
+      "pubmed:23956101",
       "pubmed:2889244",
       "reaxys:7164568",
       "wikipedia.en:Vecuronium_bromide"
@@ -97,9 +107,21 @@
     },
     {
       "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
       "id": "17667569",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17667569/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
     },
     {
       "database": "pubmed",
@@ -109,9 +131,27 @@
     },
     {
       "database": "pubmed",
+      "id": "22910136",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22910136/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23241029",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23241029/"
+    },
+    {
+      "database": "pubmed",
       "id": "23615407",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23615407/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
     },
     {
       "database": "pubmed",
@@ -180,6 +220,71 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Musculax",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-759184",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Norcuron",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ORG-NC 45",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pancuronium bromide impurity, vecuronium bromide -",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

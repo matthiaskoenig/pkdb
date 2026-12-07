@@ -2,15 +2,33 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_6076",
   "lang": "en",
   "description": [
-    "An <em>N</em>-arylpiperazine that is <i>cis</i>-ketoconazole in which the imidazol-1-yl group is replaced by a 1,2,4-triazol-1-yl group and in which the actyl group attached to the piperazine moiety is replaced by a <em>p</em>-[(±)1-<em>sec</em>-butyl-5-oxo-1,5-dihydro-4<em>H</em>-1,2,4-triazol-4-yl]phenyl group. A potent P-glycoprotein and CYP3A4 inhibitor, it is used as an antifungal drug for the treatment of various fungal infections, including aspergillosis, blastomycosis, candidiasis, chromoblastomycosis, coccidioidomycosis, cryptococcosis, histoplasmosis, and sporotrichosis."
+    "An <em>N</em>-arylpiperazine that is <i>cis</i>-ketoconazole in which the imidazol-1-yl group is replaced by a 1,2,4-triazol-1-yl group and in which the actyl group attached to the piperazine moiety is replaced by a <em>p</em>-[(\u00b1)1-<em>sec</em>-butyl-5-oxo-1,5-dihydro-4<em>H</em>-1,2,4-triazol-4-yl]phenyl group. A potent P-glycoprotein and CYP3A4 inhibitor, it is used as an antifungal drug for the treatment of various fungal infections, including aspergillosis, blastomycosis, candidiasis, chromoblastomycosis, coccidioidomycosis, cryptococcosis, histoplasmosis, and sporotrichosis."
   ],
   "synonyms": [
     "2-(butan-2-yl)-4-{4-[4-(4-{[(2R,4S)-2-(2,4-dichlorophenyl)-2-(1H-1,2,4-triazol-1-ylmethyl)-1,3-dioxolan-4-yl]methoxy}phenyl)piperazin-1-yl]phenyl}-2,4-dihydro-3H-1,2,4-triazol-3-one",
     "2-(butan-2-yl)-4-{4-[4-(4-{[(2R,4S)-2-(2,4-dichlorophenyl)-2-(1H-1,2,4-triazol-1-ylmethyl)-1,3-dioxolan-4-yl]methoxy}phenyl)piperazin-1-yl]phenyl}-2,4-dihydro-3H-1,2,4-triazol-3-one",
+    "Candistat",
+    "Cladosal 100",
+    "Fungitraxx",
+    "Itrac",
+    "Itraconazole component of suba-",
     "Itraconazole",
+    "Itralek",
     "Itrizole (TN)",
+    "NSC-759239",
     "Oriconazole",
+    "Orungal",
+    "R 51,211",
+    "Sempera",
+    "Spherazole cr",
+    "Spherazole ir",
+    "Sporamelt",
     "Sporanox (TN)",
+    "Sporanox i.v.",
+    "Sporanox",
+    "Sporanox-pulse",
+    "Sporonox",
+    "itraconazol",
     "itraconazole"
   ],
   "annotation": {
@@ -23,13 +41,62 @@
       "kegg.drug:D00350",
       "patent:EP6711",
       "patent:US4267179",
+      "pubmed:10746169",
+      "pubmed:11012023",
+      "pubmed:11133080",
       "pubmed:11219548",
       "pubmed:11403818",
       "pubmed:11422002",
+      "pubmed:11602674",
+      "pubmed:11716514",
+      "pubmed:11728183",
+      "pubmed:11751127",
+      "pubmed:11859007",
+      "pubmed:12061889",
+      "pubmed:12067550",
+      "pubmed:12482421",
+      "pubmed:12699389",
+      "pubmed:14971904",
+      "pubmed:15056010",
       "pubmed:15521894",
+      "pubmed:15646539",
+      "pubmed:15771461",
+      "pubmed:15978808",
+      "pubmed:16078834",
+      "pubmed:16472241",
+      "pubmed:16610794",
+      "pubmed:17049255",
+      "pubmed:17074422",
+      "pubmed:17101671",
+      "pubmed:17158937",
+      "pubmed:17178793",
+      "pubmed:17194716",
+      "pubmed:17200113",
+      "pubmed:17261632",
+      "pubmed:17307977",
+      "pubmed:17325226",
+      "pubmed:17335940",
+      "pubmed:17371821",
+      "pubmed:17371828",
+      "pubmed:17438048",
+      "pubmed:17452481",
+      "pubmed:17482460",
+      "pubmed:17517842",
+      "pubmed:17548494",
+      "pubmed:17620378",
+      "pubmed:17870541",
+      "pubmed:17900179",
+      "pubmed:17923488",
+      "pubmed:17929794",
+      "pubmed:17981473",
+      "pubmed:18039919",
       "pubmed:19025521",
       "pubmed:20400651",
       "pubmed:25326091",
+      "pubmed:7562925",
+      "pubmed:9599236",
+      "pubmed:9599237",
+      "pubmed:9661014",
       "vsdb:1853",
       "wikipedia.en:Itraconazole"
     ],
@@ -106,6 +173,24 @@
     },
     {
       "database": "pubmed",
+      "id": "10746169",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10746169/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11012023",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11012023/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11133080",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11133080/"
+    },
+    {
+      "database": "pubmed",
       "id": "11219548",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11219548/"
@@ -124,9 +209,261 @@
     },
     {
       "database": "pubmed",
+      "id": "11602674",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11602674/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11716514",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11716514/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11751127",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11751127/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11859007",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11859007/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12061889",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12061889/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12067550",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12067550/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12482421",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12482421/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12699389",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12699389/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15056010",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15056010/"
+    },
+    {
+      "database": "pubmed",
       "id": "15521894",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15521894/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15771461",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15771461/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15978808",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15978808/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16078834",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16078834/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16610794",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16610794/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17049255",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17049255/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17074422",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17074422/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17101671",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17101671/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17158937",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17158937/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17178793",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17178793/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17194716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17194716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17200113",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17200113/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17261632",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17261632/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17307977",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17307977/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17325226",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17325226/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17335940",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17335940/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17371821",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17371821/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17371828",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17371828/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17438048",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17438048/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17452481",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17452481/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17482460",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17482460/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17517842",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17517842/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17548494",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17548494/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17620378",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17620378/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17900179",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17900179/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17923488",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17923488/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17929794",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17929794/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17981473",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17981473/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18039919",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18039919/"
     },
     {
       "database": "pubmed",
@@ -145,6 +482,30 @@
       "id": "25326091",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25326091/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7562925",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7562925/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9599236",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9599236/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9599237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9599237/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9661014",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9661014/"
     },
     {
       "database": "vsdb",
@@ -187,6 +548,71 @@
       ]
     },
     {
+      "name": "Candistat",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cladosal 100",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fungitraxx",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Itrac",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Itraconazole component of suba-",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Itraconazole",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -194,6 +620,19 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Itralek",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -213,6 +652,19 @@
       ]
     },
     {
+      "name": "NSC-759239",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Oriconazole",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -226,6 +678,84 @@
       ]
     },
     {
+      "name": "Orungal",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "R 51,211",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sempera",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Spherazole cr",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Spherazole ir",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sporamelt",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Sporanox (TN)",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -233,6 +763,71 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sporanox i.v.",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sporanox",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sporanox-pulse",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sporonox",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "itraconazol",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

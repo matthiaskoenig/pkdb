@@ -8,6 +8,12 @@
     "3-ethyl-4-methyl-N-[2-(4-{[(trans-4-methylcyclohexyl)carbamoyl]sulfamoyl}phenyl)ethyl]-2-oxo-2,5-dihydro-1H-pyrrole-1-carboxamide",
     "3-ethyl-4-methyl-N-[2-(4-{[(trans-4-methylcyclohexyl)carbamoyl]sulfamoyl}phenyl)ethyl]-2-oxo-2,5-dihydro-1H-pyrrole-1-carboxamide",
     "Amaryl",
+    "Glimepiride component of avandaryl",
+    "Glimepiride component of duetact",
+    "HOE 490",
+    "HOE-490",
+    "NSC-759809",
+    "Niddaryl",
     "gimepiride",
     "glimepirida",
     "glimepiride",
@@ -27,9 +33,42 @@
       "pubmed:11199230",
       "pubmed:12369756",
       "pubmed:12852703",
+      "pubmed:15646539",
+      "pubmed:16472241",
+      "pubmed:17870541",
+      "pubmed:17929794",
+      "pubmed:18426954",
+      "pubmed:18457386",
+      "pubmed:19216076",
+      "pubmed:19243175",
+      "pubmed:19445515",
+      "pubmed:20070106",
+      "pubmed:20553011",
+      "pubmed:20829430",
+      "pubmed:20843939",
+      "pubmed:21624500",
+      "pubmed:21998403",
+      "pubmed:22194678",
       "pubmed:22469262",
+      "pubmed:22901671",
+      "pubmed:22961681",
       "pubmed:23305037",
+      "pubmed:23956101",
+      "pubmed:24799086",
+      "pubmed:26920798",
+      "pubmed:26948801",
+      "pubmed:27397500",
+      "pubmed:28720328",
+      "pubmed:29615345",
+      "pubmed:30114661",
+      "pubmed:32008883",
+      "pubmed:32463235",
+      "pubmed:36584305",
+      "pubmed:37468498",
+      "pubmed:38318365",
+      "pubmed:38389876",
       "pubmed:8141820",
+      "pubmed:9857091",
       "reaxys:7731873"
     ],
     "generalized_empirical_formula": [
@@ -129,9 +168,117 @@
     },
     {
       "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17929794",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17929794/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18457386",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18457386/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19216076",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19216076/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19243175",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19243175/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19445515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19445515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20829430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20829430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21624500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21624500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21998403",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21998403/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
       "id": "22469262",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22469262/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22901671",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22901671/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
     },
     {
       "database": "pubmed",
@@ -141,9 +288,99 @@
     },
     {
       "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24799086",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24799086/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26920798",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26920798/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27397500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27397500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28720328",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28720328/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29615345",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29615345/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30114661",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30114661/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32008883",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32008883/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32463235",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32463235/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36584305",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36584305/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38389876",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38389876/"
+    },
+    {
+      "database": "pubmed",
       "id": "8141820",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/8141820/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9857091",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9857091/"
     },
     {
       "database": "reaxys",
@@ -213,6 +450,84 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glimepiride component of avandaryl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Glimepiride component of duetact",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "HOE 490",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "HOE-490",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-759809",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Niddaryl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

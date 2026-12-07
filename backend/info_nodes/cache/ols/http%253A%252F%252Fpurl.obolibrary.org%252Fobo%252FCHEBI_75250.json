@@ -9,6 +9,23 @@
     "-ethyl-5-oxo-2-(piperazin-1-yl)-5,8-dihydropyrido[2,3-d]pyrimidine-6-carboxylic acid",
     "5,8-Dihydro-8-ethyl-5-oxo-2-(1-piperazinyl)pyrido(2,3-d)pyrimidine-6-carboxylic acid",
     "8-Ethyl-5,8-dihydro-5-oxo-2-(1-piperazinyl)pyrido(2,3-d)pyrimidine-6-carboxylic acid",
+    "Deblaston",
+    "Dolcol",
+    "Filtrax",
+    "Memento 400",
+    "NSC-758160",
+    "Nuril",
+    "Pi-coli",
+    "Pipedac",
+    "Pipemid",
+    "Pipemidate",
+    "Pipemidic acid anhydrous",
+    "Pipemidic acid hydrate",
+    "Pipram",
+    "Pipurin",
+    "Tractur",
+    "Urosten",
+    "Uroval",
     "acide pipemidique",
     "acido pipemidico",
     "acidum pipemidicum",
@@ -24,12 +41,31 @@
       "hmdb:HMDB0041989",
       "kegg.drug:D08379",
       "lincs.smallmolecule:LSM-5267",
+      "pubmed:12729656",
+      "pubmed:12798315",
+      "pubmed:12873497",
+      "pubmed:15646539",
       "pubmed:16259938",
       "pubmed:16908137",
+      "pubmed:19752278",
+      "pubmed:20014752",
       "pubmed:20872568",
+      "pubmed:23571415",
       "pubmed:23799358",
+      "pubmed:24641976",
       "pubmed:28166217",
+      "pubmed:29126731",
+      "pubmed:29360043",
+      "pubmed:3005575",
+      "pubmed:30343191",
+      "pubmed:31279292",
+      "pubmed:31605865",
+      "pubmed:36577217",
+      "pubmed:3820216",
+      "pubmed:38318365",
+      "pubmed:6422043",
       "pubmed:7178752",
+      "pubmed:7452690",
       "reaxys:626575",
       "vsdb:1904",
       "wikipedia.en:Pipemidic_acid"
@@ -107,6 +143,30 @@
     },
     {
       "database": "pubmed",
+      "id": "12729656",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12729656/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12798315",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12798315/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12873497",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12873497/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
       "id": "16259938",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16259938/"
@@ -119,9 +179,27 @@
     },
     {
       "database": "pubmed",
+      "id": "19752278",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19752278/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
       "id": "20872568",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/20872568/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
     },
     {
       "database": "pubmed",
@@ -131,15 +209,87 @@
     },
     {
       "database": "pubmed",
+      "id": "24641976",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24641976/"
+    },
+    {
+      "database": "pubmed",
       "id": "28166217",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/28166217/"
     },
     {
       "database": "pubmed",
+      "id": "29126731",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29126731/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29360043",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29360043/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3005575",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3005575/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30343191",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30343191/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31279292",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31279292/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31605865",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31605865/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36577217",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36577217/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3820216",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3820216/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6422043",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6422043/"
+    },
+    {
+      "database": "pubmed",
       "id": "7178752",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7178752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7452690",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7452690/"
     },
     {
       "database": "reaxys",
@@ -208,6 +358,227 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Deblaston",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dolcol",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Filtrax",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Memento 400",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-758160",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nuril",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pi-coli",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pipedac",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pipemid",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pipemidate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pipemidic acid anhydrous",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pipemidic acid hydrate",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pipram",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pipurin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tractur",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Urosten",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Uroval",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

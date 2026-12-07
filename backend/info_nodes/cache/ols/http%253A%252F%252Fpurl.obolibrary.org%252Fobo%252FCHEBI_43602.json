@@ -2,7 +2,7 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_43602",
   "lang": "en",
   "description": [
-    "A dihydroxy-5β-cholanic acid that is chenodeoxycholic acid carrying an additional ethyl substituent at the 6α-position. A semi-synthetic bile acid which acts as a farnesoid X receptor agonist and is used for treatment of primary biliary cholangitis."
+    "A dihydroxy-5\u03b2-cholanic acid that is chenodeoxycholic acid carrying an additional ethyl substituent at the 6\u03b1-position. A semi-synthetic bile acid which acts as a farnesoid X receptor agonist and is used for treatment of primary biliary cholangitis."
   ],
   "synonyms": [
     "(3alpha,5beta,6alpha,7alpha)-6-ethyl-3,7-dihydroxycholan-24-oic acid",
@@ -13,10 +13,13 @@
     "6alpha-ethyl-3alpha,7alpha-dihydroxy-5beta-cholan-24-oic acid",
     "6alpha-ethyl-3alpha,7alpha-dihydroxy-5beta-cholan-24-oic acid",
     "6alpha-ethylchenodeoxycholic acid",
+    "DSP-1747",
     "INT 747",
     "INT-747",
     "INT747",
     "Ocaliva",
+    "acide obeticholique",
+    "acido obeticolico",
     "obeticholic acid"
   ],
   "annotation": {
@@ -29,10 +32,23 @@
       "kegg.compound:C15636",
       "kegg.drug:D09360",
       "pdb-ccd:CHC",
+      "pubmed:12166927",
+      "pubmed:12749886",
+      "pubmed:15317466",
+      "pubmed:16107136",
+      "pubmed:16821780",
+      "pubmed:17685603",
+      "pubmed:20014870",
+      "pubmed:20638278",
+      "pubmed:21459580",
       "pubmed:22406511",
       "pubmed:23593273",
       "pubmed:24382005",
+      "pubmed:24387325",
       "pubmed:24623154",
+      "pubmed:24900622",
+      "pubmed:25247751",
+      "pubmed:25255039",
       "pubmed:25329562",
       "pubmed:25421586",
       "pubmed:25468160",
@@ -41,6 +57,7 @@
       "pubmed:25726736",
       "pubmed:25753820",
       "pubmed:25864227",
+      "pubmed:25934227",
       "pubmed:26136168",
       "pubmed:26169860",
       "pubmed:26169861",
@@ -54,6 +71,32 @@
       "pubmed:27425465",
       "pubmed:27468093",
       "pubmed:27475255",
+      "pubmed:27652492",
+      "pubmed:28252961",
+      "pubmed:28749691",
+      "pubmed:28845983",
+      "pubmed:29148806",
+      "pubmed:29259742",
+      "pubmed:30996771",
+      "pubmed:31312410",
+      "pubmed:31930920",
+      "pubmed:31940200",
+      "pubmed:32339855",
+      "pubmed:32370249",
+      "pubmed:32991173",
+      "pubmed:34256254",
+      "pubmed:34889100",
+      "pubmed:36049273",
+      "pubmed:36155354",
+      "pubmed:36347091",
+      "pubmed:36375336",
+      "pubmed:36841086",
+      "pubmed:37003047",
+      "pubmed:37079895",
+      "pubmed:37080476",
+      "pubmed:37413879",
+      "pubmed:37468498",
+      "pubmed:38574638",
       "reaxys:9238543",
       "wikipedia.en:Obeticholic_acid"
     ],
@@ -135,6 +178,60 @@
     },
     {
       "database": "pubmed",
+      "id": "12166927",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12166927/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12749886",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12749886/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15317466",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15317466/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16107136",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16107136/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16821780",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16821780/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17685603",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17685603/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014870",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014870/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20638278",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20638278/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21459580",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21459580/"
+    },
+    {
+      "database": "pubmed",
       "id": "22406511",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22406511/"
@@ -153,9 +250,33 @@
     },
     {
       "database": "pubmed",
+      "id": "24387325",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24387325/"
+    },
+    {
+      "database": "pubmed",
       "id": "24623154",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24623154/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24900622",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24900622/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25247751",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25247751/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25255039",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25255039/"
     },
     {
       "database": "pubmed",
@@ -204,6 +325,12 @@
       "id": "25864227",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25864227/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25934227",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25934227/"
     },
     {
       "database": "pubmed",
@@ -282,6 +409,162 @@
       "id": "27475255",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/27475255/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27652492",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27652492/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28252961",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28252961/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28749691",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28749691/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28845983",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28845983/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29148806",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29148806/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29259742",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29259742/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30996771",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30996771/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31312410",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31312410/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31930920",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31930920/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31940200",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31940200/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32339855",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32339855/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32370249",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32370249/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32991173",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32991173/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34256254",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34256254/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34889100",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34889100/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36049273",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36049273/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36155354",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36155354/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36347091",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36347091/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36375336",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36375336/"
+    },
+    {
+      "database": "pubmed",
+      "id": "36841086",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36841086/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37003047",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37003047/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37079895",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37079895/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37080476",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37080476/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37413879",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37413879/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38574638",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38574638/"
     },
     {
       "database": "reaxys",
@@ -402,6 +685,19 @@
       ]
     },
     {
+      "name": "DSP-1747",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "INT 747",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -448,6 +744,32 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "acide obeticholique",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "acido obeticolico",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

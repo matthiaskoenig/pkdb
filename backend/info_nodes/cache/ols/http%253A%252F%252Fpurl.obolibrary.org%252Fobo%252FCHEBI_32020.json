@@ -9,8 +9,11 @@
     "(3R,5S,6E)-7-[2-cyclopropyl-4-(4-fluorophenyl)quinolin-3-yl]-3,5-dihydroxyhept-6-enoic acid",
     "NK 104",
     "NK-104",
+    "NSC-760423",
+    "Pitavastatin component of k-924  pivastatin",
     "pitavastatia",
     "pitavastatin",
+    "pitavastatina",
     "pitavastatine",
     "pitavastatinum"
   ],
@@ -26,7 +29,11 @@
       "patent:EP2141155",
       "patent:US2011269962",
       "patent:US2012016129",
+      "pubmed:15159445",
+      "pubmed:15646539",
+      "pubmed:20014752",
       "pubmed:21075465",
+      "pubmed:21106720",
       "pubmed:21585411",
       "pubmed:21884024",
       "pubmed:22053916",
@@ -41,6 +48,9 @@
       "pubmed:22410289",
       "pubmed:22472908",
       "pubmed:22520230",
+      "pubmed:22541068",
+      "pubmed:22587986",
+      "pubmed:22593038",
       "pubmed:22627182",
       "pubmed:22679249",
       "pubmed:22807641",
@@ -50,6 +60,14 @@
       "pubmed:22948417",
       "pubmed:23007012",
       "pubmed:23161429",
+      "pubmed:26789657",
+      "pubmed:26948801",
+      "pubmed:27299736",
+      "pubmed:27346791",
+      "pubmed:32985885",
+      "pubmed:35797147",
+      "pubmed:37468498",
+      "pubmed:37751901",
       "reaxys:7257773",
       "wikipedia.en:Pitavastatin"
     ],
@@ -138,9 +156,33 @@
     },
     {
       "database": "pubmed",
+      "id": "15159445",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15159445/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
       "id": "21075465",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21075465/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21106720",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21106720/"
     },
     {
       "database": "pubmed",
@@ -228,6 +270,24 @@
     },
     {
       "database": "pubmed",
+      "id": "22541068",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22541068/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22587986",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22587986/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22593038",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22593038/"
+    },
+    {
+      "database": "pubmed",
       "id": "22627182",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22627182/"
@@ -279,6 +339,54 @@
       "id": "23161429",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23161429/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26789657",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26789657/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27299736",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27299736/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27346791",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27346791/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32985885",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32985885/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35797147",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35797147/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37751901",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37751901/"
     },
     {
       "database": "reaxys",
@@ -347,6 +455,32 @@
       ]
     },
     {
+      "name": "NSC-760423",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Pitavastatin component of k-924  pivastatin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "pitavastatia",
       "scope": "hasRelatedSynonym",
       "type": "INN",
@@ -361,6 +495,19 @@
     },
     {
       "name": "pitavastatin",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "pitavastatina",
       "scope": "hasRelatedSynonym",
       "type": "INN",
       "xrefs": [

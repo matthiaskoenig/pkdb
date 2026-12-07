@@ -8,9 +8,13 @@
     "1,2-diphenyl-4-[2-(phenylsulfinyl)ethyl]pyrazolidine-3,5-dione",
     "1,2-diphenyl-4-[2-(phenylsulfinyl)ethyl]pyrazolidine-3,5-dione",
     "4-(2-Benzenesulfinylethyl)-1,2-diphenylpyrazolidine-3,5-dione",
+    "Anturan",
     "Anturane (TN)",
+    "Anturane",
+    "NSC-75925",
     "Sulfinpyrazone",
-    "Sulfoxyphenylpyrazolidine"
+    "Sulfoxyphenylpyrazolidine",
+    "sulfinpirazona"
   ],
   "annotation": {
     "charge": [
@@ -24,6 +28,43 @@
       "kegg.compound:C07317",
       "kegg.drug:D00449",
       "lincs.smallmolecule:LSM-1491",
+      "pubmed:10836148",
+      "pubmed:10840050",
+      "pubmed:10891117",
+      "pubmed:10917554",
+      "pubmed:11581266",
+      "pubmed:11834888",
+      "pubmed:12036927",
+      "pubmed:12039565",
+      "pubmed:12527806",
+      "pubmed:14521410",
+      "pubmed:14698150",
+      "pubmed:15504753",
+      "pubmed:15646539",
+      "pubmed:15781124",
+      "pubmed:16290144",
+      "pubmed:17194716",
+      "pubmed:17325024",
+      "pubmed:18031002",
+      "pubmed:18053717",
+      "pubmed:18426954",
+      "pubmed:18457386",
+      "pubmed:19445515",
+      "pubmed:20014752",
+      "pubmed:20070106",
+      "pubmed:20553011",
+      "pubmed:20843939",
+      "pubmed:20869876",
+      "pubmed:21051535",
+      "pubmed:21486695",
+      "pubmed:22194678",
+      "pubmed:23571415",
+      "pubmed:24468412",
+      "pubmed:24799086",
+      "pubmed:31158845",
+      "pubmed:37468498",
+      "pubmed:38318365",
+      "pubmed:4067991",
       "wikipedia.en:Sulfinpyrazone"
     ],
     "generalized_empirical_formula": [
@@ -110,6 +151,228 @@
       "url": null
     },
     {
+      "database": "pubmed",
+      "id": "10836148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836148/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10840050",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10840050/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10917554",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10917554/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11581266",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11581266/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11834888",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11834888/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12036927",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12036927/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12039565",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12039565/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12527806",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12527806/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14521410",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14521410/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14698150",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14698150/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15504753",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15504753/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15781124",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15781124/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16290144",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16290144/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17194716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17194716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17325024",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17325024/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18031002",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18031002/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18053717",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18053717/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18426954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18426954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18457386",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18457386/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19445515",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19445515/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20070106",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20070106/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20869876",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20869876/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21051535",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21051535/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21486695",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21486695/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24468412",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24468412/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24799086",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24799086/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31158845",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31158845/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "4067991",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4067991/"
+    },
+    {
       "database": "wikipedia.en",
       "id": "Sulfinpyrazone",
       "description": "wikipedia.en",
@@ -183,6 +446,19 @@
       ]
     },
     {
+      "name": "Anturan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Anturane (TN)",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -190,6 +466,32 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Anturane",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-75925",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -216,6 +518,19 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "sulfinpirazona",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

@@ -12,8 +12,40 @@
     "5H-Dibenz(b,f)azepine-5-carboxamide",
     "5H-dibenzo[b,f]azepine-5-carboxamide",
     "5H-dibenzo[b,f]azepine-5-carboxamide",
+    "Arbil mr",
+    "Biston",
+    "Carbagen sr",
     "Carbamazepen",
+    "Carbamazepine extended release",
+    "Carbatrol",
     "Carnexiv",
+    "Epimaz ret",
+    "Epimaz",
+    "Epitol",
+    "Equetro",
+    "Finlepsin",
+    "G-32883",
+    "GEIGY 32883",
+    "Karbamazepin",
+    "Karbelex",
+    "NSC-169864",
+    "Neurotol",
+    "Neurotop",
+    "Sirtal ret",
+    "Sirtal",
+    "Stazepine",
+    "Tegretal",
+    "Tegretol chewtab",
+    "Tegretol prolonged release",
+    "Tegretol xr",
+    "Tegretol",
+    "Tegretol-xr",
+    "Telesmin",
+    "Teril ret",
+    "Teril",
+    "Timonil 200 ret",
+    "Timonil 400 ret",
+    "Timonil",
     "carbamazepina",
     "carbamazepine",
     "carbamazepinum"
@@ -35,38 +67,63 @@
       "patent:US2011177136",
       "patent:US2011245283",
       "patent:US2948718",
+      "pubmed:10229624",
       "pubmed:10411478",
+      "pubmed:10836148",
+      "pubmed:10841786",
+      "pubmed:10891117",
+      "pubmed:10956200",
       "pubmed:11071486",
       "pubmed:11129121",
+      "pubmed:11170622",
       "pubmed:11240598",
+      "pubmed:11297522",
+      "pubmed:11300874",
+      "pubmed:11318771",
+      "pubmed:11448232",
       "pubmed:11475584",
       "pubmed:11595204",
+      "pubmed:11728183",
+      "pubmed:11784135",
       "pubmed:11888243",
       "pubmed:11891095",
       "pubmed:12073283",
       "pubmed:12228880",
+      "pubmed:12438524",
       "pubmed:12475188",
       "pubmed:12749779",
       "pubmed:12799799",
+      "pubmed:12873507",
+      "pubmed:12904059",
+      "pubmed:12954186",
       "pubmed:12957643",
       "pubmed:14160216",
+      "pubmed:1433224",
+      "pubmed:14521410",
       "pubmed:14572037",
       "pubmed:14581052",
       "pubmed:14713026",
       "pubmed:14723323",
+      "pubmed:1495012",
+      "pubmed:14998340",
       "pubmed:15165631",
+      "pubmed:15177465",
+      "pubmed:15293999",
       "pubmed:15557493",
+      "pubmed:15646539",
       "pubmed:15665743",
       "pubmed:15683742",
       "pubmed:15739418",
       "pubmed:15820347",
       "pubmed:15850602",
       "pubmed:16033627",
+      "pubmed:16139502",
       "pubmed:16150575",
       "pubmed:16245817",
       "pubmed:16380297",
       "pubmed:16394456",
       "pubmed:16437428",
+      "pubmed:16472241",
       "pubmed:16538175",
       "pubmed:16562645",
       "pubmed:16616830",
@@ -86,10 +143,34 @@
       "pubmed:19135617",
       "pubmed:19473818",
       "pubmed:19741433",
+      "pubmed:1992141",
       "pubmed:19921623",
+      "pubmed:2170646",
       "pubmed:22322005",
+      "pubmed:2308142",
+      "pubmed:2544727",
+      "pubmed:2579237",
+      "pubmed:2724297",
       "pubmed:27967303",
+      "pubmed:2846842",
+      "pubmed:2891853",
+      "pubmed:3572984",
+      "pubmed:3783589",
+      "pubmed:3783590",
+      "pubmed:3950916",
+      "pubmed:6094812",
+      "pubmed:6716402",
+      "pubmed:7562939",
       "pubmed:7602118",
+      "pubmed:8035421",
+      "pubmed:8246220",
+      "pubmed:8831764",
+      "pubmed:8941388",
+      "pubmed:9171868",
+      "pubmed:9438023",
+      "pubmed:9484507",
+      "pubmed:9544213",
+      "pubmed:9836611",
       "reaxys:1246090",
       "wikipedia.en:Carbamazepine"
     ],
@@ -211,9 +292,39 @@
     },
     {
       "database": "pubmed",
+      "id": "10229624",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10229624/"
+    },
+    {
+      "database": "pubmed",
       "id": "10411478",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/10411478/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10836148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836148/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841786",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841786/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10956200",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10956200/"
     },
     {
       "database": "pubmed",
@@ -229,9 +340,39 @@
     },
     {
       "database": "pubmed",
+      "id": "11170622",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11170622/"
+    },
+    {
+      "database": "pubmed",
       "id": "11240598",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11240598/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11297522",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11297522/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11300874",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11300874/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11318771",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11318771/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11448232",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11448232/"
     },
     {
       "database": "pubmed",
@@ -244,6 +385,18 @@
       "id": "11595204",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11595204/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11728183",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728183/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11784135",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11784135/"
     },
     {
       "database": "pubmed",
@@ -271,6 +424,12 @@
     },
     {
       "database": "pubmed",
+      "id": "12438524",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12438524/"
+    },
+    {
+      "database": "pubmed",
       "id": "12475188",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12475188/"
@@ -289,6 +448,24 @@
     },
     {
       "database": "pubmed",
+      "id": "12873507",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12873507/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12904059",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12904059/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12954186",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12954186/"
+    },
+    {
+      "database": "pubmed",
       "id": "12957643",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12957643/"
@@ -298,6 +475,18 @@
       "id": "14160216",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14160216/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1433224",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1433224/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14521410",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14521410/"
     },
     {
       "database": "pubmed",
@@ -325,15 +514,45 @@
     },
     {
       "database": "pubmed",
+      "id": "1495012",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1495012/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14998340",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14998340/"
+    },
+    {
+      "database": "pubmed",
       "id": "15165631",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15165631/"
     },
     {
       "database": "pubmed",
+      "id": "15177465",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15177465/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15293999",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15293999/"
+    },
+    {
+      "database": "pubmed",
       "id": "15557493",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15557493/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
     },
     {
       "database": "pubmed",
@@ -373,6 +592,12 @@
     },
     {
       "database": "pubmed",
+      "id": "16139502",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16139502/"
+    },
+    {
+      "database": "pubmed",
       "id": "16150575",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16150575/"
@@ -400,6 +625,12 @@
       "id": "16437428",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16437428/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
     },
     {
       "database": "pubmed",
@@ -517,9 +748,21 @@
     },
     {
       "database": "pubmed",
+      "id": "1992141",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1992141/"
+    },
+    {
+      "database": "pubmed",
       "id": "19921623",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19921623/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2170646",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2170646/"
     },
     {
       "database": "pubmed",
@@ -529,15 +772,147 @@
     },
     {
       "database": "pubmed",
+      "id": "2308142",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2308142/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2544727",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2544727/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2579237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2579237/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2724297",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2724297/"
+    },
+    {
+      "database": "pubmed",
       "id": "27967303",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/27967303/"
     },
     {
       "database": "pubmed",
+      "id": "2846842",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2846842/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2891853",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2891853/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3572984",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3572984/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3783589",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3783589/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3783590",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3783590/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3950916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3950916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6716402",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6716402/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7562939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7562939/"
+    },
+    {
+      "database": "pubmed",
       "id": "7602118",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7602118/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8035421",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8035421/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8246220",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8246220/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8831764",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8831764/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8941388",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8941388/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9171868",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9171868/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9438023",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9438023/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9484507",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9484507/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9544213",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9544213/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9836611",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9836611/"
     },
     {
       "database": "reaxys",
@@ -645,6 +1020,45 @@
       ]
     },
     {
+      "name": "Arbil mr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Biston",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Carbagen sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Carbamazepen",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -658,6 +1072,32 @@
       ]
     },
     {
+      "name": "Carbamazepine extended release",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Carbatrol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Carnexiv",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -665,6 +1105,357 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Epimaz ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Epimaz",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Epitol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Equetro",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Finlepsin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "G-32883",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "GEIGY 32883",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Karbamazepin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Karbelex",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-169864",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Neurotol",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Neurotop",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sirtal ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sirtal",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Stazepine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tegretal",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tegretol chewtab",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tegretol prolonged release",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tegretol xr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tegretol",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tegretol-xr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Telesmin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Teril ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Teril",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Timonil 200 ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Timonil 400 ret",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Timonil",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

@@ -12,7 +12,20 @@
     "2-fluoro-alpha-methyl-(1,1'-biphenyl)-4-acetic acid",
     "3-fluoro-4-phenylhydratropic acid",
     "Ansaid",
-    "Flurbiprofen"
+    "BTS 18,322",
+    "BTS-18322",
+    "Cebutid",
+    "Flubiprofen",
+    "Flurbiprofen",
+    "Froben sr",
+    "Froben",
+    "NSC-757037",
+    "Strefen",
+    "Transact",
+    "U-27,182",
+    "U-27182",
+    "flurbiprofene",
+    "flurbiprofeno"
   ],
   "annotation": {
     "charge": [
@@ -25,15 +38,65 @@
       "drugcentral:1219",
       "kegg.drug:D00330",
       "lincs.smallmolecule:LSM-5174",
+      "pubmed:10091674",
+      "pubmed:10220563",
+      "pubmed:10866370",
+      "pubmed:10891117",
+      "pubmed:10991954",
+      "pubmed:12835412",
       "pubmed:12859660",
+      "pubmed:14741265",
+      "pubmed:15027870",
+      "pubmed:15646539",
+      "pubmed:15781124",
+      "pubmed:15801837",
+      "pubmed:15857133",
+      "pubmed:16019946",
+      "pubmed:16134939",
+      "pubmed:16472241",
+      "pubmed:16872141",
+      "pubmed:17300161",
+      "pubmed:17341061",
       "pubmed:17562170",
+      "pubmed:17827020",
+      "pubmed:18023930",
+      "pubmed:18182288",
+      "pubmed:18395299",
+      "pubmed:18457386",
+      "pubmed:18533710",
+      "pubmed:19056282",
+      "pubmed:19586686",
       "pubmed:19588427",
+      "pubmed:20014752",
+      "pubmed:20185316",
+      "pubmed:20188577",
+      "pubmed:20553011",
+      "pubmed:20810286",
+      "pubmed:20843939",
+      "pubmed:20926620",
+      "pubmed:21141968",
+      "pubmed:21273081",
+      "pubmed:21405086",
+      "pubmed:21458999",
+      "pubmed:21624500",
+      "pubmed:21763147",
+      "pubmed:21998403",
+      "pubmed:22153874",
+      "pubmed:22194678",
+      "pubmed:22521372",
+      "pubmed:22877157",
+      "pubmed:22961681",
+      "pubmed:24147937",
+      "pubmed:24249037",
       "pubmed:27746736",
       "pubmed:27832658",
       "pubmed:28147361",
       "pubmed:28166217",
       "pubmed:28298171",
       "pubmed:28402193",
+      "pubmed:6094812",
+      "pubmed:6827541",
+      "pubmed:7310827",
       "wikipedia.en:Flurbiprofen"
     ],
     "generalized_empirical_formula": [
@@ -115,9 +178,117 @@
     },
     {
       "database": "pubmed",
+      "id": "10091674",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10091674/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10220563",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10220563/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10866370",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10866370/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10991954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10991954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12835412",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12835412/"
+    },
+    {
+      "database": "pubmed",
       "id": "12859660",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12859660/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14741265",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14741265/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15027870",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15027870/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15781124",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15781124/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15801837",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15801837/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15857133",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15857133/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16019946",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16019946/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16134939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16134939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16872141",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16872141/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17300161",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17300161/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17341061",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17341061/"
     },
     {
       "database": "pubmed",
@@ -127,9 +298,183 @@
     },
     {
       "database": "pubmed",
+      "id": "17827020",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17827020/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18023930",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18023930/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18182288",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18182288/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18395299",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18395299/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18457386",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18457386/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18533710",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18533710/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19056282",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19056282/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19586686",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19586686/"
+    },
+    {
+      "database": "pubmed",
       "id": "19588427",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19588427/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20188577",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20188577/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20810286",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20810286/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20926620",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20926620/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21141968",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21141968/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21273081",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21273081/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21405086",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21405086/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21458999",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21458999/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21624500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21624500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21763147",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21763147/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21998403",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21998403/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22153874",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22153874/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22521372",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22521372/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22877157",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22877157/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24147937",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24147937/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24249037",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24249037/"
     },
     {
       "database": "pubmed",
@@ -166,6 +511,24 @@
       "id": "28402193",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/28402193/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6827541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6827541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7310827",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7310827/"
     },
     {
       "database": "wikipedia.en",
@@ -267,6 +630,58 @@
       ]
     },
     {
+      "name": "BTS 18,322",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "BTS-18322",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cebutid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Flubiprofen",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Flurbiprofen",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -274,6 +689,123 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Froben sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Froben",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-757037",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Strefen",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Transact",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "U-27,182",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "U-27182",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "flurbiprofene",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "flurbiprofeno",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

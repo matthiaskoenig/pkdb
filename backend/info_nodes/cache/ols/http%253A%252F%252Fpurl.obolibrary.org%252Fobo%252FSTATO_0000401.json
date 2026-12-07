@@ -2,7 +2,7 @@
   "iri": "http://purl.obolibrary.org/obo/STATO_0000401",
   "lang": "en",
   "description": [
-    "the sample mean of sample of size n with n observations is an arithmetic mean computed over n number of observations on a statistical sample.\nThe sample mean, denoted x¯ and read “x-bar,” is simply the average of the n data points x1, x2, ..., xn:\n\nx¯=x1+x2+⋯+xnn=1n∑i=1nxi\nThe sample mean summarizes the \"location\" or \"center\" of the data.\n\nthe sample mean is a measure of dispersion of the observations made on the sample and provides an unbias estimate of the population mean"
+    "the sample mean of sample of size n with n observations is an arithmetic mean computed over n number of observations on a statistical sample.\nThe sample mean, denoted x\u00af and read \u201cx-bar,\u201d is simply the average of the n data points x1, x2, ..., xn:\n\nx\u00af=x1+x2+\u22ef+xnn=1n\u2211i=1nxi\nThe sample mean summarizes the \"location\" or \"center\" of the data.\n\nthe sample mean is a measure of dispersion of the observations made on the sample and provides an unbias estimate of the population mean"
   ],
   "synonyms": [],
   "annotation": {

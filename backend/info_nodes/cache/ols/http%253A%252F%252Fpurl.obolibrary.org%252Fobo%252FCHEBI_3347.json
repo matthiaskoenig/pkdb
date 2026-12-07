@@ -11,7 +11,11 @@
     "2-ethoxy-1-{[2'-(1H-tetrazol-5-yl)biphenyl-4-yl]methyl}-1H-benzimidazole-7-carboxylic acid",
     "2-ethoxy-1-{[2'-(1H-tetrazol-5-yl)biphenyl-4ethyl]}-1H-benzimidazole-7-carboxylic acid",
     "Blopress",
-    "CV-11974"
+    "CV-11974",
+    "Candemore",
+    "Candesartan cilexetil related compound g",
+    "Candesartan",
+    "NSC-759858"
   ],
   "annotation": {
     "charge": [
@@ -26,8 +30,39 @@
       "lincs.smallmolecule:LSM-5903",
       "patent:EP459136",
       "patent:US5196444",
+      "pubmed:11895100",
+      "pubmed:12773029",
+      "pubmed:15646539",
+      "pubmed:15974591",
+      "pubmed:16039125",
+      "pubmed:17870541",
+      "pubmed:18158200",
+      "pubmed:18788725",
+      "pubmed:19013821",
+      "pubmed:20553011",
+      "pubmed:20843939",
+      "pubmed:21071232",
+      "pubmed:21321060",
+      "pubmed:22194678",
+      "pubmed:22541068",
+      "pubmed:23118328",
       "pubmed:23713902",
       "pubmed:24464858",
+      "pubmed:26810314",
+      "pubmed:26824643",
+      "pubmed:26948801",
+      "pubmed:28666735",
+      "pubmed:29329002",
+      "pubmed:30852084",
+      "pubmed:32272420",
+      "pubmed:32463237",
+      "pubmed:34413955",
+      "pubmed:37468498",
+      "pubmed:38318365",
+      "pubmed:8340921",
+      "pubmed:8360879",
+      "pubmed:8576904",
+      "pubmed:8978851",
       "reaxys:6377719",
       "wikipedia.en:Candesartan"
     ],
@@ -122,6 +157,102 @@
     },
     {
       "database": "pubmed",
+      "id": "11895100",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11895100/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12773029",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12773029/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15974591",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15974591/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16039125",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16039125/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18158200",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18158200/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18788725",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18788725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19013821",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19013821/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21071232",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21071232/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21321060",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21321060/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22541068",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22541068/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23118328",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23118328/"
+    },
+    {
+      "database": "pubmed",
       "id": "23713902",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23713902/"
@@ -131,6 +262,96 @@
       "id": "24464858",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24464858/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26810314",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26810314/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26824643",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26824643/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28666735",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28666735/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29329002",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29329002/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30852084",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30852084/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32272420",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32272420/"
+    },
+    {
+      "database": "pubmed",
+      "id": "32463237",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32463237/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34413955",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34413955/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8340921",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8340921/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8360879",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8360879/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8576904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8576904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8978851",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8978851/"
     },
     {
       "database": "reaxys",
@@ -232,6 +453,58 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Candemore",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Candesartan cilexetil related compound g",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Candesartan",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-759858",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

@@ -14,14 +14,27 @@
     "Akrolutin",
     "Crinone",
     "Delta(4)-pregnene-3,20-dione",
+    "Endometrin",
     "Gelbkoerperhormon",
+    "Lutigest",
+    "Milprosa",
+    "NSC-64377",
+    "NSC-9704",
     "PROGESTERONE",
+    "Progesta-care",
     "Progesteron",
+    "Progesterone component of bijuva",
     "Progesterone",
+    "Progesterone, micronized",
+    "Regumate",
+    "Serenity for women",
+    "Syngestrone",
+    "U 3672",
     "corpus luteum hormone",
     "luteohormone",
     "pregn-4-ene-3,20-dione",
     "pregn-4-ene-3,20-dione",
+    "progesterona",
     "progesterone"
   ],
   "annotation": {
@@ -38,8 +51,58 @@
       "kegg.drug:D00066",
       "metacyc.compound:PROGESTERONE",
       "pdb-ccd:STR",
+      "pubmed:10212133",
+      "pubmed:10329417",
       "pubmed:10438974",
+      "pubmed:10565843",
+      "pubmed:10743938",
+      "pubmed:10841799",
+      "pubmed:10866370",
+      "pubmed:10891117",
+      "pubmed:10966742",
+      "pubmed:1249805",
+      "pubmed:1360010",
+      "pubmed:2160534",
+      "pubmed:2391687",
+      "pubmed:2897467",
+      "pubmed:3040999",
+      "pubmed:3100794",
+      "pubmed:3599019",
+      "pubmed:4067997",
+      "pubmed:423192",
+      "pubmed:6094812",
+      "pubmed:6471068",
+      "pubmed:6887208",
+      "pubmed:7760072",
+      "pubmed:7830275",
+      "pubmed:7982498",
+      "pubmed:8057280",
+      "pubmed:8164266",
+      "pubmed:8387596",
+      "pubmed:8411009",
+      "pubmed:8474098",
+      "pubmed:8487253",
+      "pubmed:8523399",
+      "pubmed:8523400",
+      "pubmed:8621716",
+      "pubmed:8627601",
+      "pubmed:8667357",
+      "pubmed:8709117",
+      "pubmed:874959",
+      "pubmed:8941388",
+      "pubmed:926114",
+      "pubmed:9379435",
+      "pubmed:9435904",
+      "pubmed:9464360",
+      "pubmed:9464361",
+      "pubmed:9486191",
       "pubmed:9506942",
+      "pubmed:9554872",
+      "pubmed:9651159",
+      "pubmed:9667968",
+      "pubmed:9784110",
+      "pubmed:9830022",
+      "pubmed:9873735",
       "reaxys:1915950",
       "wikipedia.en:Progesterone"
     ],
@@ -149,15 +212,315 @@
     },
     {
       "database": "pubmed",
+      "id": "10212133",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10212133/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10329417",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10329417/"
+    },
+    {
+      "database": "pubmed",
       "id": "10438974",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/10438974/"
     },
     {
       "database": "pubmed",
+      "id": "10565843",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10565843/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10743938",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10743938/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841799",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841799/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10866370",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10866370/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10891117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10891117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10966742",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10966742/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1249805",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1249805/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1360010",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1360010/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2160534",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2160534/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2391687",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2391687/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2897467",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2897467/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3040999",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3040999/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3100794",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3100794/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3599019",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3599019/"
+    },
+    {
+      "database": "pubmed",
+      "id": "4067997",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4067997/"
+    },
+    {
+      "database": "pubmed",
+      "id": "423192",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/423192/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6471068",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6471068/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6887208",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6887208/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7760072",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7760072/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7830275",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7830275/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7982498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7982498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8057280",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8057280/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8164266",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8164266/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8387596",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8387596/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8411009",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8411009/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8474098",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8474098/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8487253",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8487253/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8523399",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8523399/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8523400",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8523400/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8621716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8621716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8627601",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8627601/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8667357",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8667357/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8709117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8709117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "874959",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/874959/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8941388",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8941388/"
+    },
+    {
+      "database": "pubmed",
+      "id": "926114",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/926114/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9379435",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9379435/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9435904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9435904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9464360",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9464360/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9464361",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9464361/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9486191",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9486191/"
+    },
+    {
+      "database": "pubmed",
       "id": "9506942",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/9506942/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9554872",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9554872/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9651159",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9651159/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9667968",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9667968/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9784110",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9784110/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9830022",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9830022/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873735",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873735/"
     },
     {
       "database": "reaxys",
@@ -304,6 +667,19 @@
       ]
     },
     {
+      "name": "Endometrin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Gelbkoerperhormon",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -311,6 +687,58 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lutigest",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Milprosa",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-64377",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-9704",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -330,6 +758,19 @@
       ]
     },
     {
+      "name": "Progesta-care",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Progesteron",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -343,6 +784,19 @@
       ]
     },
     {
+      "name": "Progesterone component of bijuva",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Progesterone",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -350,6 +804,71 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Progesterone, micronized",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Regumate",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Serenity for women",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Syngestrone",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "U 3672",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -389,6 +908,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "progesterona",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

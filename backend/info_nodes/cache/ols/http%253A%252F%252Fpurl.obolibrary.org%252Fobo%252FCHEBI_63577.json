@@ -12,10 +12,32 @@
     "3TC",
     "4-amino-1-[(2R,5S)-2-(hydroxymethyl)-1,3-oxathiolan-5-yl]pyrimidin-2(1H)-one",
     "4-amino-1-[(2R,5S)-2-(hydroxymethyl)-1,3-oxathiolan-5-yl]pyrimidin-2(1H)-one",
+    "BCH 189, (-)-",
     "Epivir",
+    "Epivir-hbv",
+    "GR 109714X",
+    "GR-109714X",
+    "GR109714X",
+    "Lamivudine component of /zidovudine teva",
+    "Lamivudine component of cimduo",
+    "Lamivudine component of combivir",
+    "Lamivudine component of delstrigo",
+    "Lamivudine component of dovato",
+    "Lamivudine component of dutrebis",
+    "Lamivudine component of epzicom",
+    "Lamivudine component of kivexa",
+    "Lamivudine component of symfi",
+    "Lamivudine component of temixys",
+    "Lamivudine component of triumeq",
+    "Lamivudine component of trizivir",
+    "Lamivudine teva pharma b.v.",
+    "Lamivudine teva",
     "Lamivudine",
+    "Lamivudinum",
+    "NSC-760061",
     "beta-L-2',3'-Dideoxy-3'-thiacytidine",
     "beta-L-3'-Thia-2',3'-dideoxycytidine",
+    "lamivudina",
     "lamivudine"
   ],
   "annotation": {
@@ -31,7 +53,50 @@
       "lincs.smallmolecule:LSM-5215",
       "patent:WO9117159",
       "pdb-ccd:3TC",
+      "pubmed:10945832",
+      "pubmed:11052795",
+      "pubmed:11430019",
+      "pubmed:11677126",
+      "pubmed:11720540",
+      "pubmed:11985471",
+      "pubmed:12086499",
       "pubmed:12135009",
+      "pubmed:12218384",
+      "pubmed:12383014",
+      "pubmed:12488537",
+      "pubmed:12781181",
+      "pubmed:12852755",
+      "pubmed:12852943",
+      "pubmed:14971898",
+      "pubmed:15027854",
+      "pubmed:15189036",
+      "pubmed:15217281",
+      "pubmed:15615545",
+      "pubmed:15634003",
+      "pubmed:15646539",
+      "pubmed:15658867",
+      "pubmed:15916425",
+      "pubmed:15920768",
+      "pubmed:16033283",
+      "pubmed:16213713",
+      "pubmed:16472241",
+      "pubmed:16539393",
+      "pubmed:16759112",
+      "pubmed:16854087",
+      "pubmed:17004726",
+      "pubmed:17242147",
+      "pubmed:17371827",
+      "pubmed:17403996",
+      "pubmed:17404006",
+      "pubmed:17438047",
+      "pubmed:17438052",
+      "pubmed:17470654",
+      "pubmed:17517847",
+      "pubmed:17606676",
+      "pubmed:17664328",
+      "pubmed:17696514",
+      "pubmed:17870541",
+      "pubmed:17876005",
       "pubmed:19783232",
       "pubmed:21465499",
       "pubmed:21721935",
@@ -51,6 +116,13 @@
       "pubmed:25017682",
       "pubmed:28166217",
       "pubmed:29438107",
+      "pubmed:7538590",
+      "pubmed:8035429",
+      "pubmed:8410975",
+      "pubmed:8423591",
+      "pubmed:9301659",
+      "pubmed:9622558",
+      "pubmed:9873396",
       "reaxys:5480511",
       "wikipedia.en:Lamivudine"
     ],
@@ -148,9 +220,267 @@
     },
     {
       "database": "pubmed",
+      "id": "10945832",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10945832/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11052795",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11052795/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11430019",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11430019/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11677126",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11677126/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11720540",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11720540/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11985471",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11985471/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12086499",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12086499/"
+    },
+    {
+      "database": "pubmed",
       "id": "12135009",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12135009/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12218384",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12218384/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12383014",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12383014/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12488537",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12488537/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12781181",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12781181/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12852755",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12852755/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12852943",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12852943/"
+    },
+    {
+      "database": "pubmed",
+      "id": "14971898",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971898/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15027854",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15027854/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15189036",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15189036/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15217281",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15217281/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15615545",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15615545/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15634003",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15634003/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15658867",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15658867/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15916425",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15916425/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15920768",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15920768/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16033283",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16033283/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16213713",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16213713/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16539393",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16539393/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16759112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16759112/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16854087",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16854087/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17004726",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17004726/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17242147",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17242147/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17371827",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17371827/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17403996",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17403996/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17404006",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17404006/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17438047",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17438047/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17438052",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17438052/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17470654",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17470654/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17517847",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17517847/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17606676",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17606676/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17664328",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17664328/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17696514",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17696514/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17870541",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17870541/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17876005",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17876005/"
     },
     {
       "database": "pubmed",
@@ -267,6 +597,48 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/29438107/"
     },
     {
+      "database": "pubmed",
+      "id": "7538590",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7538590/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8035429",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8035429/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8410975",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8410975/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8423591",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8423591/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9301659",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9301659/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9622558",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9622558/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9873396",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9873396/"
+    },
+    {
       "database": "reaxys",
       "id": "5480511",
       "description": "reaxys",
@@ -372,6 +744,19 @@
       ]
     },
     {
+      "name": "BCH 189, (-)-",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Epivir",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -385,6 +770,240 @@
       ]
     },
     {
+      "name": "Epivir-hbv",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "GR 109714X",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "GR-109714X",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "GR109714X",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine component of /zidovudine teva",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine component of cimduo",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine component of combivir",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine component of delstrigo",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine component of dovato",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine component of dutrebis",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine component of epzicom",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine component of kivexa",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine component of symfi",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine component of temixys",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine component of triumeq",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine component of trizivir",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine teva pharma b.v.",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudine teva",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Lamivudine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -392,6 +1011,32 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lamivudinum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-760061",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -418,6 +1063,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "lamivudina",
+      "scope": "hasRelatedSynonym",
+      "type": "INN",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "who_mednet",
           "description": null,
           "url": null
         }

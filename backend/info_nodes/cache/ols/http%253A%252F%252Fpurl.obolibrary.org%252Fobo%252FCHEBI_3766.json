@@ -8,7 +8,22 @@
     "8-chloro-11-(4-methylpiperazin-1-yl)-5H-dibenzo[b,e][1,4]diazepine",
     "8-chloro-11-(4-methylpiperazin-1-yl)-5H-dibenzo[b,e][1,4]diazepine",
     "Clozapin",
+    "Clozapine (caraco)",
+    "Clozapine (clozaril)",
+    "Clozapine (fazaclo)",
+    "Clozapine (ivax)",
+    "Clozapine (mylan)",
+    "Clozapine (teva)",
+    "Clozapine (udl)",
+    "Clozapine (versacloz)",
+    "Clozapine resolution mixture",
     "Clozapine",
+    "Fazaclo odt",
+    "HF 1854",
+    "HF-1854",
+    "NSC-757429",
+    "Versacloz",
+    "Zaponex",
     "clozapina",
     "clozapine",
     "clozapinum"
@@ -28,10 +43,60 @@
       "patent:FR1334944",
       "patent:NL293201",
       "patent:US3539573",
+      "pubmed:1346653",
+      "pubmed:1348090",
+      "pubmed:1353116",
+      "pubmed:1361578",
+      "pubmed:1672156",
+      "pubmed:1676427",
       "pubmed:18690109",
       "pubmed:18766167",
+      "pubmed:1967652",
       "pubmed:20825390",
       "pubmed:24219174",
+      "pubmed:2542551",
+      "pubmed:2565399",
+      "pubmed:2565400",
+      "pubmed:2571727",
+      "pubmed:2571728",
+      "pubmed:2571731",
+      "pubmed:2573732",
+      "pubmed:25967",
+      "pubmed:2859371",
+      "pubmed:2866248",
+      "pubmed:2869146",
+      "pubmed:2875184",
+      "pubmed:2876098",
+      "pubmed:2884314",
+      "pubmed:2888897",
+      "pubmed:2888898",
+      "pubmed:2891853",
+      "pubmed:2892936",
+      "pubmed:2894466",
+      "pubmed:31480",
+      "pubmed:31487",
+      "pubmed:34721",
+      "pubmed:37338",
+      "pubmed:3941416",
+      "pubmed:6094812",
+      "pubmed:6103960",
+      "pubmed:6105216",
+      "pubmed:6105217",
+      "pubmed:6106063",
+      "pubmed:6110781",
+      "pubmed:6128416",
+      "pubmed:6131130",
+      "pubmed:6142954",
+      "pubmed:6167716",
+      "pubmed:7108902",
+      "pubmed:7154006",
+      "pubmed:7252977",
+      "pubmed:7288815",
+      "pubmed:7288826",
+      "pubmed:7901415",
+      "pubmed:8096548",
+      "pubmed:8101877",
+      "pubmed:853510",
       "reaxys:764984",
       "wikipedia.en:Clozapine"
     ],
@@ -138,6 +203,42 @@
     },
     {
       "database": "pubmed",
+      "id": "1346653",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1346653/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1348090",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1348090/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1353116",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1353116/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1361578",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1361578/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1672156",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1672156/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1676427",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1676427/"
+    },
+    {
+      "database": "pubmed",
       "id": "18690109",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18690109/"
@@ -150,6 +251,12 @@
     },
     {
       "database": "pubmed",
+      "id": "1967652",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1967652/"
+    },
+    {
+      "database": "pubmed",
       "id": "20825390",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/20825390/"
@@ -159,6 +266,264 @@
       "id": "24219174",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24219174/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2542551",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2542551/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2565399",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2565399/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2565400",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2565400/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2571727",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2571727/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2571728",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2571728/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2571731",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2571731/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2573732",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2573732/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25967",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25967/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2859371",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2859371/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2866248",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2866248/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2869146",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2869146/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2875184",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2875184/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2876098",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2876098/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2884314",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2884314/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2888897",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2888897/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2888898",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2888898/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2891853",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2891853/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2892936",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2892936/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2894466",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2894466/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31480",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31480/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31487",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31487/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34721",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34721/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37338",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37338/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3941416",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3941416/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6094812",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6094812/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6103960",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6103960/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6105216",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6105216/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6105217",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6105217/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6106063",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6106063/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6110781",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6110781/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6128416",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6128416/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6131130",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6131130/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6142954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6142954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6167716",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6167716/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7108902",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7108902/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7154006",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7154006/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7252977",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7252977/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7288815",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7288815/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7288826",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7288826/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7901415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7901415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8096548",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8096548/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8101877",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8101877/"
+    },
+    {
+      "database": "pubmed",
+      "id": "853510",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/853510/"
     },
     {
       "database": "reaxys",
@@ -214,6 +579,123 @@
       ]
     },
     {
+      "name": "Clozapine (caraco)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Clozapine (clozaril)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Clozapine (fazaclo)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Clozapine (ivax)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Clozapine (mylan)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Clozapine (teva)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Clozapine (udl)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Clozapine (versacloz)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Clozapine resolution mixture",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Clozapine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -221,6 +703,84 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Fazaclo odt",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "HF 1854",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "HF-1854",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-757429",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Versacloz",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zaponex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

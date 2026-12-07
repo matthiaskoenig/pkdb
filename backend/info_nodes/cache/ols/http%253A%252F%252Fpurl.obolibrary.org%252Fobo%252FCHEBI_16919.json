@@ -11,6 +11,7 @@
     "Creatin",
     "Creatine",
     "Kreatin",
+    "Kreatinum",
     "Methylglycocyamine",
     "N-(aminoiminomethyl)-N-methylglycine",
     "N-Methyl-N-guanylglycine",
@@ -20,6 +21,8 @@
     "N-amidinosarcosine",
     "N-carbamimidoyl-N-methylglycine",
     "N-methyl-N-guanylglycine",
+    "NSC-8752",
+    "Neotine",
     "alpha-Methylguanidino acetic acid"
   ],
   "annotation": {
@@ -36,6 +39,9 @@
       "kegg.compound:C00300",
       "metacyc.compound:CREATINE",
       "pdb-ccd:CRN",
+      "pubmed:10525100",
+      "pubmed:11312922",
+      "pubmed:11312923",
       "pubmed:11356982",
       "pubmed:11483809",
       "pubmed:11867929",
@@ -51,9 +57,11 @@
       "pubmed:19651674",
       "pubmed:19741514",
       "pubmed:19968328",
+      "pubmed:20014752",
       "pubmed:21556832",
       "pubmed:21660517",
       "pubmed:21698493",
+      "pubmed:21955456",
       "pubmed:22038587",
       "pubmed:22101931",
       "pubmed:22196490",
@@ -64,6 +72,7 @@
       "pubmed:22429992",
       "pubmed:22465051",
       "pubmed:22521466",
+      "pubmed:37468498",
       "pubmed:7752905",
       "reaxys:907175",
       "wikipedia.en:Creatine"
@@ -125,7 +134,7 @@
       "database": "chemspider",
       "id": "566",
       "description": "chemspider",
-      "url": "http://www.chemspider.com/Chemical-Structure.566.html"
+      "url": "https://www.chemspider.com/566"
     },
     {
       "database": "drugbank",
@@ -168,6 +177,24 @@
       "id": "CRN",
       "description": "pdb-ccd",
       "url": null
+    },
+    {
+      "database": "pubmed",
+      "id": "10525100",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10525100/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11312922",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11312922/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11312923",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11312923/"
     },
     {
       "database": "pubmed",
@@ -261,6 +288,12 @@
     },
     {
       "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
       "id": "21556832",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21556832/"
@@ -276,6 +309,12 @@
       "id": "21698493",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21698493/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21955456",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21955456/"
     },
     {
       "database": "pubmed",
@@ -336,6 +375,12 @@
       "id": "22521466",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22521466/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
     },
     {
       "database": "pubmed",
@@ -462,6 +507,19 @@
       ]
     },
     {
+      "name": "Kreatinum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Methylglycocyamine",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -560,6 +618,32 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-8752",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Neotine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

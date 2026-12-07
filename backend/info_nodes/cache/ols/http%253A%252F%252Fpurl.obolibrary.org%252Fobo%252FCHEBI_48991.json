@@ -11,7 +11,9 @@
     "7-methyl-3,7-dihydro-1H-purine-2,6-dione",
     "7-methylxanthine",
     "Heteroxanthin",
-    "Heteroxanthine"
+    "Heteroxanthine",
+    "Methyl xanthine",
+    "NSC-7861"
   ],
   "annotation": {
     "charge": [
@@ -24,8 +26,11 @@
       "knapsack:C00007326",
       "metacyc.compound:7-METHYLXANTHINE",
       "pubmed:11712316",
+      "pubmed:17682095",
       "pubmed:18068204",
+      "pubmed:20716488",
       "pubmed:4196487",
+      "pubmed:8230124",
       "reaxys:171027"
     ],
     "generalized_empirical_formula": [
@@ -107,15 +112,33 @@
     },
     {
       "database": "pubmed",
+      "id": "17682095",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17682095/"
+    },
+    {
+      "database": "pubmed",
       "id": "18068204",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18068204/"
     },
     {
       "database": "pubmed",
+      "id": "20716488",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20716488/"
+    },
+    {
+      "database": "pubmed",
       "id": "4196487",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/4196487/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8230124",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8230124/"
     },
     {
       "database": "reaxys",
@@ -184,6 +207,19 @@
       "xrefs": [
         {
           "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "7-methylxanthine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
           "id": "uniprot_ft",
           "description": null,
           "url": null
@@ -211,6 +247,32 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Methyl xanthine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-7861",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

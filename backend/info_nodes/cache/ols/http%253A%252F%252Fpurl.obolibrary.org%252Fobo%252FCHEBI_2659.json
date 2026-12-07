@@ -13,7 +13,11 @@
     "Aminodur",
     "Aminofillina",
     "Aminophyllin",
+    "Aminophylline dye free",
     "Aminophylline",
+    "Ammophyllin",
+    "Amnivent-225 sr",
+    "Amnivent-350 sr",
     "BY 108",
     "Cardiofilina",
     "Cardiomin",
@@ -47,6 +51,7 @@
     "Methophylline",
     "Minaphil",
     "Miofilin",
+    "NSC-7919",
     "Neophyiline",
     "Neophylline",
     "Norofilina",
@@ -72,6 +77,7 @@
     "Theophyllaminum",
     "Theophyllin aethylendiamin",
     "Theophylline ethylenediamine",
+    "Theophylline-ethylenediamine",
     "Thephyldine",
     "Truphylline",
     "Variaphylline",
@@ -93,14 +99,35 @@
       "kegg.drug:D00227",
       "pubmed:10654755",
       "pubmed:12615581",
+      "pubmed:1331454",
       "pubmed:14608279",
+      "pubmed:1479586",
       "pubmed:17391155",
+      "pubmed:17417631",
       "pubmed:18568240",
+      "pubmed:19505084",
+      "pubmed:1972965",
+      "pubmed:1992150",
+      "pubmed:20014752",
       "pubmed:20206069",
       "pubmed:21223510",
+      "pubmed:22194678",
+      "pubmed:2231602",
+      "pubmed:23956101",
+      "pubmed:2496230",
       "pubmed:2636295",
+      "pubmed:26948801",
+      "pubmed:26965859",
+      "pubmed:2795599",
+      "pubmed:2903244",
+      "pubmed:29202404",
       "pubmed:30797981",
       "pubmed:31122698",
+      "pubmed:3172141",
+      "pubmed:533884",
+      "pubmed:8258827",
+      "pubmed:8258828",
+      "pubmed:9834158",
       "wikipedia.en:Aminophylline"
     ],
     "generalized_empirical_formula": [
@@ -176,9 +203,21 @@
     },
     {
       "database": "pubmed",
+      "id": "1331454",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1331454/"
+    },
+    {
+      "database": "pubmed",
       "id": "14608279",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14608279/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1479586",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1479586/"
     },
     {
       "database": "pubmed",
@@ -188,9 +227,39 @@
     },
     {
       "database": "pubmed",
+      "id": "17417631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17417631/"
+    },
+    {
+      "database": "pubmed",
       "id": "18568240",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18568240/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19505084",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19505084/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1972965",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1972965/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1992150",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1992150/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
     },
     {
       "database": "pubmed",
@@ -206,9 +275,63 @@
     },
     {
       "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2231602",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2231602/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23956101",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23956101/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2496230",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2496230/"
+    },
+    {
+      "database": "pubmed",
       "id": "2636295",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/2636295/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26965859",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26965859/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2795599",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2795599/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2903244",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2903244/"
+    },
+    {
+      "database": "pubmed",
+      "id": "29202404",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29202404/"
     },
     {
       "database": "pubmed",
@@ -221,6 +344,36 @@
       "id": "31122698",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/31122698/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3172141",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3172141/"
+    },
+    {
+      "database": "pubmed",
+      "id": "533884",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/533884/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8258827",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8258827/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8258828",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8258828/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9834158",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9834158/"
     },
     {
       "database": "wikipedia.en",
@@ -335,6 +488,19 @@
       ]
     },
     {
+      "name": "Aminophylline dye free",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Aminophylline",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -342,6 +508,45 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ammophyllin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amnivent-225 sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Amnivent-350 sr",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -777,6 +982,19 @@
       ]
     },
     {
+      "name": "NSC-7919",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Neophyiline",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -1096,6 +1314,19 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Theophylline-ethylenediamine",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

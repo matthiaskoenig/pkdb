@@ -8,18 +8,24 @@
     "3,5,5-trimethyl-1,3-oxazolidine-2,4-dione",
     "3,5,5-trimethyl-1,3-oxazolidine-2,4-dione",
     "3,5,5-trimethyl-2,4-oxazolidinedione",
+    "A 2297",
     "Absentol",
     "Absetil",
     "Convenixa",
     "Edion",
     "Epidione",
     "Epixal",
+    "J2.519D",
+    "Minoaleviatin",
+    "NSC-15799",
+    "NSC-169503",
     "Petidion",
     "Petilep",
     "Petimalin",
     "Ptimal",
     "Tridione Dulcet",
     "Tridione",
+    "Tridone",
     "trimetadiona",
     "trimetadione",
     "trimethadione",
@@ -39,20 +45,40 @@
       "pubmed:10634315",
       "pubmed:11057156",
       "pubmed:11722678",
+      "pubmed:12873507",
       "pubmed:13590839",
       "pubmed:13649111",
       "pubmed:15282739",
+      "pubmed:15646539",
       "pubmed:15653505",
+      "pubmed:15920768",
       "pubmed:16171802",
+      "pubmed:16472241",
+      "pubmed:17747",
       "pubmed:18248662",
+      "pubmed:18479918",
+      "pubmed:18834112",
       "pubmed:18862627",
       "pubmed:18876072",
+      "pubmed:20014752",
+      "pubmed:20020916",
+      "pubmed:20185316",
+      "pubmed:20553011",
+      "pubmed:20843939",
       "pubmed:21638752",
       "pubmed:2210093",
+      "pubmed:22194678",
       "pubmed:23017458",
       "pubmed:23321016",
+      "pubmed:25454269",
+      "pubmed:26948801",
+      "pubmed:2846842",
+      "pubmed:28817930",
       "pubmed:30605901",
+      "pubmed:37468498",
+      "pubmed:38318365",
       "pubmed:7653500",
+      "pubmed:7932556",
       "pubmed:8791774",
       "pubmed:8865369",
       "pubmed:9375358",
@@ -160,6 +186,12 @@
     },
     {
       "database": "pubmed",
+      "id": "12873507",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12873507/"
+    },
+    {
+      "database": "pubmed",
       "id": "13590839",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/13590839/"
@@ -178,9 +210,21 @@
     },
     {
       "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
       "id": "15653505",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15653505/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15920768",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15920768/"
     },
     {
       "database": "pubmed",
@@ -190,9 +234,33 @@
     },
     {
       "database": "pubmed",
+      "id": "16472241",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16472241/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17747",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17747/"
+    },
+    {
+      "database": "pubmed",
       "id": "18248662",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18248662/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18479918",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18479918/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18834112",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18834112/"
     },
     {
       "database": "pubmed",
@@ -208,6 +276,36 @@
     },
     {
       "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
       "id": "21638752",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21638752/"
@@ -217,6 +315,12 @@
       "id": "2210093",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/2210093/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
     },
     {
       "database": "pubmed",
@@ -232,15 +336,57 @@
     },
     {
       "database": "pubmed",
+      "id": "25454269",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25454269/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2846842",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2846842/"
+    },
+    {
+      "database": "pubmed",
+      "id": "28817930",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28817930/"
+    },
+    {
+      "database": "pubmed",
       "id": "30605901",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/30605901/"
     },
     {
       "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
       "id": "7653500",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7653500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7932556",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7932556/"
     },
     {
       "database": "pubmed",
@@ -314,6 +460,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "A 2297",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -398,6 +557,58 @@
       ]
     },
     {
+      "name": "J2.519D",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Minoaleviatin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-15799",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-169503",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Petidion",
       "scope": "hasRelatedSynonym",
       "type": "BRAND NAME",
@@ -470,6 +681,19 @@
         {
           "database": null,
           "id": "kegg.drug",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tridone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

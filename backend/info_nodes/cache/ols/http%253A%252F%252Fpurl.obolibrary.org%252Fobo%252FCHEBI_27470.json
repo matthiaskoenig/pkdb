@@ -7,15 +7,25 @@
   "synonyms": [
     "(2S)-2-(4-{[(2-amino-4-oxo-3,4-dihydropteridin-6-yl)methyl]amino}benzamido)pentanedioic acid",
     "Acfol",
+    "B03BB01",
+    "Bio science",
     "Folate",
+    "Folic acid component of folvron",
+    "Folic acid component of vitaped",
+    "Folicare",
     "Folicet",
     "Folsaeure",
+    "Lexpec",
     "N-(4-{[(2-amino-4-oxo-3,4-dihydropteridin-6-yl)methyl]amino}benzoyl)-L-glutamic acid",
     "N-(4-{[(2-amino-4-oxo-3,4-dihydropteridin-6-yl)methyl]amino}benzoyl)-L-glutamic acid",
     "N-[(4-{[(2-amino-4-oxo-1,4-dihydropteridin-6-yl)methyl]amino}phenyl)carbonyl]-L-glutamic acid",
     "N-pteroyl-L-glutamic acid",
+    "NSC-3073",
+    "Natur flow",
     "PGA",
+    "Preconceive",
     "PteGlu",
+    "Roche",
     "acide folique",
     "acido folico",
     "acidum folicum",
@@ -48,37 +58,80 @@
       "lincs.smallmolecule:LSM-5355",
       "metacyc.compound:CPD-12826",
       "pdb-ccd:FOL",
+      "pubmed:10101033",
       "pubmed:10138938",
+      "pubmed:10869408",
       "pubmed:10897644",
       "pubmed:10958818",
       "pubmed:11261364",
       "pubmed:11451208",
+      "pubmed:11585759",
       "pubmed:11959400",
+      "pubmed:12036927",
+      "pubmed:12874005",
+      "pubmed:12883481",
       "pubmed:14387833",
       "pubmed:15321809",
       "pubmed:15523939",
+      "pubmed:15537867",
+      "pubmed:1560436",
       "pubmed:15754725",
       "pubmed:15797531",
       "pubmed:15797685",
       "pubmed:15831910",
+      "pubmed:15916424",
       "pubmed:15990733",
       "pubmed:16093404",
       "pubmed:16277678",
       "pubmed:16380297",
       "pubmed:16871332",
+      "pubmed:17629592",
       "pubmed:17784727",
+      "pubmed:18724364",
       "pubmed:18788725",
+      "pubmed:1895294",
+      "pubmed:19014883",
       "pubmed:19121630",
       "pubmed:19335717",
       "pubmed:19355913",
+      "pubmed:1992148",
+      "pubmed:20014752",
+      "pubmed:20020916",
+      "pubmed:20553011",
+      "pubmed:20843939",
+      "pubmed:21624500",
+      "pubmed:22194678",
+      "pubmed:22961681",
+      "pubmed:23571415",
+      "pubmed:24088087",
+      "pubmed:24111942",
       "pubmed:24650098",
+      "pubmed:24799086",
+      "pubmed:25234128",
+      "pubmed:26948801",
+      "pubmed:2738886",
+      "pubmed:2738891",
+      "pubmed:27397500",
+      "pubmed:27666634",
+      "pubmed:30580240",
+      "pubmed:30715877",
+      "pubmed:3100797",
+      "pubmed:31155430",
+      "pubmed:321779",
+      "pubmed:3275776",
       "pubmed:33624660",
       "pubmed:33965562",
       "pubmed:33968971",
       "pubmed:34207319",
       "pubmed:34219855",
+      "pubmed:3470522",
+      "pubmed:37468498",
+      "pubmed:38318365",
+      "pubmed:4009615",
       "pubmed:7738698",
+      "pubmed:8035423",
       "pubmed:8235383",
+      "pubmed:8702823",
       "pubmed:9040515",
       "pubmed:9420019",
       "pubmed:9565830",
@@ -86,6 +139,8 @@
       "pubmed:9781393",
       "pubmed:9808640",
       "pubmed:9808641",
+      "pubmed:9827570",
+      "pubmed:9880528",
       "reaxys:100781",
       "wikipedia.en:Folic_Acid"
     ],
@@ -152,7 +207,7 @@
       "database": "chemspider",
       "id": "5815",
       "description": "chemspider",
-      "url": "http://www.chemspider.com/Chemical-Structure.5815.html"
+      "url": "https://www.chemspider.com/5815"
     },
     {
       "database": "drugbank",
@@ -216,9 +271,21 @@
     },
     {
       "database": "pubmed",
+      "id": "10101033",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10101033/"
+    },
+    {
+      "database": "pubmed",
       "id": "10138938",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/10138938/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10869408",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10869408/"
     },
     {
       "database": "pubmed",
@@ -246,9 +313,33 @@
     },
     {
       "database": "pubmed",
+      "id": "11585759",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11585759/"
+    },
+    {
+      "database": "pubmed",
       "id": "11959400",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11959400/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12036927",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12036927/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12874005",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12874005/"
+    },
+    {
+      "database": "pubmed",
+      "id": "12883481",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12883481/"
     },
     {
       "database": "pubmed",
@@ -267,6 +358,18 @@
       "id": "15523939",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15523939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15537867",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15537867/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1560436",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1560436/"
     },
     {
       "database": "pubmed",
@@ -291,6 +394,12 @@
       "id": "15831910",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15831910/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15916424",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15916424/"
     },
     {
       "database": "pubmed",
@@ -324,15 +433,39 @@
     },
     {
       "database": "pubmed",
+      "id": "17629592",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17629592/"
+    },
+    {
+      "database": "pubmed",
       "id": "17784727",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17784727/"
     },
     {
       "database": "pubmed",
+      "id": "18724364",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18724364/"
+    },
+    {
+      "database": "pubmed",
       "id": "18788725",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18788725/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1895294",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1895294/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19014883",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19014883/"
     },
     {
       "database": "pubmed",
@@ -354,9 +487,153 @@
     },
     {
       "database": "pubmed",
+      "id": "1992148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1992148/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20014752",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014752/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20020916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20020916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20553011",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20553011/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20843939",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20843939/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21624500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21624500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22194678",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22194678/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22961681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22961681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24088087",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24088087/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24111942",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24111942/"
+    },
+    {
+      "database": "pubmed",
       "id": "24650098",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24650098/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24799086",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24799086/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25234128",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25234128/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26948801",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26948801/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2738886",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2738886/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2738891",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2738891/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27397500",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27397500/"
+    },
+    {
+      "database": "pubmed",
+      "id": "27666634",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27666634/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30580240",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30580240/"
+    },
+    {
+      "database": "pubmed",
+      "id": "30715877",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30715877/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3100797",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3100797/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31155430",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31155430/"
+    },
+    {
+      "database": "pubmed",
+      "id": "321779",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/321779/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3275776",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3275776/"
     },
     {
       "database": "pubmed",
@@ -390,15 +667,51 @@
     },
     {
       "database": "pubmed",
+      "id": "3470522",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3470522/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38318365",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38318365/"
+    },
+    {
+      "database": "pubmed",
+      "id": "4009615",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4009615/"
+    },
+    {
+      "database": "pubmed",
       "id": "7738698",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7738698/"
     },
     {
       "database": "pubmed",
+      "id": "8035423",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8035423/"
+    },
+    {
+      "database": "pubmed",
       "id": "8235383",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/8235383/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8702823",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8702823/"
     },
     {
       "database": "pubmed",
@@ -441,6 +754,18 @@
       "id": "9808641",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/9808641/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9827570",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9827570/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9880528",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9880528/"
     },
     {
       "database": "reaxys",
@@ -496,6 +821,32 @@
       ]
     },
     {
+      "name": "B03BB01",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Bio science",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Folate",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -503,6 +854,45 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Folic acid component of folvron",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Folic acid component of vitaped",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Folicare",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -529,6 +919,19 @@
         {
           "database": null,
           "id": "chebi",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Lexpec",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -574,6 +977,32 @@
       ]
     },
     {
+      "name": "NSC-3073",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Natur flow",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "PGA",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -587,6 +1016,19 @@
       ]
     },
     {
+      "name": "Preconceive",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "PteGlu",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -594,6 +1036,19 @@
         {
           "database": null,
           "id": "nist",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Roche",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

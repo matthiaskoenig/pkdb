@@ -9,7 +9,7 @@
     "RESPRATE",
     "Respiratory Rate",
     "Respiratory rate",
-    "Vital Signs – Respiratory Rate",
+    "Vital Signs \u2013 Respiratory Rate",
     "respiration rate",
     "respiration_rate"
   ],
@@ -106,7 +106,7 @@
       "xrefs": []
     },
     {
-      "name": "Vital Signs – Respiratory Rate",
+      "name": "Vital Signs \u2013 Respiratory Rate",
       "scope": "hasExactSynonym",
       "type": null,
       "xrefs": []

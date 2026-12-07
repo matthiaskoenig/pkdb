@@ -5,11 +5,17 @@
     "A lipopeptide that is an analogue of human GLP-1 in which the lysine residue at position 27 is replaced by arginine and a hexadecanoyl group attached to the remaining lysine via a glutamic acid spacer. Used as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus."
   ],
   "synonyms": [
+    "Liraglutide (rdna origin)",
+    "Liraglutide component of xultophy 100/3.6",
     "N2()-(L-histidyl-L-alanyl-L-alpha-glutamylglycyl-L-threonyl-L-phenylalanyl-L-threonyl-L-seryl-L-alpha-aspartyl-L-valyl-L-seryl-L-seryl-L-tyrosyl-L-leucyl-L-alpha-glutamylglycyl-L-glutaminyl-L-alanyl-L-alanyl)-N(6)-(N-hexadecanoyl-L-gamma-glutamyl)-L-lysyl-L-alpha-glutamyl-L-phenylalanyl-L-isoleucyl-L-alanyl-L-tryptophyl-L-leucyl-L-valyl-L-arginylglycyl-L-arginylglycine",
     "N2()-(L-histidyl-L-alanyl-L-alpha-glutamylglycyl-L-threonyl-L-phenylalanyl-L-threonyl-L-seryl-L-alpha-aspartyl-L-valyl-L-seryl-L-seryl-L-tyrosyl-L-leucyl-L-alpha-glutamylglycyl-L-glutaminyl-L-alanyl-L-alanyl)-N(6)-(N-hexadecanoyl-L-gamma-glutamyl)-L-lysyl-L-alpha-glutamyl-L-phenylalanyl-L-isoleucyl-L-alanyl-L-tryptophyl-L-leucyl-L-valyl-L-arginylglycyl-L-arginylglycine",
     "NN 2211",
     "NN-2211",
+    "NN-9924",
     "NN2211",
+    "NN9924",
+    "NNC 90-1170",
+    "NNC-90-1170",
     "Victoza",
     "liraglutida",
     "liraglutide",
@@ -51,6 +57,18 @@
       "pubmed:23068961",
       "pubmed:23082308",
       "pubmed:23149376",
+      "pubmed:23743288",
+      "pubmed:24308627",
+      "pubmed:26308095",
+      "pubmed:26982999",
+      "pubmed:31471103",
+      "pubmed:34141087",
+      "pubmed:35231829",
+      "pubmed:35358863",
+      "pubmed:35647711",
+      "pubmed:35978682",
+      "pubmed:37352577",
+      "pubmed:38117235",
       "reaxys:10331362",
       "wikipedia.en:Liraglutide"
     ],
@@ -282,6 +300,78 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/23149376/"
     },
     {
+      "database": "pubmed",
+      "id": "23743288",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23743288/"
+    },
+    {
+      "database": "pubmed",
+      "id": "24308627",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24308627/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26308095",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26308095/"
+    },
+    {
+      "database": "pubmed",
+      "id": "26982999",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26982999/"
+    },
+    {
+      "database": "pubmed",
+      "id": "31471103",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31471103/"
+    },
+    {
+      "database": "pubmed",
+      "id": "34141087",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34141087/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35231829",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35231829/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35358863",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35358863/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35647711",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35647711/"
+    },
+    {
+      "database": "pubmed",
+      "id": "35978682",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35978682/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37352577",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37352577/"
+    },
+    {
+      "database": "pubmed",
+      "id": "38117235",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38117235/"
+    },
+    {
       "database": "reaxys",
       "id": "10331362",
       "description": "reaxys",
@@ -303,6 +393,32 @@
         {
           "database": null,
           "id": "IUPAC",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Liraglutide (rdna origin)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Liraglutide component of xultophy 100/3.6",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -348,6 +464,19 @@
       ]
     },
     {
+      "name": "NN-9924",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "NN2211",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -355,6 +484,45 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NN9924",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NNC 90-1170",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NNC-90-1170",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

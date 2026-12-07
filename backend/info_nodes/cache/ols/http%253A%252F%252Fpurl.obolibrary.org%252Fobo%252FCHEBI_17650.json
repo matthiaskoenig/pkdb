@@ -2,7 +2,7 @@
   "iri": "http://purl.obolibrary.org/obo/CHEBI_17650",
   "lang": "en",
   "description": [
-    "A 17α-hydroxy-C<small><sub>21</sub></small>-steroid that is pregn-4-ene substituted by oxo groups at positions 3 and 20 and hydroxy groups at positions 11, 17 and 21. Cortisol is a corticosteroid hormone or glucocorticoid produced by zona fasciculata of the adrenal cortex, which is a part of the adrenal gland. It is usually referred to as the \"stress hormone\" as it is involved in response to stress and anxiety, controlled by corticotropin-releasing hormone (CRH). It increases blood pressure and blood sugar, and reduces immune responses."
+    "A 17\u03b1-hydroxy-C<small><sub>21</sub></small>-steroid that is pregn-4-ene substituted by oxo groups at positions 3 and 20 and hydroxy groups at positions 11, 17 and 21. Cortisol is a corticosteroid hormone or glucocorticoid produced by zona fasciculata of the adrenal cortex, which is a part of the adrenal gland. It is usually referred to as the \"stress hormone\" as it is involved in response to stress and anxiety, controlled by corticotropin-releasing hormone (CRH). It increases blood pressure and blood sugar, and reduces immune responses."
   ],
   "synonyms": [
     "(11beta)-11,17,21-trihydroxypregn-4-ene-3,20-dione",
@@ -13,10 +13,82 @@
     "11beta-hydrocortisone",
     "17-hydroxycorticosterone",
     "4-pregnen-11beta,17alpha,21-triol-3,20-dione",
+    "Acetasol hc",
+    "Alkindi sprinkle",
+    "Alkindi",
+    "Anucort-hc",
+    "Anugesic hc",
+    "Anusol plus hc",
+    "Anusol soothing relief",
+    "Anusol-hc",
+    "Canesten hc",
+    "Cipro hc",
+    "Cor-oticin",
+    "Corlan",
+    "Cortenem",
     "Cortisol",
+    "Daktacort hydrocort",
+    "Daktacort",
+    "Derma care hydrocort",
+    "Dermaspray demang",
+    "Econacort",
+    "Efcortelan p",
+    "Efmody",
+    "Eldecort",
+    "Eurax-hc",
+    "Eurax-hydrocort",
+    "Exe-cort",
+    "Germoloids hc",
+    "Gregoderm",
+    "Hc #1",
+    "Hc #4",
+    "Hc (hydrocortisone)",
+    "Hydro-rx",
+    "Hydrocort in calamine oily",
+    "Hydrocort in cetomacrogol for a",
+    "Hydrocort in wte soft paraf",
+    "Hydrocortisone component of acetasol hc",
+    "Hydrocortisone component of achromycin",
+    "Hydrocortisone component of alphaderm",
+    "Hydrocortisone component of calmurid hc",
+    "Hydrocortisone component of cortisporin",
+    "Hydrocortisone component of orlex hc",
+    "Hydrocortisone component of oticair",
+    "Hydrocortisone component of otobione",
+    "Hydrocortisone component of otobiotic",
+    "Hydrocortisone component of otocort",
+    "Hydrocortisone component of pediotic",
+    "Hydrocortisone component of pyocidin",
+    "Hydrocortisone component of vosol hc",
+    "Hydrocortisone component of xerese",
+    "Hydrocortisone in absorbase",
     "Hydrocortisone",
+    "Hydroderm hc",
+    "Hydroderm",
+    "Jungle for",
     "Kendall's compound F",
+    "Mildison lipocream",
+    "NSC-10483",
+    "Nybadex",
+    "Ophthocort",
+    "Otoseptil",
+    "Otosporin",
+    "Perinal",
+    "Plenadren",
+    "Proctocream hc",
+    "Proctofoam hc",
+    "Proctosedyl",
+    "Quinocort",
     "Reichstein's substance M",
+    "Sential hc",
+    "Terra-cortril nystatin",
+    "Timodine",
+    "Topisone",
+    "Tri-cicatrin",
+    "U-cort",
+    "Uniroid hc",
+    "Uniroid",
+    "Xyloproct",
     "cortisol",
     "hidrocortisona",
     "hydrocortisone",
@@ -37,8 +109,58 @@
       "lipidmaps:LMST02030001",
       "patent:US2602769",
       "pdb-ccd:HCY",
+      "pubmed:10213372",
       "pubmed:10438974",
+      "pubmed:10617085",
+      "pubmed:10794703",
+      "pubmed:10836148",
+      "pubmed:10841799",
+      "pubmed:10866370",
+      "pubmed:10956200",
+      "pubmed:10966742",
+      "pubmed:11063620",
+      "pubmed:11327606",
+      "pubmed:11384238",
+      "pubmed:1360010",
       "pubmed:2268561",
+      "pubmed:2362268",
+      "pubmed:2453615",
+      "pubmed:2897467",
+      "pubmed:2970549",
+      "pubmed:3599019",
+      "pubmed:3783574",
+      "pubmed:3965714",
+      "pubmed:536991",
+      "pubmed:536992",
+      "pubmed:660591",
+      "pubmed:6827539",
+      "pubmed:6827553",
+      "pubmed:7097729",
+      "pubmed:722734",
+      "pubmed:7381842",
+      "pubmed:7473540",
+      "pubmed:7913134",
+      "pubmed:8057280",
+      "pubmed:8230118",
+      "pubmed:833819",
+      "pubmed:8411009",
+      "pubmed:8474098",
+      "pubmed:8667357",
+      "pubmed:8713080",
+      "pubmed:874954",
+      "pubmed:8778246",
+      "pubmed:8779893",
+      "pubmed:8786566",
+      "pubmed:8792625",
+      "pubmed:926113",
+      "pubmed:926114",
+      "pubmed:9379435",
+      "pubmed:9435904",
+      "pubmed:9544199",
+      "pubmed:9651159",
+      "pubmed:9871657",
+      "pubmed:9871681",
+      "pubmed:9990460",
       "wikipedia.en:Hydrocortisone"
     ],
     "generalized_empirical_formula": [
@@ -150,15 +272,315 @@
     },
     {
       "database": "pubmed",
+      "id": "10213372",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10213372/"
+    },
+    {
+      "database": "pubmed",
       "id": "10438974",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/10438974/"
     },
     {
       "database": "pubmed",
+      "id": "10617085",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10617085/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10794703",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10794703/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10836148",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836148/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10841799",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10841799/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10866370",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10866370/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10956200",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10956200/"
+    },
+    {
+      "database": "pubmed",
+      "id": "10966742",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10966742/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11063620",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11063620/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11327606",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11327606/"
+    },
+    {
+      "database": "pubmed",
+      "id": "11384238",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11384238/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1360010",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1360010/"
+    },
+    {
+      "database": "pubmed",
       "id": "2268561",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/2268561/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2362268",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2362268/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2453615",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2453615/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2897467",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2897467/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2970549",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2970549/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3599019",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3599019/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3783574",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3783574/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3965714",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3965714/"
+    },
+    {
+      "database": "pubmed",
+      "id": "536991",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/536991/"
+    },
+    {
+      "database": "pubmed",
+      "id": "536992",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/536992/"
+    },
+    {
+      "database": "pubmed",
+      "id": "660591",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/660591/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6827539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6827539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "6827553",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6827553/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7097729",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7097729/"
+    },
+    {
+      "database": "pubmed",
+      "id": "722734",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/722734/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7381842",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7381842/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7473540",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7473540/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7913134",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7913134/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8057280",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8057280/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8230118",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8230118/"
+    },
+    {
+      "database": "pubmed",
+      "id": "833819",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/833819/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8411009",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8411009/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8474098",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8474098/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8667357",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8667357/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8713080",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8713080/"
+    },
+    {
+      "database": "pubmed",
+      "id": "874954",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/874954/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8778246",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8778246/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8779893",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8779893/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8786566",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8786566/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8792625",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8792625/"
+    },
+    {
+      "database": "pubmed",
+      "id": "926113",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/926113/"
+    },
+    {
+      "database": "pubmed",
+      "id": "926114",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/926114/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9379435",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9379435/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9435904",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9435904/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9544199",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9544199/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9651159",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9651159/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9871657",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9871657/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9871681",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9871681/"
+    },
+    {
+      "database": "pubmed",
+      "id": "9990460",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9990460/"
     },
     {
       "database": "wikipedia.en",
@@ -273,6 +695,175 @@
       ]
     },
     {
+      "name": "Acetasol hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Alkindi sprinkle",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Alkindi",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Anucort-hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Anugesic hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Anusol plus hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Anusol soothing relief",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Anusol-hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Canesten hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cipro hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cor-oticin",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Corlan",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Cortenem",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Cortisol",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -280,6 +871,461 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Daktacort hydrocort",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Daktacort",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Derma care hydrocort",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Dermaspray demang",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Econacort",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Efcortelan p",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Efmody",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Eldecort",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Eurax-hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Eurax-hydrocort",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Exe-cort",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Germoloids hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Gregoderm",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hc #1",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hc #4",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hc (hydrocortisone)",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydro-rx",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocort in calamine oily",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocort in cetomacrogol for a",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocort in wte soft paraf",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of acetasol hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of achromycin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of alphaderm",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of calmurid hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of cortisporin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of orlex hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of oticair",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of otobione",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of otobiotic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of otocort",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of pediotic",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of pyocidin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of vosol hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone component of xerese",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydrocortisone in absorbase",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -299,6 +1345,45 @@
       ]
     },
     {
+      "name": "Hydroderm hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Hydroderm",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Jungle for",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Kendall's compound F",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -312,6 +1397,162 @@
       ]
     },
     {
+      "name": "Mildison lipocream",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-10483",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Nybadex",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Ophthocort",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Otoseptil",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Otosporin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Perinal",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Plenadren",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Proctocream hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Proctofoam hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Proctosedyl",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Quinocort",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Reichstein's substance M",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -319,6 +1560,123 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Sential hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Terra-cortril nystatin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Timodine",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Topisone",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Tri-cicatrin",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "U-cort",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Uniroid hc",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Uniroid",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Xyloproct",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -345,6 +1703,19 @@
         {
           "database": null,
           "id": "chemidplus",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "hydrocortisone",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

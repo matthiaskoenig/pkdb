@@ -7,6 +7,7 @@
   "synonyms": [
     "(4S)-1-[(2S)-3-(benzoylsulfanyl)-2-methylpropanoyl]-4-(phenylsulfanyl)-L-proline",
     "(4S)-1-[(2S)-3-(benzoylsulfanyl)-2-methylpropanoyl]-4-(phenylsulfanyl)-L-proline",
+    "Zofenil",
     "zofenopril",
     "zofenoprilum"
   ],
@@ -18,6 +19,9 @@
       "cas:81872-10-8",
       "drugcentral:2866",
       "kegg.drug:D08688",
+      "pubmed:10669559",
+      "pubmed:15646539",
+      "pubmed:20190787",
       "pubmed:21377823",
       "pubmed:21394524",
       "pubmed:21888941",
@@ -36,6 +40,8 @@
       "pubmed:24501330",
       "pubmed:24583202",
       "pubmed:24935917",
+      "pubmed:32940035",
+      "pubmed:37468498",
       "reaxys:6443047",
       "wikipedia.en:Zofenopril"
     ],
@@ -97,6 +103,24 @@
       "id": "D08688",
       "description": "kegg.drug",
       "url": null
+    },
+    {
+      "database": "pubmed",
+      "id": "10669559",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10669559/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15646539",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15646539/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20190787",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20190787/"
     },
     {
       "database": "pubmed",
@@ -207,6 +231,18 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/24935917/"
     },
     {
+      "database": "pubmed",
+      "id": "32940035",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32940035/"
+    },
+    {
+      "database": "pubmed",
+      "id": "37468498",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468498/"
+    },
+    {
       "database": "reaxys",
       "id": "6443047",
       "description": "reaxys",
@@ -241,6 +277,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Zofenil",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

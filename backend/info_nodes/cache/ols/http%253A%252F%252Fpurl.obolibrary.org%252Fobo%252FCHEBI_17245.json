@@ -11,6 +11,8 @@
     "CO",
     "Carbon monoxide",
     "Carbon monoxide",
+    "Carbon oxide (co)",
+    "Carboneum oxygenisatum",
     "[CO]",
     "carbon monooxide",
     "carbon monooxide",
@@ -45,6 +47,7 @@
       "pubmed:16371440",
       "pubmed:16520836",
       "pubmed:17041734",
+      "pubmed:17544548",
       "pubmed:18094356",
       "pubmed:19909254",
       "pubmed:23762709",
@@ -229,6 +232,12 @@
     },
     {
       "database": "pubmed",
+      "id": "17544548",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17544548/"
+    },
+    {
+      "database": "pubmed",
       "id": "18094356",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18094356/"
@@ -402,6 +411,32 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Carbon oxide (co)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Carboneum oxygenisatum",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }

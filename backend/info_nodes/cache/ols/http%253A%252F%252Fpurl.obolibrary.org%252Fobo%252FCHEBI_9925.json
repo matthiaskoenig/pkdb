@@ -6,11 +6,35 @@
   ],
   "synonyms": [
     "2-Propylvaleric acid sodium salt",
+    "A-44090",
+    "ABBOTT 44090",
+    "ABBOTT-44090",
+    "Depacon",
     "Depakene",
+    "Epilim 200",
+    "Epilim 500",
+    "Epilim chrono 200",
+    "Epilim chrono 300",
+    "Epilim chrono 500",
+    "Epilim chronosphere",
+    "Epilim iv",
     "Epilim",
+    "Episenta",
+    "KW-6066N",
+    "Kentilim",
+    "NSC-732626",
+    "NSC-757376",
+    "Natrii valproas",
+    "Orfiril",
+    "Orlept",
+    "Selenica",
     "Valproate sodium",
+    "Valproic acid sodium salt (1:1)",
+    "Valproic acid, sodium salt",
+    "Valproic acid, sodium",
     "sodium 2-propylpentanoate",
     "sodium 2-propylpentanoate",
+    "valproate sodium",
     "valproic acid sodium salt"
   ],
   "annotation": {
@@ -21,10 +45,56 @@
       "cas:1069-66-5",
       "drugbank:DBSALT001257",
       "kegg.drug:D00710",
+      "pubmed:14971890",
+      "pubmed:15857140",
+      "pubmed:16439117",
+      "pubmed:17417631",
+      "pubmed:17418452",
+      "pubmed:17428028",
+      "pubmed:18222569",
       "pubmed:18248662",
+      "pubmed:18396358",
       "pubmed:18549628",
+      "pubmed:18640843",
+      "pubmed:18789868",
+      "pubmed:1900532",
       "pubmed:19066961",
+      "pubmed:19674817",
+      "pubmed:19795888",
       "pubmed:19892633",
+      "pubmed:20022146",
+      "pubmed:20041718",
+      "pubmed:20116140",
+      "pubmed:20185316",
+      "pubmed:20394379",
+      "pubmed:20558061",
+      "pubmed:20573423",
+      "pubmed:20573424",
+      "pubmed:2067001",
+      "pubmed:20947222",
+      "pubmed:21167624",
+      "pubmed:21195615",
+      "pubmed:21536355",
+      "pubmed:21861463",
+      "pubmed:21861466",
+      "pubmed:21930331",
+      "pubmed:21963116",
+      "pubmed:22082834",
+      "pubmed:22137344",
+      "pubmed:2213838",
+      "pubmed:22236471",
+      "pubmed:22326394",
+      "pubmed:22546207",
+      "pubmed:23085104",
+      "pubmed:23124217",
+      "pubmed:23265873",
+      "pubmed:23571415",
+      "pubmed:23676307",
+      "pubmed:23879329",
+      "pubmed:25062008",
+      "pubmed:2536440",
+      "pubmed:336377",
+      "pubmed:350251",
       "pubmed:36618289",
       "pubmed:36931694",
       "pubmed:37088055",
@@ -47,7 +117,11 @@
       "pubmed:38447300",
       "pubmed:38497924",
       "pubmed:38648661",
-      "pubmed:38741923"
+      "pubmed:38741923",
+      "pubmed:3921078",
+      "pubmed:3950916",
+      "pubmed:7392039",
+      "pubmed:8035421"
     ],
     "generalized_empirical_formula": [
       "C8H15O2.Na"
@@ -110,9 +184,57 @@
     },
     {
       "database": "pubmed",
+      "id": "14971890",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14971890/"
+    },
+    {
+      "database": "pubmed",
+      "id": "15857140",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15857140/"
+    },
+    {
+      "database": "pubmed",
+      "id": "16439117",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16439117/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17417631",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17417631/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17418452",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17418452/"
+    },
+    {
+      "database": "pubmed",
+      "id": "17428028",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17428028/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18222569",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18222569/"
+    },
+    {
+      "database": "pubmed",
       "id": "18248662",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18248662/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18396358",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18396358/"
     },
     {
       "database": "pubmed",
@@ -122,15 +244,243 @@
     },
     {
       "database": "pubmed",
+      "id": "18640843",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18640843/"
+    },
+    {
+      "database": "pubmed",
+      "id": "18789868",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18789868/"
+    },
+    {
+      "database": "pubmed",
+      "id": "1900532",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1900532/"
+    },
+    {
+      "database": "pubmed",
       "id": "19066961",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19066961/"
     },
     {
       "database": "pubmed",
+      "id": "19674817",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19674817/"
+    },
+    {
+      "database": "pubmed",
+      "id": "19795888",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19795888/"
+    },
+    {
+      "database": "pubmed",
       "id": "19892633",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19892633/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20022146",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20022146/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20041718",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20041718/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20116140",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20116140/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20185316",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20185316/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20394379",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20394379/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20558061",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20558061/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20573423",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20573423/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20573424",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20573424/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2067001",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2067001/"
+    },
+    {
+      "database": "pubmed",
+      "id": "20947222",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20947222/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21167624",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21167624/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21195615",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21195615/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21536355",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21536355/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21861463",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21861463/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21861466",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21861466/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21930331",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21930331/"
+    },
+    {
+      "database": "pubmed",
+      "id": "21963116",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21963116/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22082834",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22082834/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22137344",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22137344/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2213838",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2213838/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22236471",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22236471/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22326394",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22326394/"
+    },
+    {
+      "database": "pubmed",
+      "id": "22546207",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22546207/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23085104",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23085104/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23124217",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23124217/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23265873",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23265873/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23571415",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23571415/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23676307",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23676307/"
+    },
+    {
+      "database": "pubmed",
+      "id": "23879329",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23879329/"
+    },
+    {
+      "database": "pubmed",
+      "id": "25062008",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25062008/"
+    },
+    {
+      "database": "pubmed",
+      "id": "2536440",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2536440/"
+    },
+    {
+      "database": "pubmed",
+      "id": "336377",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/336377/"
+    },
+    {
+      "database": "pubmed",
+      "id": "350251",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/350251/"
     },
     {
       "database": "pubmed",
@@ -269,6 +619,30 @@
       "id": "38741923",
       "description": "pubmed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/38741923/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3921078",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3921078/"
+    },
+    {
+      "database": "pubmed",
+      "id": "3950916",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3950916/"
+    },
+    {
+      "database": "pubmed",
+      "id": "7392039",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7392039/"
+    },
+    {
+      "database": "pubmed",
+      "id": "8035421",
+      "description": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8035421/"
     }
   ],
   "obo_synonym": [
@@ -299,6 +673,58 @@
       ]
     },
     {
+      "name": "A-44090",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ABBOTT 44090",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "ABBOTT-44090",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Depacon",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Depakene",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -306,6 +732,97 @@
         {
           "database": null,
           "id": "kegg.compound",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Epilim 200",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Epilim 500",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Epilim chrono 200",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Epilim chrono 300",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Epilim chrono 500",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Epilim chronosphere",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Epilim iv",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
@@ -325,6 +842,123 @@
       ]
     },
     {
+      "name": "Episenta",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "KW-6066N",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Kentilim",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-732626",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "NSC-757376",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Natrii valproas",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Orfiril",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Orlept",
+      "scope": "hasRelatedSynonym",
+      "type": "BRAND NAME",
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Selenica",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "Valproate sodium",
       "scope": "hasRelatedSynonym",
       "type": null,
@@ -338,6 +972,45 @@
       ]
     },
     {
+      "name": "Valproic acid sodium salt (1:1)",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Valproic acid, sodium salt",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Valproic acid, sodium",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
       "name": "sodium 2-propylpentanoate",
       "scope": "hasRelatedSynonym",
       "type": "IUPAC NAME",
@@ -345,6 +1018,19 @@
         {
           "database": null,
           "id": "iupac",
+          "description": null,
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "valproate sodium",
+      "scope": "hasRelatedSynonym",
+      "type": null,
+      "xrefs": [
+        {
+          "database": null,
+          "id": "chembl",
           "description": null,
           "url": null
         }
