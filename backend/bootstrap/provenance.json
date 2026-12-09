@@ -2,7 +2,7 @@
   "generator": "scripts/update_vocabulary.py",
   "nodes": 2346,
   "version": "f29bd5326fba483c48d863b2a07cb207b510d1d25a3c731ff7c59a6e098b0b14",
-  "inputs_sha256": "4297f91b1d364b90b2b05902764f02912decaadf7e59db1cef1ddb4f4e0cc389",
+  "inputs_sha256": "b5fd23c9fe86d6796524fd1fe856e106be4859738067d998c7f71a407a988638",
   "definition_sha256": {
     "backend/info_nodes/__init__.py": "40d4e2142ce1b3f6b7bbd15a90f212899ea63aa79af84ec53984a8e7d24891d3",
     "backend/info_nodes/audit.py": "c2c63adb91a81949c69cd7cfd5d56a16bd5fa4f91d278ba004a998881017be99",
@@ -25,7 +25,7 @@
     "backend/info_nodes/definitions/tissue.py": "2836e20dcc318b630835fa71d49a623ab1b448473e3d5f64ee55428850a6ffb7",
     "backend/info_nodes/graph.py": "a0c9c8dcfd7b589541fe77b93768d9af660d16e677d069011e17bba8c0cdea33",
     "backend/info_nodes/metadata_cache.py": "3d6851aff868656131f05f65dc3ff18c1f336891fb94098c0f852c5d04192f60",
-    "backend/info_nodes/node.py": "2c2c7ad6f7cf98dab648fb09ddd76e39c64b5f9ca8e3dc4ea53ed45169617b5b",
+    "backend/info_nodes/node.py": "decf42a50f2dd666b164b419339d0e9b5d0e48051d01174e0a65a8a5b32947c3",
     "backend/info_nodes/nodes.py": "7470ba80613b9a03d97a3ae32c312236a3db26bdca65bbb13ab679dc054a06dc",
     "backend/info_nodes/policies.py": "ec90716d13b7259d79c35feb20e25de95187ccb0d94d621df52720420b7788b9",
     "backend/info_nodes/units.py": "4036cee31a99beb758bc1087c4f53dae8ba0bf3d7a0a7e3c0652d7c0d8451b88",
