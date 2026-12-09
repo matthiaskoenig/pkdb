@@ -341,7 +341,7 @@ class InfoNode(InfoObject):
         """Get list of children SIds."""
         return [node.sid for node in self.children(all_nodes, force_calculation)]
 
-    def serialize(self, all_nodes: Iterable[InfoNode]) -> dict[str, Any]:  # ty: ignore[invalid-method-override]
+    def serialize(self, all_nodes: Iterable[InfoNode]) -> dict[str, Any]:  # ty: ignore[incompatible-method-override]
         """Serialize to dictionary."""
         into_dict = super().serialize()
         return {

@@ -101,4 +101,4 @@ def install_reference(app: FastAPI) -> None:
         return app.openapi_schema
 
     # FastAPI documents assigning a custom zero-argument OpenAPI callable.
-    app.openapi = researcher_schema  # ty: ignore[invalid-assignment]
+    app.openapi = researcher_schema
