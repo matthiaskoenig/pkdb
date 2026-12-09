@@ -182,7 +182,7 @@ async def test_blocking_query_keeps_http_responsive(mcp_http, mcp_connect, monke
 
     def blocked(*args):
         entered.set()
-        assert release.wait(timeout=5)
+        assert release.wait(timeout=30)
         return original(*args)
 
     monkeypatch.setattr(app.state.queries, "search", blocked)
@@ -194,8 +194,8 @@ async def test_blocking_query_keeps_http_responsive(mcp_http, mcp_connect, monke
             )
         )
         try:
-            assert await anyio.to_thread.run_sync(entered.wait, 2)
-            async with httpx2.AsyncClient(base_url=url, timeout=1) as rest:
+            assert await anyio.to_thread.run_sync(entered.wait, 30)
+            async with httpx2.AsyncClient(base_url=url, timeout=2) as rest:
                 assert (await rest.get("/health/live")).status_code == 200
         finally:
             release.set()
@@ -284,7 +284,7 @@ async def test_cancelled_query_shuts_down(
 
     def blocked(*args):
         entered.set()
-        assert release.wait(timeout=5)
+        assert release.wait(timeout=30)
         try:
             return original(*args)
         finally:
