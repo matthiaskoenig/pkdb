@@ -2,7 +2,7 @@
   "generator": "scripts/update_vocabulary.py",
   "nodes": 2346,
   "version": "f29bd5326fba483c48d863b2a07cb207b510d1d25a3c731ff7c59a6e098b0b14",
-  "inputs_sha256": "b5fd23c9fe86d6796524fd1fe856e106be4859738067d998c7f71a407a988638",
+  "inputs_sha256": "e7809c47d59fc6d6711a2b9ea26e490d7fca01834bb0065c07e24357bc38448a",
   "definition_sha256": {
     "backend/info_nodes/__init__.py": "40d4e2142ce1b3f6b7bbd15a90f212899ea63aa79af84ec53984a8e7d24891d3",
     "backend/info_nodes/audit.py": "c2c63adb91a81949c69cd7cfd5d56a16bd5fa4f91d278ba004a998881017be99",
