@@ -1,0 +1,325 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/NCIT_C8054",
+  "lang": "en",
+  "description": [
+    "A differentiated adenocarcinoma arising from the follicular cells of the thyroid gland.  The nuclear features which characterize the thyroid gland papillary carcinoma are absent.  Radiation exposure is a risk factor and it comprises approximately 10% to 15% of thyroid cancers.  Clinically, it usually presents as a solitary mass in the thyroid gland.  It is generally unifocal and thickly encapsulated and shows invasion of the capsule or the vessels.  Diagnostic procedures include thyroid ultrasound and fine needle biopsy."
+  ],
+  "synonyms": [
+    "CARCINOMA, FOLLICULAR CELL, MALIGNANT",
+    "FTC",
+    "Follicular Adenocarcinoma",
+    "Follicular Cancer of Thyroid Gland",
+    "Follicular Cancer of Thyroid",
+    "Follicular Cancer of the Thyroid Gland",
+    "Follicular Cancer of the Thyroid",
+    "Follicular Carcinoma of Thyroid Gland",
+    "Follicular Carcinoma of Thyroid",
+    "Follicular Carcinoma of the Thyroid Gland",
+    "Follicular Carcinoma of the Thyroid",
+    "Follicular Carcinoma",
+    "Follicular Thyroid Cancer",
+    "Follicular Thyroid Carcinoma",
+    "Follicular Thyroid Gland Carcinoma",
+    "Follicular adenocarcinoma, well differentiated",
+    "Follicular carcinoma, NOS",
+    "Follicular carcinoma, well differentiated",
+    "Follicular thyroid carcinoma",
+    "Thyroid Follicular Carcinoma",
+    "Thyroid Gland Follicular Cancer",
+    "Thyroid Gland Follicular Carcinoma",
+    "Well-Differentiated Follicular Adenocarcinoma",
+    "Well-Differentiated Follicular Carcinoma",
+    "Well-differentiated Follicular Adenocarcinoma",
+    "Well-differentiated Follicular Carcinoma",
+    "follicular thyroid cancer"
+  ],
+  "annotation": {
+    "ALT_DEFINITION": [
+      "A differentiated adenocarcinoma arising from the follicular cells of the thyroid gland. The nuclear features which characterize the thyroid gland papillary carcinoma are absent.",
+      "A malignant neoplasia arising from follicular cells of the thyroid gland.",
+      "Cancer that forms in follicular cells in the thyroid. It grows slowly and is highly treatable."
+    ],
+    "Contributing_Source": [
+      "CDISC",
+      "CTEP",
+      "CTRP",
+      "Cellosaurus",
+      "GDC",
+      "NICHD"
+    ],
+    "Display_Name": [
+      "Thyroid Gland Follicular Carcinoma"
+    ],
+    "ICD-O-3_Code": [
+      "8330/3",
+      "8331/3"
+    ],
+    "Is_Value_For_GDC_Property": [
+      "http://purl.obolibrary.org/obo/NCIT_C176985",
+      "http://purl.obolibrary.org/obo/NCIT_C177621"
+    ],
+    "Legacy Concept Name": [
+      "Follicular_Thyroid_Carcinoma"
+    ],
+    "Maps_To": [
+      "8330/3",
+      "8331/3",
+      "Follicular adenocarcinoma, NOS",
+      "Follicular adenocarcinoma, well differentiated",
+      "Follicular carcinoma, NOS",
+      "Follicular carcinoma, well differentiated"
+    ],
+    "Neoplastic_Status": [
+      "Malignant"
+    ],
+    "Preferred_Name": [
+      "Thyroid Gland Follicular Carcinoma"
+    ],
+    "Semantic_Type": [
+      "Neoplastic Process"
+    ],
+    "UMLS_CUI": [
+      "C0206682"
+    ],
+    "code": [
+      "C8054"
+    ]
+  },
+  "label": "Thyroid Gland Follicular Carcinoma",
+  "ontology_name": "ncit",
+  "ontology_prefix": "NCIT",
+  "ontology_iri": "http://purl.obolibrary.org/obo/ncit.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": true,
+  "is_root": false,
+  "short_form": "NCIT_C8054",
+  "obo_id": "NCIT:C8054",
+  "in_subset": [
+    "NCIT_C102905",
+    "NCIT_C103059",
+    "NCIT_C116977",
+    "NCIT_C118168",
+    "NCIT_C118467",
+    "NCIT_C126659",
+    "NCIT_C157711",
+    "NCIT_C165258",
+    "NCIT_C168655",
+    "NCIT_C168656",
+    "NCIT_C168657",
+    "NCIT_C168658",
+    "NCIT_C168661",
+    "NCIT_C168662",
+    "NCIT_C177537",
+    "NCIT_C61410",
+    "NCIT_C77526",
+    "NCIT_C88025",
+    "NCIT_C90259",
+    "oncotree_slim"
+  ],
+  "obo_definition_citation": null,
+  "obo_xref": null,
+  "obo_synonym": [
+    {
+      "name": "CARCINOMA, FOLLICULAR CELL, MALIGNANT",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "FTC",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular Adenocarcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular Cancer of Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular Cancer of Thyroid",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular Cancer of the Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular Cancer of the Thyroid",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular Carcinoma of Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular Carcinoma of Thyroid",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular Carcinoma of the Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular Carcinoma of the Thyroid",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular Thyroid Cancer",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular Thyroid Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular Thyroid Gland Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular adenocarcinoma, well differentiated",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular carcinoma, NOS",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular carcinoma, well differentiated",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Follicular thyroid carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Thyroid Follicular Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Thyroid Gland Follicular Cancer",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Thyroid Gland Follicular Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Well-Differentiated Follicular Adenocarcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Well-Differentiated Follicular Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Well-differentiated Follicular Adenocarcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Well-differentiated Follicular Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "follicular thyroid cancer",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    }
+  ],
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C8054?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C8054/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C8054/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C8054/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C8054/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C8054/jstree"
+    },
+    "children": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C8054/children"
+    },
+    "descendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C8054/descendants"
+    },
+    "hierarchicalChildren": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C8054/hierarchicalChildren"
+    },
+    "hierarchicalDescendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C8054/hierarchicalDescendants"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C8054/graph"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

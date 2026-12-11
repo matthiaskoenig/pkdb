@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "vocabulary": {
-    "version": "50e79cd075d58c3138524c65d07cf89b62d84d5fe43d36240a769ff27266470d",
+    "version": "8143a75db2c8cdd03f7c3bd3fb289306f1e46b16d0dbfd8ee05f489444479db5",
     "measurements": [
       {
         "name": "ABCB1 genotype",
@@ -2377,6 +2377,12 @@
           "chronic myelogenous leukemia, BCR-ABL1 positive",
           "myeloid leukemia",
           "leukaemia",
+          "papillary thyroid cancer",
+          "follicular thyroid cancer",
+          "Hurthle cell thyroid cancer",
+          "differentiated thyroid cancer",
+          "poorly differentiated thyroid cancer",
+          "thyroid cancer",
           "hepatocellular carcinoma",
           "ovarian cancer",
           "breast cancer",
@@ -6170,6 +6176,54 @@
           "living donor",
           "NR"
         ],
+        "can_negative": false,
+        "time_required": false,
+        "deprecated": false
+      },
+      {
+        "name": "tumor size",
+        "sid": "tumor-size",
+        "dtype": "numeric",
+        "units": [
+          "mm"
+        ],
+        "choices": [],
+        "can_negative": false,
+        "time_required": false,
+        "deprecated": false
+      },
+      {
+        "name": "tumor size change",
+        "sid": "tumor-size-change",
+        "dtype": "numeric",
+        "units": [
+          "dimensionless"
+        ],
+        "choices": [],
+        "can_negative": true,
+        "time_required": false,
+        "deprecated": false
+      },
+      {
+        "name": "tumor size change minimum",
+        "sid": "tumor-size-change-minimum",
+        "dtype": "numeric",
+        "units": [
+          "dimensionless"
+        ],
+        "choices": [],
+        "can_negative": true,
+        "time_required": false,
+        "deprecated": false
+      },
+      {
+        "name": "tumor size tmin",
+        "sid": "tumor-size-tmin",
+        "dtype": "numeric",
+        "units": [
+          "hr"
+        ],
+        "choices": [],
         "can_negative": false,
         "time_required": false,
         "deprecated": false
@@ -12611,6 +12665,13 @@
         "charge": null
       },
       {
+        "name": "thyroglobulin",
+        "sid": "thyroglobulin",
+        "mass": null,
+        "formula": null,
+        "charge": null
+      },
+      {
         "name": "tipranavir",
         "sid": "tipranavir",
         "mass": 602.675,
@@ -13221,5 +13282,5 @@
       "unspecified summary"
     ]
   },
-  "vocabulary_hash": "a76e8a067074029c47ee92b4f2cf64b97efe6991e089b55252294e1b241e6357"
+  "vocabulary_hash": "6bf0d1ee08417467c8f0c2fc7faa78c8ad544692d72fd30afe2ff16c3c50c214"
 }

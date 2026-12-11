@@ -46,6 +46,8 @@ CAN_NEGATIVE = [
     "EHR change fluctuations",
     "weight (change)",
     "weight (change relative)",
+    "tumor size change",
+    "tumor size change minimum",
     "hba1c (change)",
     "inr (change)",
     "inr (change relative)",

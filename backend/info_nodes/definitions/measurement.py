@@ -1332,6 +1332,78 @@ MEASUREMENT_NODES: list[InfoNode] = [
         dtype=DType.BOOLEAN,
         annotations=[(BQB.IS, "snomedct/307224004")],
     ),
+    # tumor response (RECIST)
+    MeasurementType(
+        sid="tumor-size",
+        name="tumor size",
+        label="tumor size (sum of target lesion diameters)",
+        description="Size of the measurable tumor burden as the Response Evaluation Criteria in Solid Tumors "
+        "(RECIST 1.1) define it: the sum of the diameters of the target lesions, i.e. the longest diameter of every "
+        "non-nodal target lesion plus the short axis of every nodal target lesion, measured by CT or MRI. A sum of "
+        "longest diameters by RECIST 1.0 is encoded the same way; state the criteria in the comment. No substance is "
+        "given. For the change from baseline use 'tumor size change'.",
+        parents=["measurement"],
+        dtype=DType.NUMERIC,
+        units=["mm"],
+        annotations=[
+            (BQB.IS, "NCIT:C96631"),
+            (BQB.IS_VERSION_OF, "NCIT:C120284"),
+        ],
+        synonyms=[
+            "sum of diameters",
+            "sum of target lesion diameters",
+            "sum of longest diameters",
+        ],
+    ),
+    MeasurementType(
+        sid="tumor-size-change",
+        name="tumor size change",
+        description="Relative change of the tumor size (the RECIST sum of target lesion diameters) from baseline, "
+        "e.g. -0.3 or -30% for a decrease by 30%. A decrease is negative. For the largest decrease of a subject over "
+        "the treatment use 'tumor size change minimum'. See also 'tumor size'.",
+        parents=["tumor size"],
+        dtype=DType.NUMERIC,
+        units=[DIMENSIONLESS],
+        annotations=[
+            (BQB.IS, "NCIT:C112370"),
+        ],
+        synonyms=["percent change in sum of target lesion diameters"],
+    ),
+    MeasurementType(
+        sid="tumor-size-change-minimum",
+        name="tumor size change minimum",
+        description="Minimum relative change of the tumor size (the RECIST sum of target lesion diameters) from "
+        "baseline over the treatment, i.e. the largest decrease (best percent change, maximum tumor shrinkage) of a "
+        "subject, as plotted in a waterfall plot. Publications often call it the 'maximum percent change'. A decrease "
+        "is negative; a subject whose tumor only grew has a positive value. State the period in the comment. See also "
+        "'tumor size change'.",
+        parents=["tumor size change"],
+        dtype=DType.NUMERIC,
+        units=[DIMENSIONLESS],
+        annotations=[
+            (BQB.IS_VERSION_OF, "NCIT:C112370"),
+        ],
+        synonyms=[
+            "maximum tumor shrinkage",
+            "best percent change in tumor size",
+            "maximum percent change in tumor size",
+        ],
+    ),
+    MeasurementType(
+        sid="tumor-size-tmin",
+        name="tumor size tmin",
+        label="time to the tumor size nadir",
+        description="Time from the start of the treatment to the nadir of the tumor size (the RECIST sum of target "
+        "lesion diameters) of a subject, i.e. to its 'tumor size change minimum'.",
+        parents=["tumor size"],
+        dtype=DType.NUMERIC,
+        units=TIME_UNITS,
+        synonyms=[
+            "time to nadir",
+            "time to tumor size nadir",
+            "time to maximum tumor shrinkage",
+        ],
+    ),
     # hepatic function classification
     MeasurementType(
         sid="child-pugh-score",

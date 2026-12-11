@@ -1,0 +1,122 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/DOID_8161",
+  "lang": "en",
+  "description": [
+    "OMIM mapping confirmed by DO. [LS].",
+    "A thyroid gland follicular carcinoma that is characterized by the presence of large cells with eosinophilic granular cytoplasm and pleomorphic nuclei with prominent, eosinophilic nucleoli."
+  ],
+  "synonyms": [
+    "Oncocytic (Hurthle-cell) carcinoma",
+    "Thyroid Gland Oncocytic Carcinoma",
+    "thyroid gland Hurthle cell carcinoma"
+  ],
+  "annotation": {
+    "database_cross_reference": [
+      "ICDO:8290/3",
+      "MESH:C536913",
+      "MIM:607464",
+      "NCI:C4946",
+      "SNOMEDCT_US_2025_09_01:423158009",
+      "UMLS_CUI:C0749424"
+    ],
+    "has_obo_namespace": [
+      "disease_ontology"
+    ],
+    "id": [
+      "DOID:8161"
+    ]
+  },
+  "label": "oncocytic carcinoma of the thyroid",
+  "ontology_name": "doid",
+  "ontology_prefix": "DOID",
+  "ontology_iri": "http://purl.obolibrary.org/obo/doid/translations/doid-international.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": false,
+  "is_root": false,
+  "short_form": "DOID_8161",
+  "obo_id": "DOID:8161",
+  "in_subset": [
+    "DO_cancer_slim",
+    "NCIthesaurus"
+  ],
+  "obo_definition_citation": [
+    {
+      "definition": "A thyroid gland follicular carcinoma that is characterized by the presence of large cells with eosinophilic granular cytoplasm and pleomorphic nuclei with prominent, eosinophilic nucleoli.",
+      "oboXrefs": [
+        {
+          "database": "url",
+          "id": "https",
+          "description": null,
+          "url": null
+        }
+      ]
+    }
+  ],
+  "obo_xref": [
+    {
+      "database": "ICDO",
+      "id": "8290/3",
+      "description": null,
+      "url": null
+    },
+    {
+      "database": "MESH",
+      "id": "C536913",
+      "description": null,
+      "url": "http://id.nlm.nih.gov/mesh/C536913"
+    },
+    {
+      "database": "MIM",
+      "id": "607464",
+      "description": null,
+      "url": "https://omim.org/MIM:607464"
+    },
+    {
+      "database": "NCI",
+      "id": "C4946",
+      "description": null,
+      "url": "http://purl.obolibrary.org/obo/NCIT_C4946"
+    },
+    {
+      "database": "SNOMEDCT_US_2025_09_01",
+      "id": "423158009",
+      "description": null,
+      "url": "http://purl.bioontology.org/ontology/SNOMEDCT/423158009"
+    },
+    {
+      "database": "UMLS_CUI",
+      "id": "C0749424",
+      "description": null,
+      "url": "https://uts.nlm.nih.gov/uts/umls/concept/C0749424"
+    }
+  ],
+  "obo_synonym": null,
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_8161?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_8161/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_8161/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_8161/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_8161/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_8161/jstree"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_8161/graph"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

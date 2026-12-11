@@ -1,0 +1,190 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/NCIT_C7510",
+  "lang": "en",
+  "description": [
+    "A primary or metastatic malignant neoplasm affecting the thyroid gland."
+  ],
+  "synonyms": [
+    "Malignant Neoplasm of Thyroid Gland",
+    "Malignant Neoplasm of Thyroid",
+    "Malignant Neoplasm of the Thyroid Gland",
+    "Malignant Neoplasm of the Thyroid",
+    "Malignant Thyroid Gland Neoplasm",
+    "Malignant Thyroid Gland Tumor",
+    "Malignant Thyroid Neoplasm",
+    "Malignant Thyroid Tumor",
+    "Malignant Tumor of Thyroid Gland",
+    "Malignant Tumor of Thyroid",
+    "Malignant Tumor of the Thyroid Gland",
+    "Malignant Tumor of the Thyroid",
+    "Malignant neoplasm of thyroid gland"
+  ],
+  "annotation": {
+    "Contributing_Source": [
+      "CPTAC",
+      "mCode"
+    ],
+    "Legacy Concept Name": [
+      "Malignant_Thyroid_Neoplasm"
+    ],
+    "Maps_To": [
+      "Malignant neoplasm of thyroid gland"
+    ],
+    "Neoplastic_Status": [
+      "Malignant"
+    ],
+    "Preferred_Name": [
+      "Malignant Thyroid Gland Neoplasm"
+    ],
+    "Semantic_Type": [
+      "Neoplastic Process"
+    ],
+    "UMLS_CUI": [
+      "C0007115"
+    ],
+    "code": [
+      "C7510"
+    ]
+  },
+  "label": "Malignant Thyroid Gland Neoplasm",
+  "ontology_name": "ncit",
+  "ontology_prefix": "NCIT",
+  "ontology_iri": "http://purl.obolibrary.org/obo/ncit.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": true,
+  "is_root": false,
+  "short_form": "NCIT_C7510",
+  "obo_id": "NCIT:C7510",
+  "in_subset": [
+    "NCIT_C156952",
+    "NCIT_C156966",
+    "NCIT_C158520",
+    "NCIT_C193006",
+    "NCIT_C193178",
+    "NCIT_C193231",
+    "NCIT_C193248",
+    "NCIT_C193249"
+  ],
+  "obo_definition_citation": null,
+  "obo_xref": null,
+  "obo_synonym": [
+    {
+      "name": "Malignant Neoplasm of Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Malignant Neoplasm of Thyroid",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Malignant Neoplasm of the Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Malignant Neoplasm of the Thyroid",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Malignant Thyroid Gland Neoplasm",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Malignant Thyroid Gland Tumor",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Malignant Thyroid Neoplasm",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Malignant Thyroid Tumor",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Malignant Tumor of Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Malignant Tumor of Thyroid",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Malignant Tumor of the Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Malignant Tumor of the Thyroid",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Malignant neoplasm of thyroid gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    }
+  ],
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C7510?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C7510/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C7510/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C7510/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C7510/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C7510/jstree"
+    },
+    "children": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C7510/children"
+    },
+    "descendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C7510/descendants"
+    },
+    "hierarchicalChildren": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C7510/hierarchicalChildren"
+    },
+    "hierarchicalDescendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C7510/hierarchicalDescendants"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C7510/graph"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

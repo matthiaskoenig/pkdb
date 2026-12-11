@@ -1,0 +1,146 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/DOID_3962",
+  "lang": "en",
+  "description": [
+    "OMIM mapping confirmed by DO. [SN].",
+    "A differentiated thyroid gland carcinoma that has_material_basis_in follicular cells."
+  ],
+  "synonyms": [
+    "Follicular adenocarcinoma",
+    "Follicular adenocarcinoma, well differentiated",
+    "Follicular carcinoma",
+    "Thyroid adenocarcinoma",
+    "thyroid gland follicular carcinoma"
+  ],
+  "annotation": {
+    "database_cross_reference": [
+      "ICD11:2D10.0",
+      "ICDO:8330/3",
+      "MESH:D018263",
+      "MIM:188470",
+      "NCI:C8054",
+      "SNOMEDCT_US_2025_09_01:255028004",
+      "UMLS_CUI:C0206682"
+    ],
+    "has_obo_namespace": [
+      "disease_ontology"
+    ],
+    "id": [
+      "DOID:3962"
+    ]
+  },
+  "label": "follicular thyroid carcinoma",
+  "ontology_name": "doid",
+  "ontology_prefix": "DOID",
+  "ontology_iri": "http://purl.obolibrary.org/obo/doid/translations/doid-international.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": true,
+  "is_root": false,
+  "short_form": "DOID_3962",
+  "obo_id": "DOID:3962",
+  "in_subset": [
+    "DO_cancer_slim",
+    "NCIthesaurus"
+  ],
+  "obo_definition_citation": [
+    {
+      "definition": "A differentiated thyroid gland carcinoma that has_material_basis_in follicular cells.",
+      "oboXrefs": [
+        {
+          "database": "url",
+          "id": "http",
+          "description": null,
+          "url": null
+        }
+      ]
+    }
+  ],
+  "obo_xref": [
+    {
+      "database": "ICD11",
+      "id": "2D10.0",
+      "description": null,
+      "url": null
+    },
+    {
+      "database": "ICDO",
+      "id": "8330/3",
+      "description": null,
+      "url": null
+    },
+    {
+      "database": "MESH",
+      "id": "D018263",
+      "description": null,
+      "url": "http://id.nlm.nih.gov/mesh/D018263"
+    },
+    {
+      "database": "MIM",
+      "id": "188470",
+      "description": null,
+      "url": "https://omim.org/MIM:188470"
+    },
+    {
+      "database": "NCI",
+      "id": "C8054",
+      "description": null,
+      "url": "http://purl.obolibrary.org/obo/NCIT_C8054"
+    },
+    {
+      "database": "SNOMEDCT_US_2025_09_01",
+      "id": "255028004",
+      "description": null,
+      "url": "http://purl.bioontology.org/ontology/SNOMEDCT/255028004"
+    },
+    {
+      "database": "UMLS_CUI",
+      "id": "C0206682",
+      "description": null,
+      "url": "https://uts.nlm.nih.gov/uts/umls/concept/C0206682"
+    }
+  ],
+  "obo_synonym": null,
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3962?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3962/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3962/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3962/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3962/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3962/jstree"
+    },
+    "children": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3962/children"
+    },
+    "descendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3962/descendants"
+    },
+    "hierarchicalChildren": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3962/hierarchicalChildren"
+    },
+    "hierarchicalDescendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3962/hierarchicalDescendants"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3962/graph"
+    },
+    "derives_from": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3962/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0001000"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

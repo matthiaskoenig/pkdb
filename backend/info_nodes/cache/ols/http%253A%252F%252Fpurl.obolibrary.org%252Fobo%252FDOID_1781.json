@@ -1,0 +1,175 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/DOID_1781",
+  "lang": "en",
+  "description": [
+    "An endocrine gland cancer located in the thyroid gland located in the neck below the thyroid cartilage."
+  ],
+  "synonyms": [
+    "Thyroid gland neoplasm",
+    "malignant neoplasm of thyroid gland",
+    "malignant tumour of thyroid gland",
+    "neoplasm of thyroid gland",
+    "thyroid gland cancer",
+    "thyroid neoplasm"
+  ],
+  "annotation": {
+    "database_cross_reference": [
+      "ICD10CM:C73",
+      "ICD9CM:193",
+      "KEGG:05216",
+      "MESH:D013964",
+      "NCI:C3414",
+      "NCI:C7510",
+      "SNOMEDCT_US_2025_09_01:127018007",
+      "SNOMEDCT_US_2025_09_01:94098005",
+      "UMLS_CUI:C0007115",
+      "UMLS_CUI:C0040136"
+    ],
+    "has_alternative_id": [
+      "DOID:10008"
+    ],
+    "has_obo_namespace": [
+      "disease_ontology"
+    ],
+    "id": [
+      "DOID:1781"
+    ]
+  },
+  "label": "thyroid cancer",
+  "ontology_name": "doid",
+  "ontology_prefix": "DOID",
+  "ontology_iri": "http://purl.obolibrary.org/obo/doid/translations/doid-international.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": true,
+  "is_root": false,
+  "short_form": "DOID_1781",
+  "obo_id": "DOID:1781",
+  "in_subset": [
+    "DO_CFDE_slim",
+    "DO_cancer_slim",
+    "NCIthesaurus",
+    "TopNodes_DOcancerslim"
+  ],
+  "obo_definition_citation": [
+    {
+      "definition": "An endocrine gland cancer located in the thyroid gland located in the neck below the thyroid cartilage.",
+      "oboXrefs": [
+        {
+          "database": "url",
+          "id": "http",
+          "description": null,
+          "url": null
+        },
+        {
+          "database": "url",
+          "id": "https",
+          "description": null,
+          "url": null
+        }
+      ]
+    }
+  ],
+  "obo_xref": [
+    {
+      "database": "ICD10CM",
+      "id": "C73",
+      "description": null,
+      "url": "https://www.icd10data.com/search?s=C73"
+    },
+    {
+      "database": "ICD9CM",
+      "id": "193",
+      "description": null,
+      "url": "http://icd9cm.chrisendres.com/index.php?action=search&srchtext=193"
+    },
+    {
+      "database": "KEGG",
+      "id": "05216",
+      "description": null,
+      "url": null
+    },
+    {
+      "database": "MESH",
+      "id": "D013964",
+      "description": null,
+      "url": "http://id.nlm.nih.gov/mesh/D013964"
+    },
+    {
+      "database": "NCI",
+      "id": "C3414",
+      "description": null,
+      "url": "http://purl.obolibrary.org/obo/NCIT_C3414"
+    },
+    {
+      "database": "NCI",
+      "id": "C7510",
+      "description": null,
+      "url": "http://purl.obolibrary.org/obo/NCIT_C7510"
+    },
+    {
+      "database": "SNOMEDCT_US_2025_09_01",
+      "id": "127018007",
+      "description": null,
+      "url": "http://purl.bioontology.org/ontology/SNOMEDCT/127018007"
+    },
+    {
+      "database": "SNOMEDCT_US_2025_09_01",
+      "id": "94098005",
+      "description": null,
+      "url": "http://purl.bioontology.org/ontology/SNOMEDCT/94098005"
+    },
+    {
+      "database": "UMLS_CUI",
+      "id": "C0007115",
+      "description": null,
+      "url": "https://uts.nlm.nih.gov/uts/umls/concept/C0007115"
+    },
+    {
+      "database": "UMLS_CUI",
+      "id": "C0040136",
+      "description": null,
+      "url": "https://uts.nlm.nih.gov/uts/umls/concept/C0040136"
+    }
+  ],
+  "obo_synonym": null,
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1781?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1781/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1781/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1781/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1781/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1781/jstree"
+    },
+    "children": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1781/children"
+    },
+    "descendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1781/descendants"
+    },
+    "hierarchicalChildren": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1781/hierarchicalChildren"
+    },
+    "hierarchicalDescendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1781/hierarchicalDescendants"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1781/graph"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}
