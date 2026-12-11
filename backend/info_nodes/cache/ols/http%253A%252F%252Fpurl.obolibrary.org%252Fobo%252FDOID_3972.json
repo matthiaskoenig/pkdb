@@ -1,0 +1,125 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/DOID_3972",
+  "lang": "en",
+  "description": [
+    "A thyroid gland carcinoma characterized by intermediate follicular cell differentiation and either high mitotic activity or tumor necrosis."
+  ],
+  "synonyms": [
+    "insular carcinoma",
+    "poorly differentiated carcinoma of thyroid gland",
+    "poorly differentiated thyroid gland carcinoma",
+    "PDTC"
+  ],
+  "annotation": {
+    "database_cross_reference": [
+      "ICDO:8337/3",
+      "NCI:C6040",
+      "SNOMEDCT_US_2025_09_01:128673009",
+      "UMLS_CUI:C1266050"
+    ],
+    "has exact match": [
+      "ICDO:8337/3",
+      "NCI:C6040",
+      "UMLS_CUI:C1266050"
+    ],
+    "has_obo_namespace": [
+      "disease_ontology"
+    ],
+    "id": [
+      "DOID:3972"
+    ]
+  },
+  "label": "poorly differentiated thyroid carcinoma",
+  "ontology_name": "doid",
+  "ontology_prefix": "DOID",
+  "ontology_iri": "http://purl.obolibrary.org/obo/doid/translations/doid-international.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": false,
+  "is_root": false,
+  "short_form": "DOID_3972",
+  "obo_id": "DOID:3972",
+  "in_subset": [
+    "NCIthesaurus"
+  ],
+  "obo_definition_citation": [
+    {
+      "definition": "A thyroid gland carcinoma characterized by intermediate follicular cell differentiation and either high mitotic activity or tumor necrosis.",
+      "oboXrefs": [
+        {
+          "database": "url",
+          "id": "https",
+          "description": null,
+          "url": null
+        },
+        {
+          "database": "url",
+          "id": "https",
+          "description": null,
+          "url": null
+        }
+      ]
+    }
+  ],
+  "obo_xref": [
+    {
+      "database": "ICDO",
+      "id": "8337/3",
+      "description": null,
+      "url": null
+    },
+    {
+      "database": "NCI",
+      "id": "C6040",
+      "description": null,
+      "url": "http://purl.obolibrary.org/obo/NCIT_C6040"
+    },
+    {
+      "database": "SNOMEDCT_US_2025_09_01",
+      "id": "128673009",
+      "description": null,
+      "url": "http://purl.bioontology.org/ontology/SNOMEDCT/128673009"
+    },
+    {
+      "database": "UMLS_CUI",
+      "id": "C1266050",
+      "description": null,
+      "url": "https://uts.nlm.nih.gov/uts/umls/concept/C1266050"
+    }
+  ],
+  "obo_synonym": [
+    {
+      "name": "PDTC",
+      "scope": "hasExactSynonym",
+      "type": "acronym",
+      "xrefs": []
+    }
+  ],
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3972?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3972/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3972/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3972/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3972/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3972/jstree"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3972/graph"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,148 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/NCIT_C2304",
+  "lang": "en",
+  "description": [
+    "Thyroglobulin (2768 aa, ~305 kDa) is encoded by the human TG gene. This protein is involved in thyroid hormone synthesis."
+  ],
+  "synonyms": [
+    "TG",
+    "THYROGLOBULIN",
+    "Tg",
+    "Thyroglobulin",
+    "Thyroid Thyroglobulin",
+    "thyroglobulin"
+  ],
+  "annotation": {
+    "ALT_DEFINITION": [
+      "An antigen encoded by the TG gene that regulates thyroid hormone synthesis. It can be considered as an autoantigen and is commonly associated with autoimmune thyroid diseases.",
+      "The form that thyroid hormone takes when stored in the cells of the thyroid. If the thyroid has been removed, thyroglobulin should not show up on a blood test. Doctors measure thyroglobulin level in blood to detect thyroid cancer cells that remain in the body after treatment."
+    ],
+    "Contributing_Source": [
+      "CDISC",
+      "CTRP"
+    ],
+    "DesignNote": [
+      "Thyroglobulin is the precursor for both the free and iodinated forms of thyroxine (T4) and triiodothyronine (T3)."
+    ],
+    "Display_Name": [
+      "Thyroglobulin"
+    ],
+    "Legacy Concept Name": [
+      "Thyroglobulin"
+    ],
+    "OMIM_Number": [
+      "188450"
+    ],
+    "Preferred_Name": [
+      "Thyroglobulin"
+    ],
+    "Semantic_Type": [
+      "Amino Acid, Peptide, or Protein",
+      "Hormone"
+    ],
+    "Swiss_Prot": [
+      "P01266"
+    ],
+    "UMLS_CUI": [
+      "C0040123"
+    ],
+    "code": [
+      "C2304"
+    ]
+  },
+  "label": "Thyroglobulin",
+  "ontology_name": "ncit",
+  "ontology_prefix": "NCIT",
+  "ontology_iri": "http://purl.obolibrary.org/obo/ncit.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": false,
+  "is_root": false,
+  "short_form": "NCIT_C2304",
+  "obo_id": "NCIT:C2304",
+  "in_subset": [
+    "NCIT_C116977",
+    "NCIT_C118168",
+    "NCIT_C142799",
+    "NCIT_C142800",
+    "NCIT_C181169",
+    "NCIT_C61410",
+    "NCIT_C66830"
+  ],
+  "obo_definition_citation": null,
+  "obo_xref": null,
+  "obo_synonym": [
+    {
+      "name": "TG",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "THYROGLOBULIN",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Tg",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Thyroglobulin",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Thyroid Thyroglobulin",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "thyroglobulin",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    }
+  ],
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C2304?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C2304/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C2304/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C2304/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C2304/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C2304/jstree"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C2304/graph"
+    },
+    "Gene_Product_Is_Element_In_Pathway": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C2304/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_R131"
+    },
+    "Gene_Product_Expressed_In_Tissue": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C2304/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_R49"
+    },
+    "Gene_Product_Encoded_By_Gene": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C2304/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_R54"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,254 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/NCIT_C4035",
+  "lang": "en",
+  "description": [
+    "A differentiated adenocarcinoma arising from the follicular cells of the thyroid gland.  Radiation exposure is a risk factor and it is the most common malignant thyroid lesion, comprising 75% to 80% of all thyroid cancers in iodine sufficient countries.  Diagnostic procedures include thyroid ultrasound and fine needle biopsy.  Microscopically, the diagnosis is based on the distinct characteristics of the malignant cells, which include enlargement, oval shape, elongation, and overlapping of the nuclei.  The nuclei also display clearing or have a ground glass appearance."
+  ],
+  "synonyms": [
+    "PTC",
+    "Papillary Cancer of Thyroid Gland",
+    "Papillary Cancer of Thyroid",
+    "Papillary Cancer of the Thyroid Gland",
+    "Papillary Cancer of the Thyroid",
+    "Papillary Carcinoma of Thyroid Gland",
+    "Papillary Carcinoma of Thyroid",
+    "Papillary Carcinoma of the Thyroid Gland",
+    "Papillary Carcinoma of the Thyroid",
+    "Papillary Thyroid Cancer",
+    "Papillary Thyroid Carcinoma",
+    "Papillary Thyroid Carcinoma, NOS",
+    "Papillary Thyroid Gland Carcinoma",
+    "Papillary carcinoma of thyroid",
+    "Papillary thyroid carcinoma",
+    "Thyroid Gland Papillary Cancer",
+    "Thyroid Gland Papillary Carcinoma",
+    "Thyroid Papillary Carcinoma",
+    "papillary thyroid cancer"
+  ],
+  "annotation": {
+    "ALT_DEFINITION": [
+      "A differentiated adenocarcinoma arising from the follicular cells of the thyroid gland. The diagnosis is based on the distinct characteristics of the malignant cells, which include enlargement, oval shape, elongation, and overlapping of the nuclei. The nuclei also display clearing or have a ground glass appearance.",
+      "Cancer that forms in follicular cells in the thyroid and grows in small finger-like shapes. It grows slowly, is more common in women than in men, and often occurs before age 45. It is the most common type of thyroid cancer."
+    ],
+    "Contributing_Source": [
+      "CPTAC",
+      "CTEP",
+      "CTRP",
+      "Cellosaurus",
+      "GDC",
+      "NICHD"
+    ],
+    "Display_Name": [
+      "Thyroid Gland Papillary Carcinoma"
+    ],
+    "Is_Value_For_GDC_Property": [
+      "http://purl.obolibrary.org/obo/NCIT_C176985",
+      "http://purl.obolibrary.org/obo/NCIT_C177621"
+    ],
+    "Legacy Concept Name": [
+      "Papillary_Thyroid_Carcinoma"
+    ],
+    "Maps_To": [
+      "8260/3",
+      "Papillary carcinoma of thyroid"
+    ],
+    "Neoplastic_Status": [
+      "Malignant"
+    ],
+    "Preferred_Name": [
+      "Thyroid Gland Papillary Carcinoma"
+    ],
+    "Semantic_Type": [
+      "Neoplastic Process"
+    ],
+    "UMLS_CUI": [
+      "C3149311"
+    ],
+    "code": [
+      "C4035"
+    ]
+  },
+  "label": "Thyroid Gland Papillary Carcinoma",
+  "ontology_name": "ncit",
+  "ontology_prefix": "NCIT",
+  "ontology_iri": "http://purl.obolibrary.org/obo/ncit.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": true,
+  "is_root": false,
+  "short_form": "NCIT_C4035",
+  "obo_id": "NCIT:C4035",
+  "in_subset": [
+    "NCIT_C102905",
+    "NCIT_C103059",
+    "NCIT_C116977",
+    "NCIT_C118168",
+    "NCIT_C118467",
+    "NCIT_C126659",
+    "NCIT_C156952",
+    "NCIT_C156953",
+    "NCIT_C157533",
+    "NCIT_C157711",
+    "NCIT_C165258",
+    "NCIT_C177537",
+    "NCIT_C90259",
+    "oncotree_slim"
+  ],
+  "obo_definition_citation": null,
+  "obo_xref": null,
+  "obo_synonym": [
+    {
+      "name": "PTC",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary Cancer of Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary Cancer of Thyroid",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary Cancer of the Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary Cancer of the Thyroid",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary Carcinoma of Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary Carcinoma of Thyroid",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary Carcinoma of the Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary Carcinoma of the Thyroid",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary Thyroid Cancer",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary Thyroid Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary Thyroid Carcinoma, NOS",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary Thyroid Gland Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary carcinoma of thyroid",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Papillary thyroid carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Thyroid Gland Papillary Cancer",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Thyroid Gland Papillary Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Thyroid Papillary Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "papillary thyroid cancer",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    }
+  ],
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C4035?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C4035/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C4035/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C4035/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C4035/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C4035/jstree"
+    },
+    "children": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C4035/children"
+    },
+    "descendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C4035/descendants"
+    },
+    "hierarchicalChildren": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C4035/hierarchicalChildren"
+    },
+    "hierarchicalDescendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C4035/hierarchicalDescendants"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C4035/graph"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

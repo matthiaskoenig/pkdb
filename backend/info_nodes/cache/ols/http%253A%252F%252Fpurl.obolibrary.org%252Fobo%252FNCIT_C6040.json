@@ -1,0 +1,180 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/NCIT_C6040",
+  "lang": "en",
+  "description": [
+    "A follicular-derived thyroid gland carcinoma that is histologically poorly differentiated and has high-grade features."
+  ],
+  "synonyms": [
+    "Insular Carcinoma",
+    "Insular carcinoma",
+    "PDTC",
+    "Poorly Differentiated Carcinoma of Thyroid Gland",
+    "Poorly Differentiated Carcinoma of the Thyroid Gland",
+    "Poorly Differentiated Thyroid Carcinoma",
+    "Poorly Differentiated Thyroid Gland Cancer",
+    "Poorly Differentiated Thyroid Gland Carcinoma",
+    "Thyroid Gland Poorly Differentiated Carcinoma"
+  ],
+  "annotation": {
+    "Contributing_Source": [
+      "CTRP",
+      "Cellosaurus",
+      "GDC"
+    ],
+    "Display_Name": [
+      "Poorly Differentiated Thyroid Gland Carcinoma"
+    ],
+    "ICD-O-3_Code": [
+      "8337/3"
+    ],
+    "Is_Value_For_GDC_Property": [
+      "http://purl.obolibrary.org/obo/NCIT_C176985",
+      "http://purl.obolibrary.org/obo/NCIT_C177621"
+    ],
+    "Legacy Concept Name": [
+      "Poorly_Differentiated_Thyroid_Carcinoma"
+    ],
+    "Maps_To": [
+      "8337/3",
+      "Insular carcinoma",
+      "Poorly differentiated thyroid carcinoma"
+    ],
+    "Neoplastic_Status": [
+      "Malignant"
+    ],
+    "Preferred_Name": [
+      "Poorly Differentiated Thyroid Gland Carcinoma"
+    ],
+    "Semantic_Type": [
+      "Neoplastic Process"
+    ],
+    "UMLS_CUI": [
+      "C1266050"
+    ],
+    "code": [
+      "C6040"
+    ]
+  },
+  "label": "Poorly Differentiated Thyroid Gland Carcinoma",
+  "ontology_name": "ncit",
+  "ontology_prefix": "NCIT",
+  "ontology_iri": "http://purl.obolibrary.org/obo/ncit.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": true,
+  "is_root": false,
+  "short_form": "NCIT_C6040",
+  "obo_id": "NCIT:C6040",
+  "in_subset": [
+    "NCIT_C116977",
+    "NCIT_C118168",
+    "NCIT_C126659",
+    "NCIT_C157711",
+    "NCIT_C165258",
+    "NCIT_C168655",
+    "NCIT_C168656",
+    "NCIT_C168657",
+    "NCIT_C168658",
+    "NCIT_C168661",
+    "NCIT_C168662",
+    "NCIT_C177537",
+    "oncotree_slim"
+  ],
+  "obo_definition_citation": null,
+  "obo_xref": null,
+  "obo_synonym": [
+    {
+      "name": "Insular Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Insular carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "PDTC",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Poorly Differentiated Carcinoma of Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Poorly Differentiated Carcinoma of the Thyroid Gland",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Poorly Differentiated Thyroid Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Poorly Differentiated Thyroid Gland Cancer",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Poorly Differentiated Thyroid Gland Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    },
+    {
+      "name": "Thyroid Gland Poorly Differentiated Carcinoma",
+      "scope": "hasExactSynonym",
+      "type": null,
+      "xrefs": []
+    }
+  ],
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C6040?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C6040/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C6040/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C6040/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C6040/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C6040/jstree"
+    },
+    "children": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C6040/children"
+    },
+    "descendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C6040/descendants"
+    },
+    "hierarchicalChildren": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C6040/hierarchicalChildren"
+    },
+    "hierarchicalDescendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C6040/hierarchicalDescendants"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/ncit/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C6040/graph"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

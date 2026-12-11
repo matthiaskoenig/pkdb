@@ -1435,7 +1435,7 @@
       "fetched_at": 1796637350.8979993
     },
     "identifiers_registry.json": {
-      "fetched_at": 1796632782.2536993
+      "fetched_at": 1796975963.6134858
     },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FBTO_0000089.json": {
       "fetched_at": 1796638008.288478
@@ -3195,6 +3195,9 @@
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1724.json": {
       "fetched_at": 1796632790.1691585
     },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1781.json": {
+      "fetched_at": 1796976420.2388163
+    },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_1793.json": {
       "fetched_at": 1796632799.1217234
     },
@@ -3258,6 +3261,15 @@
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3454.json": {
       "fetched_at": 1796632797.8855195
     },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3962.json": {
+      "fetched_at": 1796976420.425309
+    },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3969.json": {
+      "fetched_at": 1796976420.3510997
+    },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3972.json": {
+      "fetched_at": 1796976420.5881243
+    },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_4.json": {
       "fetched_at": 1796632787.633799
     },
@@ -3317,6 +3329,9 @@
     },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_7998.json": {
       "fetched_at": 1796632789.9344597
+    },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_8161.json": {
+      "fetched_at": 1796976420.516198
     },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_850.json": {
       "fetched_at": 1796632799.5588999
@@ -3516,6 +3531,9 @@
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C112043.json": {
       "fetched_at": 1796634730.0327463
     },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C112370.json": {
+      "fetched_at": 1796975964.404112
+    },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C113245.json": {
       "fetched_at": 1796633229.2892988
     },
@@ -3572,6 +3590,9 @@
     },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C119248.json": {
       "fetched_at": 1796632805.812201
+    },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C120284.json": {
+      "fetched_at": 1796975964.3687196
     },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C120460.json": {
       "fetched_at": 1796632802.6976337
@@ -4050,6 +4071,9 @@
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C2297.json": {
       "fetched_at": 1796633459.81583
     },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C2304.json": {
+      "fetched_at": 1796975996.1350136
+    },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C237.json": {
       "fetched_at": 1796636099.501156
     },
@@ -4521,6 +4545,9 @@
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C399.json": {
       "fetched_at": 1796633194.9773824
     },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C4035.json": {
+      "fetched_at": 1796976420.3903363
+    },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C406.json": {
       "fetched_at": 1796635485.812307
     },
@@ -4692,6 +4719,9 @@
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C494.json": {
       "fetched_at": 1796633364.0983012
     },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C4946.json": {
+      "fetched_at": 1796976420.5505238
+    },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C49678.json": {
       "fetched_at": 1796632805.25288
     },
@@ -4751,6 +4781,9 @@
     },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C576.json": {
       "fetched_at": 1796633228.7791014
+    },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C6040.json": {
+      "fetched_at": 1796976420.62263
     },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C605.json": {
       "fetched_at": 1796636022.5634701
@@ -5067,6 +5100,9 @@
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C71258.json": {
       "fetched_at": 1796632786.7968302
     },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C7153.json": {
+      "fetched_at": 1796976420.3128273
+    },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C716.json": {
       "fetched_at": 1796636374.5264683
     },
@@ -5148,6 +5184,9 @@
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C75081.json": {
       "fetched_at": 1796633561.0013533
     },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C7510.json": {
+      "fetched_at": 1796976420.273291
+    },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C753.json": {
       "fetched_at": 1796632811.400271
     },
@@ -5222,6 +5261,9 @@
     },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C80248.json": {
       "fetched_at": 1796632802.8729682
+    },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C8054.json": {
+      "fetched_at": 1796976420.4754245
     },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C80566.json": {
       "fetched_at": 1796634696.560173
@@ -5438,6 +5480,9 @@
     },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C96539.json": {
       "fetched_at": 1796636136.6687338
+    },
+    "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C96631.json": {
+      "fetched_at": 1796975964.330173
     },
     "ols/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FNCIT_C97036.json": {
       "fetched_at": 1791968598.311933
@@ -7204,7 +7249,7 @@
       "fetched_at": 1796637707.053373
     },
     "unichem_sources.json": {
-      "fetched_at": 1796632841.8289323
+      "fetched_at": 1796975995.1841564
     }
   },
   "failures": {},

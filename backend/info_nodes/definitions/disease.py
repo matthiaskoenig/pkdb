@@ -437,6 +437,89 @@ DISEASE_NODES: list[InfoNode] = [
             (BQB.IS, "NCIT:C26800"),
         ],
     ),
+    Choice(
+        sid="thyroid-cancer",
+        name="thyroid cancer",
+        description="An endocrine gland cancer located in the thyroid gland. A primary or metastatic malignant "
+        "neoplasm affecting the thyroid gland. Use 'differentiated thyroid cancer' or one of its histological types "
+        "where the study reports them.",
+        parents=["thyroid-disease", "cancer"],
+        annotations=[
+            (BQB.IS, "DOID:1781"),
+            (BQB.IS, "NCIT:C7510"),
+        ],
+        synonyms=["thyroid gland cancer"],
+    ),
+    Choice(
+        sid="differentiated-thyroid-cancer",
+        name="differentiated thyroid cancer",
+        label="differentiated thyroid cancer (DTC)",
+        description="An adenocarcinoma that arises from the thyroid gland and shows extensive evidence of "
+        "follicular cell differentiation. Its histological types are 'papillary thyroid cancer', "
+        "'follicular thyroid cancer' and 'Hurthle cell thyroid cancer'. Trials of radioiodine-refractory "
+        "differentiated thyroid cancer (e.g. SELECT of lenvatinib) include 'poorly differentiated thyroid cancer' "
+        "as well.",
+        parents=["thyroid-cancer"],
+        annotations=[
+            (BQB.IS, "NCIT:C7153"),
+        ],
+        synonyms=["DTC", "differentiated thyroid carcinoma"],
+    ),
+    Choice(
+        sid="papillary-thyroid-cancer",
+        name="papillary thyroid cancer",
+        label="papillary thyroid cancer (PTC)",
+        description="A differentiated adenocarcinoma arising from the follicular cells of the thyroid gland, "
+        "diagnosed by the characteristic nuclear features of its malignant cells. The most common type of "
+        "thyroid cancer.",
+        parents=["differentiated-thyroid-cancer"],
+        annotations=[
+            (BQB.IS, "DOID:3969"),
+            (BQB.IS, "NCIT:C4035"),
+        ],
+        synonyms=["PTC", "papillary thyroid carcinoma"],
+    ),
+    Choice(
+        sid="follicular-thyroid-cancer",
+        name="follicular thyroid cancer",
+        label="follicular thyroid cancer (FTC)",
+        description="A differentiated adenocarcinoma arising from the follicular cells of the thyroid gland "
+        "without the nuclear features of papillary thyroid cancer. Encode the oncocytic (Hurthle cell) type "
+        "as 'Hurthle cell thyroid cancer'.",
+        parents=["differentiated-thyroid-cancer"],
+        annotations=[
+            (BQB.IS, "DOID:3962"),
+            (BQB.IS, "NCIT:C8054"),
+        ],
+        synonyms=["FTC", "follicular thyroid carcinoma"],
+    ),
+    Choice(
+        sid="hurthle-cell-thyroid-cancer",
+        name="Hurthle cell thyroid cancer",
+        description="Oncocytic (Hurthle cell) carcinoma of the thyroid gland, a carcinoma of follicular cell "
+        "origin composed of large cells with eosinophilic granular cytoplasm, without the nuclear features of "
+        "papillary thyroid cancer. Formerly classified as a variant of follicular thyroid cancer and reported "
+        "separately by most studies.",
+        parents=["differentiated-thyroid-cancer"],
+        annotations=[
+            (BQB.IS, "DOID:8161"),
+            (BQB.IS, "NCIT:C4946"),
+        ],
+        synonyms=["Hurthle cell carcinoma", "oncocytic thyroid carcinoma"],
+    ),
+    Choice(
+        sid="poorly-differentiated-thyroid-cancer",
+        name="poorly differentiated thyroid cancer",
+        label="poorly differentiated thyroid cancer (PDTC)",
+        description="A thyroid gland carcinoma of follicular cell origin with intermediate differentiation and "
+        "either high mitotic activity or tumor necrosis, between differentiated and anaplastic thyroid cancer.",
+        parents=["thyroid-cancer"],
+        annotations=[
+            (BQB.IS, "DOID:3972"),
+            (BQB.IS, "NCIT:C6040"),
+        ],
+        synonyms=["PDTC", "poorly differentiated thyroid carcinoma"],
+    ),
     # --- gastrointestinal system disease ---
     Choice(
         sid="gastrointestinal-system-disease",

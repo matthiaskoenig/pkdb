@@ -3559,6 +3559,22 @@ SUBSTANCE_NODES: list[InfoNode] = [
         ],
         synonyms=["CXCL9"],
     ),
+    # tumor markers
+    Substance(
+        sid="thyroglobulin",
+        label="thyroglobulin (Tg)",
+        description="Thyroglobulin (2768 aa, ~305 kDa) is encoded by the human TG gene. The secreted homodimeric "
+        "glycoprotein is made by the thyroid follicular cells and stored in the follicle lumen, where the iodination "
+        "and coupling of its tyrosine residues yield the thyroid hormones thyroxine (T4) and triiodothyronine (T3). "
+        "Serum thyroglobulin is the tumor marker of differentiated thyroid cancer after thyroidectomy and is measured "
+        "as a pharmacodynamic biomarker of tumor response, e.g. under lenvatinib. Do not confuse the abbreviation Tg "
+        "with TG for 'triglyceride'.",
+        annotations=[
+            (BQB.IS, "uniprot/P01266"),
+            (BQB.IS, "NCIT:C2304"),
+        ],
+        synonyms=["Tg"],
+    ),
     # salbutabol/albuterol
     Substance(
         sid="salbutamol-sulphate",

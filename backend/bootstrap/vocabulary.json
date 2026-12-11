@@ -1,5 +1,5 @@
 {
-  "version": "f29bd5326fba483c48d863b2a07cb207b510d1d25a3c731ff7c59a6e098b0b14",
+  "version": "79bf88d9d320ecafa0877dfef4e448653d9244017be98421b46060a3d6330c4a",
   "nodes": [
     {
       "sid": "root",
@@ -4530,6 +4530,185 @@
         ],
         "dtype": [
           "\"boolean\""
+        ],
+        "ntype": [
+          "\"measurement_type\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "tumor-size",
+      "name": "tumor size",
+      "kind": "measurement",
+      "definition": {
+        "dtype": "numeric",
+        "units": [
+          "mm"
+        ],
+        "choices": [],
+        "time_required": false,
+        "can_negative": false,
+        "deprecated": false
+      },
+      "parents": [
+        "measurement"
+      ],
+      "terms": {
+        "synonyms": [
+          "SUMDIAM",
+          "Sum of Diameter",
+          "Sum of Diameters",
+          "sum of diameters",
+          "sum of longest diameters",
+          "sum of target lesion diameters"
+        ],
+        "annotations": [
+          "{\"collection\": \"ncit\", \"description\": \"A calculation of the aggregated diameter values.\", \"label\": \"Sum of Diameters\", \"relation\": \"BQB_IS\", \"term\": \"C96631\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/ncit/terms?short_form=NCIT_C96631\"}",
+          "{\"collection\": \"ncit\", \"description\": \"The size of a tumor in its greatest dimension.\", \"label\": \"Tumor Size\", \"relation\": \"BQB_IS_VERSION_OF\", \"term\": \"C120284\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/ncit/terms?short_form=NCIT_C120284\"}"
+        ],
+        "xrefs": [],
+        "label": [
+          "\"tumor size (sum of target lesion diameters)\""
+        ],
+        "description": [
+          "\"Size of the measurable tumor burden as the Response Evaluation Criteria in Solid Tumors (RECIST 1.1) define it: the sum of the diameters of the target lesions, i.e. the longest diameter of every non-nodal target lesion plus the short axis of every nodal target lesion, measured by CT or MRI. A sum of longest diameters by RECIST 1.0 is encoded the same way; state the criteria in the comment. No substance is given. For the change from baseline use 'tumor size change'.\""
+        ],
+        "dtype": [
+          "\"numeric\""
+        ],
+        "ntype": [
+          "\"measurement_type\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "tumor-size-change",
+      "name": "tumor size change",
+      "kind": "measurement",
+      "definition": {
+        "dtype": "numeric",
+        "units": [
+          "dimensionless"
+        ],
+        "choices": [],
+        "time_required": false,
+        "can_negative": true,
+        "deprecated": false
+      },
+      "parents": [
+        "tumor-size"
+      ],
+      "terms": {
+        "synonyms": [
+          "PCBSD",
+          "Percent Change Baseline in Sum of Diam",
+          "Percent Change From Baseline in Sum of Diameter",
+          "percent change in sum of target lesion diameters"
+        ],
+        "annotations": [
+          "{\"collection\": \"ncit\", \"description\": \"The most recently recorded sum of diameters minus the baseline sum of diameters divided by the baseline sum of diameters, multiplied by 100.\", \"label\": \"Percent Change From Baseline in Sum of Diameter\", \"relation\": \"BQB_IS\", \"term\": \"C112370\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/ncit/terms?short_form=NCIT_C112370\"}"
+        ],
+        "xrefs": [],
+        "label": [
+          "\"tumor size change\""
+        ],
+        "description": [
+          "\"Relative change of the tumor size (the RECIST sum of target lesion diameters) from baseline, e.g. -0.3 or -30% for a decrease by 30%. A decrease is negative. For the largest decrease of a subject over the treatment use 'tumor size change minimum'. See also 'tumor size'.\""
+        ],
+        "dtype": [
+          "\"numeric\""
+        ],
+        "ntype": [
+          "\"measurement_type\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "tumor-size-change-minimum",
+      "name": "tumor size change minimum",
+      "kind": "measurement",
+      "definition": {
+        "dtype": "numeric",
+        "units": [
+          "dimensionless"
+        ],
+        "choices": [],
+        "time_required": false,
+        "can_negative": true,
+        "deprecated": false
+      },
+      "parents": [
+        "tumor-size-change"
+      ],
+      "terms": {
+        "synonyms": [
+          "best percent change in tumor size",
+          "maximum percent change in tumor size",
+          "maximum tumor shrinkage"
+        ],
+        "annotations": [
+          "{\"collection\": \"ncit\", \"description\": \"The most recently recorded sum of diameters minus the baseline sum of diameters divided by the baseline sum of diameters, multiplied by 100.\", \"label\": \"Percent Change From Baseline in Sum of Diameter\", \"relation\": \"BQB_IS_VERSION_OF\", \"term\": \"C112370\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/ncit/terms?short_form=NCIT_C112370\"}"
+        ],
+        "xrefs": [],
+        "label": [
+          "\"tumor size change minimum\""
+        ],
+        "description": [
+          "\"Minimum relative change of the tumor size (the RECIST sum of target lesion diameters) from baseline over the treatment, i.e. the largest decrease (best percent change, maximum tumor shrinkage) of a subject, as plotted in a waterfall plot. Publications often call it the 'maximum percent change'. A decrease is negative; a subject whose tumor only grew has a positive value. State the period in the comment. See also 'tumor size change'.\""
+        ],
+        "dtype": [
+          "\"numeric\""
+        ],
+        "ntype": [
+          "\"measurement_type\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "tumor-size-tmin",
+      "name": "tumor size tmin",
+      "kind": "measurement",
+      "definition": {
+        "dtype": "numeric",
+        "units": [
+          "hr"
+        ],
+        "choices": [],
+        "time_required": false,
+        "can_negative": false,
+        "deprecated": false
+      },
+      "parents": [
+        "tumor-size"
+      ],
+      "terms": {
+        "synonyms": [
+          "time to maximum tumor shrinkage",
+          "time to nadir",
+          "time to tumor size nadir"
+        ],
+        "annotations": [],
+        "xrefs": [],
+        "label": [
+          "\"time to the tumor size nadir\""
+        ],
+        "description": [
+          "\"Time from the start of the treatment to the nadir of the tumor size (the RECIST sum of target lesion diameters) of a subject, i.e. to its 'tumor size change minimum'.\""
+        ],
+        "dtype": [
+          "\"numeric\""
         ],
         "ntype": [
           "\"measurement_type\""
@@ -20115,6 +20294,12 @@
           "chronic myelogenous leukemia, BCR-ABL1 positive",
           "myeloid leukemia",
           "leukaemia",
+          "papillary thyroid cancer",
+          "follicular thyroid cancer",
+          "Hurthle cell thyroid cancer",
+          "differentiated thyroid cancer",
+          "poorly differentiated thyroid cancer",
+          "thyroid cancer",
           "hepatocellular carcinoma",
           "ovarian cancer",
           "breast cancer",
@@ -21317,6 +21502,335 @@
         ],
         "description": [
           "\"A thyroid gland disease which involves an underproduction of thyroid hormone. Abnormally low levels of thyroid hormone.\""
+        ],
+        "dtype": [
+          "\"undefined\""
+        ],
+        "ntype": [
+          "\"choice\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "thyroid-cancer",
+      "name": "thyroid cancer",
+      "kind": "choice",
+      "definition": {},
+      "parents": [
+        "thyroid-disease",
+        "cancer"
+      ],
+      "terms": {
+        "synonyms": [
+          "Malignant Neoplasm of Thyroid",
+          "Malignant Neoplasm of Thyroid Gland",
+          "Malignant Neoplasm of the Thyroid",
+          "Malignant Neoplasm of the Thyroid Gland",
+          "Malignant Thyroid Gland Neoplasm",
+          "Malignant Thyroid Gland Tumor",
+          "Malignant Thyroid Neoplasm",
+          "Malignant Thyroid Tumor",
+          "Malignant Tumor of Thyroid",
+          "Malignant Tumor of Thyroid Gland",
+          "Malignant Tumor of the Thyroid",
+          "Malignant Tumor of the Thyroid Gland",
+          "Malignant neoplasm of thyroid gland",
+          "thyroid cancer",
+          "thyroid gland cancer"
+        ],
+        "annotations": [
+          "{\"collection\": \"doid\", \"description\": \"An endocrine gland cancer located in the thyroid gland located in the neck below the thyroid cartilage.\", \"label\": \"thyroid cancer\", \"relation\": \"BQB_IS\", \"term\": \"DOID:1781\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:1781\"}",
+          "{\"collection\": \"ncit\", \"description\": \"A primary or metastatic malignant neoplasm affecting the thyroid gland.\", \"label\": \"Malignant Thyroid Gland Neoplasm\", \"relation\": \"BQB_IS\", \"term\": \"C7510\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/ncit/terms?short_form=NCIT_C7510\"}"
+        ],
+        "xrefs": [
+          "{\"accession\": \"C73\", \"name\": \"ICD10CM\", \"url\": \"https://www.icd10data.com/search?s=C73\"}",
+          "{\"accession\": \"193\", \"name\": \"ICD9CM\", \"url\": \"http://icd9cm.chrisendres.com/index.php?action=search&srchtext=193\"}",
+          "{\"accession\": \"D013964\", \"name\": \"MESH\", \"url\": \"http://id.nlm.nih.gov/mesh/D013964\"}",
+          "{\"accession\": \"C3414\", \"name\": \"NCI\", \"url\": \"http://purl.obolibrary.org/obo/NCIT_C3414\"}",
+          "{\"accession\": \"C7510\", \"name\": \"NCI\", \"url\": \"http://purl.obolibrary.org/obo/NCIT_C7510\"}",
+          "{\"accession\": \"127018007\", \"name\": \"SNOMEDCT_US_2025_09_01\", \"url\": \"http://purl.bioontology.org/ontology/SNOMEDCT/127018007\"}",
+          "{\"accession\": \"94098005\", \"name\": \"SNOMEDCT_US_2025_09_01\", \"url\": \"http://purl.bioontology.org/ontology/SNOMEDCT/94098005\"}",
+          "{\"accession\": \"C0007115\", \"name\": \"UMLS_CUI\", \"url\": \"https://uts.nlm.nih.gov/uts/umls/concept/C0007115\"}",
+          "{\"accession\": \"C0040136\", \"name\": \"UMLS_CUI\", \"url\": \"https://uts.nlm.nih.gov/uts/umls/concept/C0040136\"}"
+        ],
+        "label": [
+          "\"thyroid cancer\""
+        ],
+        "description": [
+          "\"An endocrine gland cancer located in the thyroid gland. A primary or metastatic malignant neoplasm affecting the thyroid gland. Use 'differentiated thyroid cancer' or one of its histological types where the study reports them.\""
+        ],
+        "dtype": [
+          "\"undefined\""
+        ],
+        "ntype": [
+          "\"choice\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "differentiated-thyroid-cancer",
+      "name": "differentiated thyroid cancer",
+      "kind": "choice",
+      "definition": {},
+      "parents": [
+        "thyroid-cancer"
+      ],
+      "terms": {
+        "synonyms": [
+          "DTC",
+          "Differentiated Thyroid Cancer",
+          "Differentiated Thyroid Carcinoma",
+          "Differentiated Thyroid Gland Cancer",
+          "Differentiated Thyroid Gland Carcinoma",
+          "Follicular/Papillary Thyroid Gland Carcinoma",
+          "Thyroid Gland Differentiated Carcinoma",
+          "Thyroid Gland Papillary and Follicular Carcinoma",
+          "Thyroid Gland Well Differentiated Carcinoma",
+          "Well Differentiated Thyroid Carcinoma",
+          "Well Differentiated Thyroid Gland Carcinoma",
+          "Well-Differentiated Thyroid Cancer",
+          "differentiated thyroid carcinoma"
+        ],
+        "annotations": [
+          "{\"collection\": \"ncit\", \"description\": \"An adenocarcinoma that arises from the thyroid gland and shows extensive evidence of follicular cell differentiation.  According to the nuclear features of the malignant follicular cells, it is classified either as papillary or follicular carcinoma.\", \"label\": \"Differentiated Thyroid Gland Carcinoma\", \"relation\": \"BQB_IS\", \"term\": \"C7153\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/ncit/terms?short_form=NCIT_C7153\"}"
+        ],
+        "xrefs": [],
+        "label": [
+          "\"differentiated thyroid cancer (DTC)\""
+        ],
+        "description": [
+          "\"An adenocarcinoma that arises from the thyroid gland and shows extensive evidence of follicular cell differentiation. Its histological types are 'papillary thyroid cancer', 'follicular thyroid cancer' and 'Hurthle cell thyroid cancer'. Trials of radioiodine-refractory differentiated thyroid cancer (e.g. SELECT of lenvatinib) include 'poorly differentiated thyroid cancer' as well.\""
+        ],
+        "dtype": [
+          "\"undefined\""
+        ],
+        "ntype": [
+          "\"choice\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "papillary-thyroid-cancer",
+      "name": "papillary thyroid cancer",
+      "kind": "choice",
+      "definition": {},
+      "parents": [
+        "differentiated-thyroid-cancer"
+      ],
+      "terms": {
+        "synonyms": [
+          "PTC",
+          "Papillary Cancer of Thyroid",
+          "Papillary Cancer of Thyroid Gland",
+          "Papillary Cancer of the Thyroid",
+          "Papillary Cancer of the Thyroid Gland",
+          "Papillary Carcinoma of Thyroid",
+          "Papillary Carcinoma of Thyroid Gland",
+          "Papillary Carcinoma of the Thyroid",
+          "Papillary Carcinoma of the Thyroid Gland",
+          "Papillary Thyroid Cancer",
+          "Papillary Thyroid Carcinoma",
+          "Papillary Thyroid Carcinoma, NOS",
+          "Papillary Thyroid Gland Carcinoma",
+          "Papillary carcinoma of thyroid",
+          "Papillary thyroid carcinoma",
+          "Thyroid Gland Papillary Cancer",
+          "Thyroid Gland Papillary Carcinoma",
+          "Thyroid Papillary Carcinoma",
+          "papillary thyroid cancer",
+          "papillary thyroid carcinoma"
+        ],
+        "annotations": [
+          "{\"collection\": \"doid\", \"description\": \"OMIM mapping confirmed by DO. [SN].\", \"label\": \"papillary thyroid carcinoma\", \"relation\": \"BQB_IS\", \"term\": \"DOID:3969\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:3969\"}",
+          "{\"collection\": \"ncit\", \"description\": \"A differentiated adenocarcinoma arising from the follicular cells of the thyroid gland.  Radiation exposure is a risk factor and it is the most common malignant thyroid lesion, comprising 75% to 80% of all thyroid cancers in iodine sufficient countries.  Diagnostic procedures include thyroid ultrasound and fine needle biopsy.  Microscopically, the diagnosis is based on the distinct characteristics of the malignant cells, which include enlargement, oval shape, elongation, and overlapping of the nuclei.  The nuclei also display clearing or have a ground glass appearance.\", \"label\": \"Thyroid Gland Papillary Carcinoma\", \"relation\": \"BQB_IS\", \"term\": \"C4035\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/ncit/terms?short_form=NCIT_C4035\"}"
+        ],
+        "xrefs": [
+          "{\"accession\": \"12027\", \"name\": \"GARD\", \"url\": \"https://rarediseases.info.nih.gov/?gard_id=12027\"}",
+          "{\"accession\": \"D000077273\", \"name\": \"MESH\", \"url\": \"http://id.nlm.nih.gov/mesh/D000077273\"}",
+          "{\"accession\": \"C4035\", \"name\": \"NCI\", \"url\": \"http://purl.obolibrary.org/obo/NCIT_C4035\"}",
+          "{\"accession\": \"255029007\", \"name\": \"SNOMEDCT_US_2025_09_01\", \"url\": \"http://purl.bioontology.org/ontology/SNOMEDCT/255029007\"}",
+          "{\"accession\": \"C0238463\", \"name\": \"UMLS_CUI\", \"url\": \"https://uts.nlm.nih.gov/uts/umls/concept/C0238463\"}"
+        ],
+        "label": [
+          "\"papillary thyroid cancer (PTC)\""
+        ],
+        "description": [
+          "\"A differentiated adenocarcinoma arising from the follicular cells of the thyroid gland, diagnosed by the characteristic nuclear features of its malignant cells. The most common type of thyroid cancer.\""
+        ],
+        "dtype": [
+          "\"undefined\""
+        ],
+        "ntype": [
+          "\"choice\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "follicular-thyroid-cancer",
+      "name": "follicular thyroid cancer",
+      "kind": "choice",
+      "definition": {},
+      "parents": [
+        "differentiated-thyroid-cancer"
+      ],
+      "terms": {
+        "synonyms": [
+          "CARCINOMA, FOLLICULAR CELL, MALIGNANT",
+          "FTC",
+          "Follicular Adenocarcinoma",
+          "Follicular Cancer of Thyroid",
+          "Follicular Cancer of Thyroid Gland",
+          "Follicular Cancer of the Thyroid",
+          "Follicular Cancer of the Thyroid Gland",
+          "Follicular Carcinoma",
+          "Follicular Carcinoma of Thyroid",
+          "Follicular Carcinoma of Thyroid Gland",
+          "Follicular Carcinoma of the Thyroid",
+          "Follicular Carcinoma of the Thyroid Gland",
+          "Follicular Thyroid Cancer",
+          "Follicular Thyroid Carcinoma",
+          "Follicular Thyroid Gland Carcinoma",
+          "Follicular adenocarcinoma, well differentiated",
+          "Follicular carcinoma, NOS",
+          "Follicular carcinoma, well differentiated",
+          "Follicular thyroid carcinoma",
+          "Thyroid Follicular Carcinoma",
+          "Thyroid Gland Follicular Cancer",
+          "Thyroid Gland Follicular Carcinoma",
+          "Well-Differentiated Follicular Adenocarcinoma",
+          "Well-Differentiated Follicular Carcinoma",
+          "Well-differentiated Follicular Adenocarcinoma",
+          "Well-differentiated Follicular Carcinoma",
+          "follicular thyroid cancer",
+          "follicular thyroid carcinoma"
+        ],
+        "annotations": [
+          "{\"collection\": \"doid\", \"description\": \"OMIM mapping confirmed by DO. [SN].\", \"label\": \"follicular thyroid carcinoma\", \"relation\": \"BQB_IS\", \"term\": \"DOID:3962\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:3962\"}",
+          "{\"collection\": \"ncit\", \"description\": \"A differentiated adenocarcinoma arising from the follicular cells of the thyroid gland.  The nuclear features which characterize the thyroid gland papillary carcinoma are absent.  Radiation exposure is a risk factor and it comprises approximately 10% to 15% of thyroid cancers.  Clinically, it usually presents as a solitary mass in the thyroid gland.  It is generally unifocal and thickly encapsulated and shows invasion of the capsule or the vessels.  Diagnostic procedures include thyroid ultrasound and fine needle biopsy.\", \"label\": \"Thyroid Gland Follicular Carcinoma\", \"relation\": \"BQB_IS\", \"term\": \"C8054\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/ncit/terms?short_form=NCIT_C8054\"}"
+        ],
+        "xrefs": [
+          "{\"accession\": \"D018263\", \"name\": \"MESH\", \"url\": \"http://id.nlm.nih.gov/mesh/D018263\"}",
+          "{\"accession\": \"C8054\", \"name\": \"NCI\", \"url\": \"http://purl.obolibrary.org/obo/NCIT_C8054\"}",
+          "{\"accession\": \"255028004\", \"name\": \"SNOMEDCT_US_2025_09_01\", \"url\": \"http://purl.bioontology.org/ontology/SNOMEDCT/255028004\"}",
+          "{\"accession\": \"C0206682\", \"name\": \"UMLS_CUI\", \"url\": \"https://uts.nlm.nih.gov/uts/umls/concept/C0206682\"}"
+        ],
+        "label": [
+          "\"follicular thyroid cancer (FTC)\""
+        ],
+        "description": [
+          "\"A differentiated adenocarcinoma arising from the follicular cells of the thyroid gland without the nuclear features of papillary thyroid cancer. Encode the oncocytic (Hurthle cell) type as 'Hurthle cell thyroid cancer'.\""
+        ],
+        "dtype": [
+          "\"undefined\""
+        ],
+        "ntype": [
+          "\"choice\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "hurthle-cell-thyroid-cancer",
+      "name": "Hurthle cell thyroid cancer",
+      "kind": "choice",
+      "definition": {},
+      "parents": [
+        "differentiated-thyroid-cancer"
+      ],
+      "terms": {
+        "synonyms": [
+          "Hurthle Cell Carcinoma of Thyroid",
+          "Hurthle Cell Carcinoma of Thyroid Gland",
+          "Hurthle Cell Carcinoma of the Thyroid",
+          "Hurthle Cell Carcinoma of the Thyroid Gland",
+          "Hurthle Cell Thyroid Gland Carcinoma",
+          "Hurthle cell carcinoma",
+          "Oncocytic Carcinoma of Thyroid",
+          "Oncocytic Carcinoma of the Thyroid",
+          "Thyroid Gland Hurthle Cell Carcinoma",
+          "Thyroid Gland Oncocytic Carcinoma",
+          "Thyroid Gland Oncocytic Follicular Carcinoma",
+          "Thyroid Hurthle Cell Carcinoma",
+          "Thyroid Oncocytic Carcinoma",
+          "oncocytic carcinoma of the thyroid",
+          "oncocytic thyroid carcinoma"
+        ],
+        "annotations": [
+          "{\"collection\": \"doid\", \"description\": \"OMIM mapping confirmed by DO. [LS].\", \"label\": \"oncocytic carcinoma of the thyroid\", \"relation\": \"BQB_IS\", \"term\": \"DOID:8161\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:8161\"}",
+          "{\"collection\": \"ncit\", \"description\": \"A follicular carcinoma of the thyroid gland, characterized by the presence of large cells with eosinophilic granular cytoplasm and pleomorphic nuclei with prominent, eosinophilic nucleoli.  The nuclear features that characterize the papillary carcinomas of the thyroid gland are absent.\", \"label\": \"Thyroid Gland Oncocytic Carcinoma\", \"relation\": \"BQB_IS\", \"term\": \"C4946\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/ncit/terms?short_form=NCIT_C4946\"}"
+        ],
+        "xrefs": [
+          "{\"accession\": \"C536913\", \"name\": \"MESH\", \"url\": \"http://id.nlm.nih.gov/mesh/C536913\"}",
+          "{\"accession\": \"C4946\", \"name\": \"NCI\", \"url\": \"http://purl.obolibrary.org/obo/NCIT_C4946\"}",
+          "{\"accession\": \"423158009\", \"name\": \"SNOMEDCT_US_2025_09_01\", \"url\": \"http://purl.bioontology.org/ontology/SNOMEDCT/423158009\"}",
+          "{\"accession\": \"C0749424\", \"name\": \"UMLS_CUI\", \"url\": \"https://uts.nlm.nih.gov/uts/umls/concept/C0749424\"}"
+        ],
+        "label": [
+          "\"Hurthle cell thyroid cancer\""
+        ],
+        "description": [
+          "\"Oncocytic (Hurthle cell) carcinoma of the thyroid gland, a carcinoma of follicular cell origin composed of large cells with eosinophilic granular cytoplasm, without the nuclear features of papillary thyroid cancer. Formerly classified as a variant of follicular thyroid cancer and reported separately by most studies.\""
+        ],
+        "dtype": [
+          "\"undefined\""
+        ],
+        "ntype": [
+          "\"choice\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "poorly-differentiated-thyroid-cancer",
+      "name": "poorly differentiated thyroid cancer",
+      "kind": "choice",
+      "definition": {},
+      "parents": [
+        "thyroid-cancer"
+      ],
+      "terms": {
+        "synonyms": [
+          "Insular Carcinoma",
+          "Insular carcinoma",
+          "PDTC",
+          "Poorly Differentiated Carcinoma of Thyroid Gland",
+          "Poorly Differentiated Carcinoma of the Thyroid Gland",
+          "Poorly Differentiated Thyroid Carcinoma",
+          "Poorly Differentiated Thyroid Gland Cancer",
+          "Poorly Differentiated Thyroid Gland Carcinoma",
+          "Thyroid Gland Poorly Differentiated Carcinoma",
+          "poorly differentiated thyroid carcinoma"
+        ],
+        "annotations": [
+          "{\"collection\": \"doid\", \"description\": \"A thyroid gland carcinoma characterized by intermediate follicular cell differentiation and either high mitotic activity or tumor necrosis.\", \"label\": \"poorly differentiated thyroid carcinoma\", \"relation\": \"BQB_IS\", \"term\": \"DOID:3972\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/doid/terms?obo_id=DOID:3972\"}",
+          "{\"collection\": \"ncit\", \"description\": \"A follicular-derived thyroid gland carcinoma that is histologically poorly differentiated and has high-grade features.\", \"label\": \"Poorly Differentiated Thyroid Gland Carcinoma\", \"relation\": \"BQB_IS\", \"term\": \"C6040\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/ncit/terms?short_form=NCIT_C6040\"}"
+        ],
+        "xrefs": [
+          "{\"accession\": \"C6040\", \"name\": \"NCI\", \"url\": \"http://purl.obolibrary.org/obo/NCIT_C6040\"}",
+          "{\"accession\": \"128673009\", \"name\": \"SNOMEDCT_US_2025_09_01\", \"url\": \"http://purl.bioontology.org/ontology/SNOMEDCT/128673009\"}",
+          "{\"accession\": \"C1266050\", \"name\": \"UMLS_CUI\", \"url\": \"https://uts.nlm.nih.gov/uts/umls/concept/C1266050\"}"
+        ],
+        "label": [
+          "\"poorly differentiated thyroid cancer (PDTC)\""
+        ],
+        "description": [
+          "\"A thyroid gland carcinoma of follicular cell origin with intermediate differentiation and either high mitotic activity or tumor necrosis, between differentiated and anaplastic thyroid cancer.\""
         ],
         "dtype": [
           "\"undefined\""
@@ -80113,6 +80627,47 @@
         ],
         "description": [
           "\"C-X-C motif chemokine 9 (125 aa, ~14 kDa) is encoded by the human CXCL9 gene. The chemokine is induced by interferon gamma, binds the receptor CXCR3 and recruits activated T cells into inflamed tissue and tumours. Serum MIG is measured as a pharmacodynamic biomarker of interferon gamma signalling and of immune activation.\""
+        ],
+        "dtype": [
+          "\"undefined\""
+        ],
+        "ntype": [
+          "\"substance\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "thyroglobulin",
+      "name": "thyroglobulin",
+      "kind": "substance",
+      "definition": {
+        "mass": null,
+        "charge": null,
+        "formula": null
+      },
+      "parents": [],
+      "terms": {
+        "synonyms": [
+          "TG",
+          "THYROGLOBULIN",
+          "Tg",
+          "Thyroglobulin",
+          "Thyroid Thyroglobulin",
+          "thyroglobulin"
+        ],
+        "annotations": [
+          "{\"collection\": \"uniprot\", \"description\": null, \"label\": null, \"relation\": \"BQB_IS\", \"term\": \"P01266\", \"url\": \"http://purl.uniprot.org/uniprot/P01266\"}",
+          "{\"collection\": \"ncit\", \"description\": \"Thyroglobulin (2768 aa, ~305 kDa) is encoded by the human TG gene. This protein is involved in thyroid hormone synthesis.\", \"label\": \"Thyroglobulin\", \"relation\": \"BQB_IS\", \"term\": \"C2304\", \"url\": \"https://www.ebi.ac.uk/ols4/ontologies/ncit/terms?short_form=NCIT_C2304\"}"
+        ],
+        "xrefs": [],
+        "label": [
+          "\"thyroglobulin (Tg)\""
+        ],
+        "description": [
+          "\"Thyroglobulin (2768 aa, ~305 kDa) is encoded by the human TG gene. The secreted homodimeric glycoprotein is made by the thyroid follicular cells and stored in the follicle lumen, where the iodination and coupling of its tyrosine residues yield the thyroid hormones thyroxine (T4) and triiodothyronine (T3). Serum thyroglobulin is the tumor marker of differentiated thyroid cancer after thyroidectomy and is measured as a pharmacodynamic biomarker of tumor response, e.g. under lenvatinib. Do not confuse the abbreviation Tg with TG for 'triglyceride'.\""
         ],
         "dtype": [
           "\"undefined\""

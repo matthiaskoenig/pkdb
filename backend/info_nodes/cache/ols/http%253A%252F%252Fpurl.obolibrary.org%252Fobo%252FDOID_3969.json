@@ -1,0 +1,161 @@
+{
+  "iri": "http://purl.obolibrary.org/obo/DOID_3969",
+  "lang": "en",
+  "description": [
+    "OMIM mapping confirmed by DO. [SN].",
+    "A differentiated thyroid gland carcinoma that is characterized by the small mushroom shape of the tumor which has a stem attached to the epithelial layer and arises from the follicular cells of the thyroid gland."
+  ],
+  "synonyms": [
+    "Papillary carcinoma of the Thyroid gland",
+    "Papillary carcinoma of thyroid",
+    "thyroid gland papillary carcinoma"
+  ],
+  "annotation": {
+    "database_cross_reference": [
+      "GARD:12027",
+      "ICD11:2D10.1",
+      "ICDO:8260/3",
+      "MESH:D000077273",
+      "MIM:188550",
+      "NCI:C4035",
+      "SNOMEDCT_US_2025_09_01:255029007",
+      "UMLS_CUI:C0238463"
+    ],
+    "has_obo_namespace": [
+      "disease_ontology"
+    ],
+    "id": [
+      "DOID:3969"
+    ]
+  },
+  "label": "papillary thyroid carcinoma",
+  "ontology_name": "doid",
+  "ontology_prefix": "DOID",
+  "ontology_iri": "http://purl.obolibrary.org/obo/doid/translations/doid-international.owl",
+  "is_obsolete": false,
+  "term_replaced_by": null,
+  "is_defining_ontology": true,
+  "has_children": true,
+  "is_root": false,
+  "short_form": "DOID_3969",
+  "obo_id": "DOID:3969",
+  "in_subset": [
+    "DO_cancer_slim",
+    "DO_rare_slim",
+    "NCIthesaurus"
+  ],
+  "obo_definition_citation": [
+    {
+      "definition": "A differentiated thyroid gland carcinoma that is characterized by the small mushroom shape of the tumor which has a stem attached to the epithelial layer and arises from the follicular cells of the thyroid gland.",
+      "oboXrefs": [
+        {
+          "database": "url",
+          "id": "http",
+          "description": null,
+          "url": null
+        },
+        {
+          "database": "url",
+          "id": "http",
+          "description": null,
+          "url": null
+        },
+        {
+          "database": "url",
+          "id": "https",
+          "description": null,
+          "url": null
+        }
+      ]
+    }
+  ],
+  "obo_xref": [
+    {
+      "database": "GARD",
+      "id": "12027",
+      "description": null,
+      "url": "https://rarediseases.info.nih.gov/?gard_id=12027"
+    },
+    {
+      "database": "ICD11",
+      "id": "2D10.1",
+      "description": null,
+      "url": null
+    },
+    {
+      "database": "ICDO",
+      "id": "8260/3",
+      "description": null,
+      "url": null
+    },
+    {
+      "database": "MESH",
+      "id": "D000077273",
+      "description": null,
+      "url": "http://id.nlm.nih.gov/mesh/D000077273"
+    },
+    {
+      "database": "MIM",
+      "id": "188550",
+      "description": null,
+      "url": "https://omim.org/MIM:188550"
+    },
+    {
+      "database": "NCI",
+      "id": "C4035",
+      "description": null,
+      "url": "http://purl.obolibrary.org/obo/NCIT_C4035"
+    },
+    {
+      "database": "SNOMEDCT_US_2025_09_01",
+      "id": "255029007",
+      "description": null,
+      "url": "http://purl.bioontology.org/ontology/SNOMEDCT/255029007"
+    },
+    {
+      "database": "UMLS_CUI",
+      "id": "C0238463",
+      "description": null,
+      "url": "https://uts.nlm.nih.gov/uts/umls/concept/C0238463"
+    }
+  ],
+  "obo_synonym": null,
+  "is_preferred_root": false,
+  "_links": {
+    "self": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3969?lang=en"
+    },
+    "parents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3969/parents"
+    },
+    "ancestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3969/ancestors"
+    },
+    "hierarchicalParents": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3969/hierarchicalParents"
+    },
+    "hierarchicalAncestors": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3969/hierarchicalAncestors"
+    },
+    "jstree": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3969/jstree"
+    },
+    "children": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3969/children"
+    },
+    "descendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3969/descendants"
+    },
+    "hierarchicalChildren": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3969/hierarchicalChildren"
+    },
+    "hierarchicalDescendants": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3969/hierarchicalDescendants"
+    },
+    "graph": {
+      "href": "http://www.ebi.ac.uk/ols4/api/ontologies/doid/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FDOID_3969/graph"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}
