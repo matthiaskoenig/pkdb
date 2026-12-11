@@ -401,7 +401,7 @@ wheels = [
 
 [[package]]
 name = "pkdb"
-version = "0.12.21"
+version = "0.12.22"
 source = { editable = "." }
 dependencies = [
     { name = "fastexcel" },
