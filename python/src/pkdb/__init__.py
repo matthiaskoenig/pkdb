@@ -2,7 +2,7 @@
 
 from typing import TYPE_CHECKING
 
-__version__ = "0.12.21"
+__version__ = "0.12.22"
 
 if TYPE_CHECKING:
     from pkdb.batch import upload_many
