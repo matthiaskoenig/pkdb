@@ -402,6 +402,30 @@ def test_a_dismissed_item_whose_rows_went_away_is_no_problem(make_study, valid_f
     assert check_relations(study) == []
 
 
+@pytest.mark.parametrize(
+    ("state", "codes"),
+    [
+        ("dismissed", []),
+        ("resolved", ["unknown_review_target"]),
+        ("open", ["unknown_review_target"]),
+    ],
+)
+def test_only_a_dismissed_item_may_target_a_file_that_went_away(
+    make_study, valid_files, state, codes
+):
+    # Such as the question of an outputs table that a scatter replaced.
+    item = {
+        **ITEM,
+        "target": {"file": "outputs_Tab9.tsv", "rows": {"measurement": "auc_end"}},
+        "state": state,
+    }
+    if state != "open":
+        item |= {"resolved_by": "curator", "resolved": "2026-10-06T10:00:00Z"}
+    review = dump_json({"status": "draft", "items": [item]})
+    study = load_study(make_study({**valid_files, "review.json": review}))
+    assert [issue.code for issue in check_relations(study)] == codes
+
+
 def test_a_key_of_a_table_is_an_unknown_review_target(make_study, valid_files):
     messages = review_messages(
         make_study, valid_files, {"file": "timecourses_Fig1.tsv", "key": "x"}

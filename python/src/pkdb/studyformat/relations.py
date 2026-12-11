@@ -505,6 +505,9 @@ def _review_rules(study: LoadedStudy) -> Issues:
                 # A table that cannot be loaded is reported where it is read.
                 continue
             if target.file not in study.layout.files:
+                # A dismissed item no longer applies, so its file may go away.
+                if item.state == "dismissed":
+                    continue
                 yield make_issue(
                     "unknown_review_target",
                     f"Review item {item.id} targets {target.file}, which is not a file of this study",
