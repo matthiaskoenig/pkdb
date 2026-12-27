@@ -2541,6 +2541,72 @@ MEASUREMENT_NODES.extend(
             synonyms=[],
         ),
         MeasurementType(
+            sid="fev1",
+            name="forced expiratory volume in 1 second",
+            description="Volume of air exhaled in the first second of a forced "
+            "vital capacity maneuver.",
+            parents=["respiratory measurement"],
+            dtype=DType.NUMERIC,
+            units=["l"],
+            synonyms=["FEV1", "forced expiratory volume in one second"],
+        ),
+        MeasurementType(
+            sid="fev1-change",
+            name="forced expiratory volume in 1 second (change)",
+            description="Change in forced expiratory volume in 1 second from baseline.",
+            parents=["respiratory measurement"],
+            dtype=DType.NUMERIC,
+            units=["l"],
+            synonyms=["FEV1 change"],
+        ),
+        MeasurementType(
+            sid="fvc",
+            name="forced vital capacity",
+            description="Total volume of air exhaled forcefully and completely "
+            "after a maximal inspiration.",
+            parents=["respiratory measurement"],
+            dtype=DType.NUMERIC,
+            units=["l"],
+            synonyms=["FVC"],
+        ),
+        MeasurementType(
+            sid="fvc-change",
+            name="forced vital capacity (change)",
+            description="Change in forced vital capacity from baseline.",
+            parents=["respiratory measurement"],
+            dtype=DType.NUMERIC,
+            units=["l"],
+            synonyms=["FVC change"],
+        ),
+        MeasurementType(
+            sid="pefr",
+            name="peak expiratory flow rate",
+            description="Highest flow attained during a forced expiration "
+            "starting at full inspiration.",
+            parents=["respiratory measurement"],
+            dtype=DType.NUMERIC,
+            units=["l/min"],
+            synonyms=["PEFR", "PEF", "peak expiratory flow"],
+        ),
+        MeasurementType(
+            sid="pefr-change",
+            name="peak expiratory flow rate (change)",
+            description="Change in peak expiratory flow rate from baseline.",
+            parents=["respiratory measurement"],
+            dtype=DType.NUMERIC,
+            units=["l/min"],
+            synonyms=["PEFR change", "PEF change"],
+        ),
+        MeasurementType(
+            sid="tremor-change-relative",
+            name="tremor (change relative)",
+            description="Change in tremor magnitude expressed as a percentage "
+            "of the baseline magnitude.",
+            parents=["physiological measurement"],
+            dtype=DType.NUMERIC,
+            units=["percent"],
+        ),
+        MeasurementType(
             "renal measurement",
             description="Any value resulting from the quantification of a morphological "
             "or physiological parameter pertaining to the kidneys or urine.",

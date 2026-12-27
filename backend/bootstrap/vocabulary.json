@@ -1,5 +1,5 @@
 {
-  "version": "79bf88d9d320ecafa0877dfef4e448653d9244017be98421b46060a3d6330c4a",
+  "version": "c32c8e932d10499b72f1fdfc84817410f6bee1abe7d31638a56fb02f83e2c9ba",
   "nodes": [
     {
       "sid": "root",
@@ -9272,6 +9272,288 @@
         ],
         "description": [
           "\"The rate of breathing (inhalation and exhalation) measured within in a unit time, usually expressed as breaths per minute.\""
+        ],
+        "dtype": [
+          "\"numeric\""
+        ],
+        "ntype": [
+          "\"measurement_type\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "fev1",
+      "name": "forced expiratory volume in 1 second",
+      "kind": "measurement",
+      "definition": {
+        "dtype": "numeric",
+        "units": [
+          "l"
+        ],
+        "choices": [],
+        "time_required": false,
+        "can_negative": false,
+        "deprecated": false
+      },
+      "parents": [
+        "respiratory-measurement"
+      ],
+      "terms": {
+        "synonyms": [
+          "FEV1",
+          "forced expiratory volume in one second"
+        ],
+        "annotations": [],
+        "xrefs": [],
+        "label": [
+          "\"forced expiratory volume in 1 second\""
+        ],
+        "description": [
+          "\"Volume of air exhaled in the first second of a forced vital capacity maneuver.\""
+        ],
+        "dtype": [
+          "\"numeric\""
+        ],
+        "ntype": [
+          "\"measurement_type\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "fev1-change",
+      "name": "forced expiratory volume in 1 second (change)",
+      "kind": "measurement",
+      "definition": {
+        "dtype": "numeric",
+        "units": [
+          "l"
+        ],
+        "choices": [],
+        "time_required": false,
+        "can_negative": true,
+        "deprecated": false
+      },
+      "parents": [
+        "respiratory-measurement"
+      ],
+      "terms": {
+        "synonyms": [
+          "FEV1 change"
+        ],
+        "annotations": [],
+        "xrefs": [],
+        "label": [
+          "\"forced expiratory volume in 1 second (change)\""
+        ],
+        "description": [
+          "\"Change in forced expiratory volume in 1 second from baseline.\""
+        ],
+        "dtype": [
+          "\"numeric\""
+        ],
+        "ntype": [
+          "\"measurement_type\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "fvc",
+      "name": "forced vital capacity",
+      "kind": "measurement",
+      "definition": {
+        "dtype": "numeric",
+        "units": [
+          "l"
+        ],
+        "choices": [],
+        "time_required": false,
+        "can_negative": false,
+        "deprecated": false
+      },
+      "parents": [
+        "respiratory-measurement"
+      ],
+      "terms": {
+        "synonyms": [
+          "FVC"
+        ],
+        "annotations": [],
+        "xrefs": [],
+        "label": [
+          "\"forced vital capacity\""
+        ],
+        "description": [
+          "\"Total volume of air exhaled forcefully and completely after a maximal inspiration.\""
+        ],
+        "dtype": [
+          "\"numeric\""
+        ],
+        "ntype": [
+          "\"measurement_type\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "fvc-change",
+      "name": "forced vital capacity (change)",
+      "kind": "measurement",
+      "definition": {
+        "dtype": "numeric",
+        "units": [
+          "l"
+        ],
+        "choices": [],
+        "time_required": false,
+        "can_negative": true,
+        "deprecated": false
+      },
+      "parents": [
+        "respiratory-measurement"
+      ],
+      "terms": {
+        "synonyms": [
+          "FVC change"
+        ],
+        "annotations": [],
+        "xrefs": [],
+        "label": [
+          "\"forced vital capacity (change)\""
+        ],
+        "description": [
+          "\"Change in forced vital capacity from baseline.\""
+        ],
+        "dtype": [
+          "\"numeric\""
+        ],
+        "ntype": [
+          "\"measurement_type\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "pefr",
+      "name": "peak expiratory flow rate",
+      "kind": "measurement",
+      "definition": {
+        "dtype": "numeric",
+        "units": [
+          "l/min"
+        ],
+        "choices": [],
+        "time_required": false,
+        "can_negative": false,
+        "deprecated": false
+      },
+      "parents": [
+        "respiratory-measurement"
+      ],
+      "terms": {
+        "synonyms": [
+          "PEF",
+          "PEFR",
+          "peak expiratory flow"
+        ],
+        "annotations": [],
+        "xrefs": [],
+        "label": [
+          "\"peak expiratory flow rate\""
+        ],
+        "description": [
+          "\"Highest flow attained during a forced expiration starting at full inspiration.\""
+        ],
+        "dtype": [
+          "\"numeric\""
+        ],
+        "ntype": [
+          "\"measurement_type\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "pefr-change",
+      "name": "peak expiratory flow rate (change)",
+      "kind": "measurement",
+      "definition": {
+        "dtype": "numeric",
+        "units": [
+          "l/min"
+        ],
+        "choices": [],
+        "time_required": false,
+        "can_negative": true,
+        "deprecated": false
+      },
+      "parents": [
+        "respiratory-measurement"
+      ],
+      "terms": {
+        "synonyms": [
+          "PEF change",
+          "PEFR change"
+        ],
+        "annotations": [],
+        "xrefs": [],
+        "label": [
+          "\"peak expiratory flow rate (change)\""
+        ],
+        "description": [
+          "\"Change in peak expiratory flow rate from baseline.\""
+        ],
+        "dtype": [
+          "\"numeric\""
+        ],
+        "ntype": [
+          "\"measurement_type\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "tremor-change-relative",
+      "name": "tremor (change relative)",
+      "kind": "measurement",
+      "definition": {
+        "dtype": "numeric",
+        "units": [
+          "percent"
+        ],
+        "choices": [],
+        "time_required": false,
+        "can_negative": true,
+        "deprecated": false
+      },
+      "parents": [
+        "physiological-measurement"
+      ],
+      "terms": {
+        "synonyms": [],
+        "annotations": [],
+        "xrefs": [],
+        "label": [
+          "\"tremor (change relative)\""
+        ],
+        "description": [
+          "\"Change in tremor magnitude expressed as a percentage of the baseline magnitude.\""
         ],
         "dtype": [
           "\"numeric\""
@@ -42463,6 +42745,38 @@
         ],
         "description": [
           "\"Administration of substance as tablet. A solid composed of a mixture of that active and/or inert ingredient(s) are pressed or compacted together, usually in the form of a relatively flat and round, square or oval shape.\""
+        ],
+        "dtype": [
+          "\"undefined\""
+        ],
+        "ntype": [
+          "\"form\""
+        ],
+        "deprecated": [
+          "false"
+        ]
+      }
+    },
+    {
+      "sid": "extended-release-tablet",
+      "name": "extended-release tablet",
+      "kind": "form",
+      "definition": {},
+      "parents": [
+        "tablet"
+      ],
+      "terms": {
+        "synonyms": [
+          "controlled-release tablet",
+          "extended release tablet"
+        ],
+        "annotations": [],
+        "xrefs": [],
+        "label": [
+          "\"extended-release tablet\""
+        ],
+        "description": [
+          "\"Oral tablet formulated to release its active ingredient over an extended period.\""
         ],
         "dtype": [
           "\"undefined\""
