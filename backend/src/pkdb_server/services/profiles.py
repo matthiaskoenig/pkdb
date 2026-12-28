@@ -15,6 +15,8 @@ from pkdb_server.services.authentication import AuthenticationFailed
 
 MAX_AVATAR_BYTES = 5 * 1024 * 1024
 MAX_AVATAR_PIXELS = 16_000_000
+# The only decoders that read avatar bytes; Pillow tries no other format.
+AVATAR_FORMATS = ("JPEG", "PNG", "WEBP")
 FALLBACK_URL = "/api/v1/avatars/default.svg"
 
 
@@ -43,8 +45,9 @@ def sanitize_avatar(content: bytes) -> tuple[bytes, int]:
     if not content or len(content) > MAX_AVATAR_BYTES:
         raise ValueError("Avatar must contain at most 5 MiB")
     try:
-        with Image.open(BytesIO(content)) as source:
-            if source.format not in {"JPEG", "PNG", "WEBP"}:
+        with Image.open(BytesIO(content), formats=AVATAR_FORMATS) as source:
+            # A JPEG with several pictures (MPO) is opened by the JPEG decoder.
+            if source.format not in AVATAR_FORMATS:
                 raise ValueError("Avatar must be JPEG, PNG, or WebP")
             if getattr(source, "n_frames", 1) != 1:
                 raise ValueError("Animated avatars are not supported")
@@ -60,7 +63,9 @@ def sanitize_avatar(content: bytes) -> tuple[bytes, int]:
             buffer = BytesIO()
             clean.save(buffer, "WEBP", quality=85)
             return buffer.getvalue(), size
-    except (UnidentifiedImageError, OSError, Image.DecompressionBombError) as exc:
+    except UnidentifiedImageError as exc:
+        raise ValueError("Avatar must be JPEG, PNG, or WebP") from exc
+    except (OSError, Image.DecompressionBombError) as exc:
         raise ValueError("Invalid avatar image") from exc
 
 
@@ -169,7 +174,7 @@ class ProfileService:
             normalized, size = sanitize_avatar(avatar_content)
             provenance = dict(provenance or {})
             provenance["source_checksum"] = sha256(avatar_content).hexdigest()
-            with Image.open(BytesIO(avatar_content)) as source:
+            with Image.open(BytesIO(avatar_content), formats=AVATAR_FORMATS) as source:
                 if source.format == "WEBP" and max(source.size) <= 256:
                     width, height = source.size
                 else:

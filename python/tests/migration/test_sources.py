@@ -318,14 +318,32 @@ def test_an_unknown_orientation_is_not_reported(tmp_path, orientation):
     assert decisions[0].detail == "Example_Fig1.jpg to Example_Fig1.png"
 
 
-@pytest.mark.parametrize("format", ["JPEG", "GIF"])
-def test_another_image_format_named_png_is_converted(tmp_path, format):
+def test_a_jpeg_named_png_is_converted(tmp_path):
     v1, target = folders(tmp_path)
-    Image.new("RGB", (4, 2), "red").save(v1 / "Example_Fig1.png", format=format)
+    Image.new("RGB", (4, 2), "red").save(v1 / "Example_Fig1.png", format="JPEG")
     decisions = copy_images(v1, target, "Example", {"Fig1"})
     with Image.open(target / "Example_Fig1.png") as image:
         assert image.format == "PNG"
     assert [d.kind for d in decisions] == ["image_converted"]
+
+
+@pytest.mark.parametrize("format", ["GIF", "TIFF", "BMP", "WEBP"])
+@pytest.mark.parametrize("suffix", [".png", ".jpg"])
+def test_another_image_format_refuses_the_study_before_it_is_decoded(
+    tmp_path, format, suffix, monkeypatch
+):
+    def decoded(self):
+        raise AssertionError(f"the {format} decoder read a study image")
+
+    Image.init()
+    monkeypatch.setattr(Image.OPEN[format][0], "_open", decoded)
+    v1, target = folders(tmp_path)
+    Image.new("RGB", (4, 2), "red").save(v1 / f"Example_Fig1{suffix}", format=format)
+    with pytest.raises(NotConverted) as error:
+        copy_images(v1, target, "Example", {"Fig1"})
+    assert error.value.code == "image_unreadable"
+    assert "it is not a PNG or JPEG image" in error.value.message
+    assert not list(target.iterdir())
 
 
 def test_the_reason_of_an_unreadable_image_names_no_absolute_path(tmp_path):

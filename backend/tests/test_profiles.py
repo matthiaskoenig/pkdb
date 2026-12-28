@@ -84,6 +84,19 @@ def test_sanitization_bounds_and_formats():
         sanitize_avatar(output.getvalue())
 
 
+@pytest.mark.parametrize("format", ["GIF", "TIFF", "BMP", "ICO", "PPM"])
+def test_only_the_avatar_formats_reach_a_decoder(format, monkeypatch):
+    """Untrusted bytes of another format are refused before its decoder reads them."""
+
+    def decoded(self):
+        raise AssertionError(f"the {format} decoder read an avatar")
+
+    Image.init()
+    monkeypatch.setattr(Image.OPEN[format][0], "_open", decoded)
+    with pytest.raises(ValueError, match="Avatar must be JPEG, PNG, or WebP"):
+        sanitize_avatar(picture(format=format))
+
+
 @pytest.fixture
 def profile_context(session_factory, tmp_path):
     with session_factory.begin() as session:
