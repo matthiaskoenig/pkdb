@@ -565,6 +565,14 @@ ADMINISTRATION_FORM_NODES: list[InfoNode] = [
         ],
     ),
     Form(
+        sid="extended-release-tablet",
+        name="extended-release tablet",
+        description="Oral tablet formulated to release its active ingredient "
+        "over an extended period.",
+        parents=["tablet"],
+        synonyms=["controlled-release tablet", "extended release tablet"],
+    ),
+    Form(
         sid="chewable-tablet",
         name="chewable tablet",
         description="Administration of substance as chewable tablet.",

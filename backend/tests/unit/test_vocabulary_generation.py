@@ -163,6 +163,25 @@ def scientific_vocabulary(request, generated_vocabulary):
     )
 
 
+def test_albuterol_measurements_and_form(scientific_vocabulary):
+    rules = scientific_vocabulary.measurement_map()
+    for name, unit in [
+        ("forced expiratory volume in 1 second", "l"),
+        ("forced vital capacity", "l"),
+        ("peak expiratory flow rate", "l/min"),
+    ]:
+        baseline = rules[name]
+        change = rules[f"{name} (change)"]
+        assert baseline.units == change.units == (unit,)
+        assert not baseline.can_negative
+        assert change.can_negative
+
+    tremor = rules["tremor (change relative)"]
+    assert tremor.units == ("percent",)
+    assert tremor.can_negative
+    assert "extended-release tablet" in scientific_vocabulary.forms
+
+
 def test_all_change_measurements_allow_negative_values(scientific_vocabulary):
     changes = [
         rule
@@ -182,6 +201,10 @@ def test_all_change_measurements_allow_negative_values(scientific_vocabulary):
         "pH change",
         "prothrombin time (change relative)",
         "weight (change relative)",
+        "forced expiratory volume in 1 second (change)",
+        "forced vital capacity (change)",
+        "peak expiratory flow rate (change)",
+        "tremor (change relative)",
     ],
 )
 def test_negative_changes_pass_scientific_validation(

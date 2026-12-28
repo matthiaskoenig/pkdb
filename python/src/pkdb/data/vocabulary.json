@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "vocabulary": {
-    "version": "8143a75db2c8cdd03f7c3bd3fb289306f1e46b16d0dbfd8ee05f489444479db5",
+    "version": "ddcaa67d043f54940617257d0a7dfa6479a0b71f8e19597eefc74309cbc96aef",
     "measurements": [
       {
         "name": "ABCB1 genotype",
@@ -3049,6 +3049,30 @@
         "deprecated": false
       },
       {
+        "name": "forced expiratory volume in 1 second",
+        "sid": "fev1",
+        "dtype": "numeric",
+        "units": [
+          "l"
+        ],
+        "choices": [],
+        "can_negative": false,
+        "time_required": false,
+        "deprecated": false
+      },
+      {
+        "name": "forced expiratory volume in 1 second (change)",
+        "sid": "fev1-change",
+        "dtype": "numeric",
+        "units": [
+          "l"
+        ],
+        "choices": [],
+        "can_negative": true,
+        "time_required": false,
+        "deprecated": false
+      },
+      {
         "name": "filtered load",
         "sid": "filtered-load",
         "dtype": "numeric",
@@ -3142,6 +3166,30 @@
         ],
         "choices": [],
         "can_negative": false,
+        "time_required": false,
+        "deprecated": false
+      },
+      {
+        "name": "forced vital capacity",
+        "sid": "fvc",
+        "dtype": "numeric",
+        "units": [
+          "l"
+        ],
+        "choices": [],
+        "can_negative": false,
+        "time_required": false,
+        "deprecated": false
+      },
+      {
+        "name": "forced vital capacity (change)",
+        "sid": "fvc-change",
+        "dtype": "numeric",
+        "units": [
+          "l"
+        ],
+        "choices": [],
+        "can_negative": true,
         "time_required": false,
         "deprecated": false
       },
@@ -4874,6 +4922,30 @@
         "deprecated": false
       },
       {
+        "name": "peak expiratory flow rate",
+        "sid": "pefr",
+        "dtype": "numeric",
+        "units": [
+          "l/min"
+        ],
+        "choices": [],
+        "can_negative": false,
+        "time_required": false,
+        "deprecated": false
+      },
+      {
+        "name": "peak expiratory flow rate (change)",
+        "sid": "pefr-change",
+        "dtype": "numeric",
+        "units": [
+          "l/min"
+        ],
+        "choices": [],
+        "can_negative": true,
+        "time_required": false,
+        "deprecated": false
+      },
+      {
         "name": "percent_gastric_emptying",
         "sid": "percent-gastric-emptying",
         "dtype": "numeric",
@@ -6177,6 +6249,18 @@
           "NR"
         ],
         "can_negative": false,
+        "time_required": false,
+        "deprecated": false
+      },
+      {
+        "name": "tremor (change relative)",
+        "sid": "tremor-change-relative",
+        "dtype": "numeric",
+        "units": [
+          "percent"
+        ],
+        "choices": [],
+        "can_negative": true,
         "time_required": false,
         "deprecated": false
       },
@@ -13247,6 +13331,7 @@
       "chewable tablet",
       "chewing-gum",
       "elixir",
+      "extended-release tablet",
       "eye drops",
       "film",
       "food",
@@ -13282,5 +13367,5 @@
       "unspecified summary"
     ]
   },
-  "vocabulary_hash": "6bf0d1ee08417467c8f0c2fc7faa78c8ad544692d72fd30afe2ff16c3c50c214"
+  "vocabulary_hash": "73ee97761fc3adcf7467b65c330ef176b1fef8d2a7e57c4b538d995d48d7b93e"
 }
