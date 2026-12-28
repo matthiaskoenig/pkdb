@@ -20,6 +20,8 @@ from pkdb.studyformat.tables import (
 PNG_MODES = ("1", "L", "LA", "P", "RGB", "RGBA", "I", "I;16")
 PNG_SUFFIX = ".png"
 IMAGE_SUFFIXES = (PNG_SUFFIX, ".jpg", ".jpeg")
+# The only decoders that read a study image; Pillow tries no other format.
+IMAGE_FORMATS = ("PNG", "JPEG")
 EXIF_ORIENTATION = 0x0112
 # What PIL raises for a file that is no image or ends early.
 _UNREADABLE = (OSError, SyntaxError, ValueError, Image.DecompressionBombError)
@@ -197,7 +199,7 @@ def copy_images(
 def _reason(error: Exception) -> str:
     """Why an image cannot be read, without the absolute path that Pillow may name."""
     if isinstance(error, UnidentifiedImageError):
-        return "it is not an image file"
+        return "it is not a PNG or JPEG image"
     if isinstance(error, OSError) and error.filename is not None:
         return error.strerror or type(error).__name__
     return str(error)
@@ -216,12 +218,13 @@ def _write(action: Callable[..., object], *args: Path) -> None:
 def _copy(image: Path, destination: Path, name: str) -> Decision | None:
     """Write `image` as the PNG `destination`; a decision when it was converted.
 
-    The image is decoded completely first. A PNG is copied as it is. Another
-    readable format, such as a JPG or a JPEG named `.png`, is written as PNG,
-    turned upright by its EXIF orientation and with its ICC profile.
+    The image is decoded completely first, by the decoders of `IMAGE_FORMATS`
+    only. A PNG is copied as it is. A JPEG, also one named `.png`, is written as
+    PNG, turned upright by its EXIF orientation and with its ICC profile. A file
+    of another format is not read.
     """
     try:
-        with Image.open(image) as picture:
+        with Image.open(image, formats=IMAGE_FORMATS) as picture:
             picture.load()
             if picture.format == "PNG" and image.suffix.lower() == PNG_SUFFIX:
                 is_png = True
